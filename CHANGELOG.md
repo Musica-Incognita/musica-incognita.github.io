@@ -11,6 +11,7 @@ number counts the commits published since that tag (see the site's settings).
 - “Black metal”, full at 29 artists, becomes four subgenres: first wave of black metal, Norwegian black metal (second wave), orthodox & dissonant black metal, American black metal (USBM), with 18 more artists (Taake, Thorns, Funeral Mist, Svartidauði, Weakling, Krallice…). Dungeon synth moves to Electronic.
 - 38 well-known bands added, above all in metal: Deicide, Possessed, Incantation, Overkill, Destruction, Marduk, Symphony X, Avantasia, Mudvayne, Static-X, Godsmack, Killing Joke… A new country with Týr: the Faroe Islands.
 - 21 new subgenres around pop, with 233 more artists, also prepared from RateYourMusic's classification: boy bands, Europop, alt-pop, classical crossover, Brill Building & 60s idols (Pop); idol kayō, yakousei & Vocaloid, trot, Filipino and Cambodian pop & rock (Asian pop); turbo-folk, chalga & manele, disco polo, Soviet estrada (Eastern Europe & Balkans); balada romántica, Jovem Guarda, Catalan rumba & flamenco pop (Latin America); stomp & holler, bro-country (Country & Folk); alté, township bubblegum (Africa).
+- 13 new punk subgenres, with 180 more artists, also prepared from RateYourMusic's classification: mod revival, punk blues, Deutschpunk, ska-core, metallic hardcore & beatdown, emo-pop, Celtic punk, gypsy punk, deathrock, sass, swancore, electronicore, egg punk. "Pop punk", "Folk punk" and "Horror punk" keep their own style only.
 
 ## 4.3.0 (2027-01-01)
 

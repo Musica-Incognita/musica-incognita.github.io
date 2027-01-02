@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 632,
-"artists": 6865,
-"albums": 10716,
+"subgenres": 645,
+"artists": 7045,
+"albums": 11029,
 "countries": 191
 },
 "families": {
@@ -133,24 +133,33 @@
 "subs": [
 "proto-punk",
 "punk-rock",
+"mod-revival",
 "garage-punk",
+"punk-blues",
 "oi-street-punk",
 "anarcho-punk",
+"deutschpunk",
 "2-tone-ska-revival",
 "ska-punk",
+"skacore",
 "hardcore-punk",
 "new-york-hardcore-youth-crew",
+"beatdown-hardcore",
 "crust-dbeat",
 "stenchcore",
 "powerviolence",
 "japanese-punk",
 "californian-punk-skate-punk",
 "melodic-hardcore",
-"pop-punk-emo-pop",
-"folk-punk-celtic-punk",
+"pop-punk",
+"emo-pop",
+"folk-punk",
+"celtic-punk",
+"gypsy-punk",
 "cowpunk",
 "psychobilly",
-"horror-punk-deathrock",
+"horror-punk",
+"deathrock",
 "queercore",
 "riot-grrrl",
 "post-punk",
@@ -160,14 +169,18 @@
 "no-wave",
 "noise-rock",
 "synth-punk",
+"egg-punk",
 "gothic-rock",
 "coldwave-darkwave",
 "dance-punk-disco-punk",
 "post-hardcore",
+"sass",
+"swancore",
+"electronicore",
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 364
+"artists": 556
 },
 "house-techno-dance": {
 "subs": [

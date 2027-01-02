@@ -42,12 +42,43 @@ The Distillers | US | fx | Sing Sing Death House (2002); Coral Fang (2003)
 Mannequin Pussy | US | fx | Patience (2019); I Got Heaven (2024)
 Against Me! | US | fx | Reinventing Axl Rose (2002); New Wave (2007); Transgender Dysphoria Blues (2014)
 
+## Mod revival | mod-revival | 1977-1985 | Parkas, scooters et guitares nerveuses : la jeunesse punk anglaise redécouvre les Who et les Small Faces.
+@The Jam
+@Paul Weller
+Secret Affair | GB | m | Glory Boys (1979); Behind Closed Doors (1980)
+Purple Hearts | GB | m | Beat That! (1980)
+The Chords | GB | m | So Far Away (1980)
+The Merton Parkas | GB | m | Face in the Crowd (1979)
+The Lambrettas | GB | m | Beat Boys in the Jet Age (1980)
+Squire | GB | m | Get Smart! (1983)
+The Prisoners | GB | m | Thewisermiserdemelza (1983); The Last Fourfathers (1985)
+The Times | GB | m | Pop Goes Art (1982); This Is London (1983)
+Makin' Time | GB | fx | Rhythm and Soul (1985)
+
 ## Garage punk | garage-punk | 1990-2010 | Le garage des années 60 rejoué plus fort, plus vite et plus sale, en lo-fi assumé.
 @Jay Reatard
 The Gories | US | fx | I Know You Fine, but How You Doin' (1990)
 Thee Headcoats | GB | m | Heavens to Murgatroyd, Even! It's Thee Headcoats! (1990)
 The Mummies | US | m | Never Been Caught (1992)
 Oblivians | US | m | Popular Favorites (1996)
+
+## Punk blues | punk-blues | 1979-2015 | Le blues du Delta joué à coups de larsen : riffs primitifs, cris et batterie sèche.
+@The Gun Club
+@The Cramps
+@Pussy Galore
+@The Gories
+Tav Falco's Panther Burns | US | | Behind the Magnolia Curtain (1981)
+The Birthday Party | AU | m | Prayers on Fire (1981); Junkyard (1982)
+The Scientists | AU | fx | You Get What You Deserve (1985); Weird Love (1986)
+Beasts of Bourbon | AU | m | The Axeman's Jazz (1984); The Low Road (1991)
+Boss Hog | US | fx | Cold Hands (1990); Boss Hog (1995)
+The Jon Spencer Blues Explosion | US | m | Orange (1994); Now I Got Worry (1996); Extra Width (1993)
+Doo Rag | US | m | Chuncked and Muddled (1995); What We Do (1996)
+Bob Log III | US | m | Trike (1999); Log Bomb (2003)
+The Immortal Lee County Killers | US | m | The Essential Fucked Up Blues! (2001)
+Left Lane Cruiser | US | m | Bring Yo' Ass to the Table (2008); All You Can Eat!! (2009)
+Grinderman | GB | m | Grinderman (2007); Grinderman 2 (2010)
+The Jim Jones Revue | GB | m | The Jim Jones Revue (2008); Burning Your House Down (2010)
 
 ## Oi! & street punk | oi-street-punk | 1977-1985 | Le punk de la classe ouvrière britannique : chœurs de stade, tempos directs, rues et pubs.
 Sham 69 | GB | m | Tell Us the Truth (1978)
@@ -68,6 +99,25 @@ Conflict | GB | | It's Time to See Who's Who (1983)
 Rudimentary Peni | GB | m | Death Church (1983)
 Chumbawamba | GB | fx | Pictures of Starving Children Sell Records (1986)
 
+## Deutschpunk | deutschpunk | 1979-2025 | Vite, fort et en allemand : squats de Hambourg, slogans antifascistes et refrains de stade.
+@Die Toten Hosen
+@Die Ärzte
+Male | DE | m | Zensur & Zensur (1979)
+Hans-A-Plast | DE | fx | Hans-a-Plast (1979); Hans-A-Plast II (1980)
+Slime | DE | fx | Slime I (1981); Alle gegen Alle (1983); Schweineherbst (1994)
+Toxoplasma | DE | m | Toxoplasma (1983)
+Canalterror | DE | m | Zu spät (1983)
+EA80 | DE | m | Vorsicht Schreie (1983); 2 Takte später (1985)
+Normahl | DE | m | Ein Volk steht hinter uns (1982)
+...But Alive | DE | m | Nicht zynisch werden?! (1995); Bis jetzt ging alles gut… (1997)
+Wizo | DE | m | Uuaarrgh! (1994); Bleib tapfer (1992)
+Dritte Wahl | DE | m | Auge um Auge (1994); Nimm Drei (1996)
+Dackelblut | DE | m | Schützen und Fördern (1996)
+Turbostaat | DE | m | Vormann Leiss (2007); Abalonia (2016)
+Broilers | DE | fx | Santa Muerte (2011); Noir (2014)
+Pascow | DE | m | Diene der Party (2014); Jade (2019)
+Feine Sahne Fischfilet | DE | m | Bleiben oder Gehen (2015); Sturm & Dreck (2018)
+
 ## 2 Tone & ska revival | 2-tone-ska-revival | 1979-1982 | Ska jamaïcain + énergie punk, antiracisme, Coventry et Birmingham.
 The Specials | GB | m | The Specials (1979); More Specials (1980)
 Madness | GB | m | One Step Beyond... (1979); Absolutely (1980); The Rise & Fall (1982)
@@ -85,6 +135,23 @@ Sublime | US | m | Sublime (1996); 40oz. to Freedom (1992)
 Reel Big Fish | US | m | Turn the Radio Off (1996)
 Less Than Jake | US | m | Losing Streak (1996); Hello Rockview (1998)
 Streetlight Manifesto | US | m | Everything Goes Numb (2003); Somewhere in the Between (2007)
+
+## Ska-core | skacore | 1989-2010 | Cuivres et contretemps lancés à la vitesse du hardcore, des squats de New York à Madrid.
+@Operation Ivy
+@The Mighty Mighty Bosstones
+Skankin' Pickle | US | fx | Skafunkrastapunk (1991); Sing Along With Skankin' Pickle (1994)
+Voodoo Glow Skulls | US | m | Who Is, This Is? (1993); Firme (1995)
+Ska-P | ES | m | El vals del obrero (1996); Planeta Eskoria (2000)
+The Suicide Machines | US | m | Destruction by Definition (1996); Battle Hymns (1998)
+Against All Authority | US | m | Destroy What Destroys You (1996); 24 Hour Roadside Resistance (2000)
+Link 80 | US | m | 17 Reasons (1997)
+Mad Caddies | US | m | Duck and Cover (1998); Just One More (2003)
+Catch 22 | US | m | Keasbey Nights (1998); Alone in a Crowd (2000)
+Choking Victim | US | m | No Gods / No Managers (1999)
+Capdown | GB | m | Civil Disobedients (2000); Pound for the Sound (2001)
+King Prawn | GB | m | Surrender to the Blender (2000); Got the Thirst (2003)
+Leftöver Crack | US | m | Mediocre Generica (2001); Fuck World Trade (2004)
+Big D and the Kids Table | US | m | How It Goes (2004); Strictly Rude (2007)
 
 ## Hardcore punk | hardcore-punk | 1980-1986 | Punk accéléré, DIY, scène américaine des labels SST et Dischord.
 Black Flag | US | fx | Damaged (1981); My War (1984)
@@ -113,6 +180,25 @@ Bold | US | m | Speak Out (1988)
 Gorilla Biscuits | US | m | Start Today (1989)
 Judge | US | m | Bringin' It Down (1989)
 Sick of It All | US | m | Blood, Sweat and No Tears (1989)
+
+## Hardcore métallique & beatdown | beatdown-hardcore | 1989-2025 | Riffs de metal, mid-tempo écrasant et breakdowns pour la fosse : le hardcore le plus lourd.
+@Sick of It All
+@Hatebreed
+@Knocked Loose
+Biohazard | US | m | Urban Discipline (1992); State of the World Address (1994)
+Integrity | US | m | Those Who Fear Tomorrow (1991); Systems Overload (1995)
+Earth Crisis | US | m | Destroy the Machines (1995); Gomorrah's Season Ends (1996)
+Madball | US | m | Set It Off (1994); Demonstrating My Style (1996)
+Strife | US | m | One Truth (1994); In This Defiance (1997)
+Snapcase | US | m | Progression Through Unlearning (1997)
+Merauder | US | m | Master Killer (1995)
+Bulldoze | US | m | The Final Beatdown (1996)
+Kickback | FR | m | Cornered (1995); Forever War (1997)
+25 ta Life | US | m | Strength Through Unity: The Spirit Remains (1997); Friendship, Loyalty, Commitment (1999)
+Shai Hulud | US | m | Hearts Once Nourished With Hope and Compassion (1997); That Within Blood Ill-Tempered (2003)
+Terror | US | m | One With the Underdogs (2004); Keepers of the Faith (2010)
+Nasty | BE | m | Shokka (2015); Menace (2020)
+Harms Way | US | m | Rust (2015); Posthuman (2018)
 
 ## Crust & d-beat | crust-dbeat | 1982-2010 | Le hardcore noirci par le metal : rythme d-beat de Discharge, guitares grasses et visions d'apocalypse.
 Discharge
@@ -186,29 +272,91 @@ Comeback Kid | CA | m | Wake the Dead (2005)
 Have Heart | US | m | The Things We Carry (2006)
 Verse | US | m | Aggression (2008)
 
-## Pop punk & emo pop | pop-punk-emo-pop | 1994-2008 | Punk à refrains, angoisses adolescentes, MTV.
+## Pop punk | pop-punk | 1988-2025 | Punk à refrains, angoisses adolescentes, MTV.
 Green Day | US | m | Dookie (1994); American Idiot (2004); Nimrod (1997)
 Blink-182 | US | m | Enema of the State (1999); Blink-182 (2003); Dude Ranch (1997)
-Paramore | US | fx | Riot! (2007); After Laughter (2017); This Is Why (2023)
 Avril Lavigne | CA | f | Let Go (2002); Under My Skin (2004)
-My Chemical Romance | US | m | The Black Parade (2006); Three Cheers for Sweet Revenge (2004)
-Fall Out Boy | US | m | From Under the Cork Tree (2005); Take This to Your Grave (2003)
-Jimmy Eat World | US | m | Bleed American (2001); Clarity (1999)
 Weezer | US | m | Weezer (Blue Album) (1994); Pinkerton (1996); Weezer (Green Album) (2001)
 Joyce Manor | US | m | * groupe
 The Muffs | US | fx | The Muffs (1993); Blonder and Blonder (1995)
 Angels & Airwaves | US | m | We Don't Need to Whisper (2006) [groupe] > Blink-182
 +44 | US | m | When Your Heart Stops Beating (2006) [groupe] > Blink-182
+Screeching Weasel | US | m | My Brain Hurts (1991); Anthem for a New Tomorrow (1993)
+The Queers | US | m | Love Songs for the Retarded (1993); Don't Back Down (1996)
+MxPx | US | m | Life in General (1995); Slowly Going the Way of the Buffalo (1998)
+New Found Glory | US | m | Sticks and Stones (2002); New Found Glory (2000)
+Sum 41 | CA | m | All Killer No Filler (2001); Does This Look Infected? (2002)
+Good Charlotte | US | m | The Young and the Hopeless (2002); The Chronicles of Life and Death (2004)
+Simple Plan | CA | m | No Pads, No Helmets…Just Balls (2002); Still Not Getting Any… (2004)
+Bowling for Soup | US | m | Drunk Enough to Dance (2002); A Hangover You Don't Deserve (2004)
+The Wonder Years | US | m | The Upsides (2010); The Greatest Generation (2013)
+The Story So Far | US | m | Under Soil and Dirt (2011); Proper Dose (2018)
+Neck Deep | GB | m | Life's Not Out to Get You (2015); The Peace and the Panic (2017)
 
-## Folk punk & punk celtique | folk-punk-celtic-punk | 1983-2025 | Guitares acoustiques, accordéons, banjos et cornemuses joués avec l'énergie du punk.
+## Emo-pop | emo-pop | 1999-2015 | L'emo passé aux grands refrains : journaux intimes, mèches noires et Warped Tour.
+@The Get Up Kids
+Jimmy Eat World | US | m | Bleed American (2001); Clarity (1999)
+My Chemical Romance | US | m | The Black Parade (2006); Three Cheers for Sweet Revenge (2004)
+Fall Out Boy | US | m | From Under the Cork Tree (2005); Take This to Your Grave (2003)
+Paramore | US | fx | Riot! (2007); After Laughter (2017); This Is Why (2023)
+Saves the Day | US | m | Through Being Cool (1999); Stay What You Are (2001)
+Dashboard Confessional | US | m | The Places You Have Come to Fear the Most (2001); A Mark, a Mission, a Brand, a Scar (2003)
+Brand New | US | m | Deja Entendu (2003); The Devil and God Are Raging Inside Me (2006)
+Taking Back Sunday | US | m | Tell All Your Friends (2002); Louder Now (2006)
+The Used | US | m | The Used (2002); In Love and Death (2004)
+The All-American Rejects | US | m | Move Along (2005); The All-American Rejects (2000)
+Motion City Soundtrack | US | m | Commit This to Memory (2005); I Am the Movie (2002)
+Hawthorne Heights | US | m | The Silence in Black and White (2004); If Only You Were Lonely (2006)
+Say Anything | US | m | …Is a Real Boy (2004); In Defense of the Genre (2007)
+Panic! at the Disco | US | m | A Fever You Can't Sweat Out (2005); Pretty. Odd. (2008); Death of a Bachelor (2016)
+All Time Low | US | m | So Wrong, It's Right (2007); Nothing Personal (2009)
+Mayday Parade | US | m | A Lesson in Romantics (2007)
+Sleeping With Sirens | US | m | Let's Cheers to This (2011)
+
+## Folk punk | folk-punk | 1983-2025 | Guitares acoustiques, banjos et violons joués avec l'énergie du punk, des squats aux trains de marchandises.
 @Violent Femmes : Hallowed Ground
-The Pogues
 @Against Me!
-Dropkick Murphys | US | m | Do or Die (1998); The Gang's All Here (1999)
-Flogging Molly | US, IE | fx | Drunken Lullabies (2002)
-Gogol Bordello | US, UA | fx | Gypsy Punks: Underdog World Strike (2005)
 Mischief Brew | US | m | Smash the Windows (2005)
 AJJ | US | m | People Who Can Eat People Are the Luckiest People in the World (2007)
+Levellers | GB | m | Levelling the Land (1991); A Weapon Called the Word (1990)
+The World/Inferno Friendship Society | US | fx | Just the Best Party (2002); Red-Eyed Soul (2006)
+This Bike Is a Pipe Bomb | US | fx | Front Seat Solidarity (2002); Three Way Tie for a Fifth (2005)
+Defiance, Ohio | US | fx | The Great Depression (2006); The Fear, the Fear, the Fear (2007)
+Frank Turner | GB | m | Love Ire & Song (2008); England Keep My Bones (2011)
+Days N Daze | US | fx | Rogue Taxidermy (2013); Show Me the Blueprints. (2020)
+Ramshackle Glory | US | | Who Are Your Friends Gonna Be? (2012)
+
+## Punk celtique | celtic-punk | 1982-2025 | Cornemuse, banjo et refrains de pub à pleine vitesse, de Londres à Boston.
+@The Pogues
+Dropkick Murphys | US | m | Do or Die (1998); The Gang's All Here (1999)
+Flogging Molly | US, IE | fx | Drunken Lullabies (2002)
+The Men They Couldn't Hang | GB | fx | Night of a Thousand Candles (1985); How Green Is the Valley (1986)
+Roaring Jack | AU | m | The Cat Among the Pigeons (1988); Through the Smoke of Innocence (1990)
+Fiddler's Green | DE | m | King Shepherd (1995); Folk Raider (2002)
+The Mahones | CA | fx | Draggin' the Days (1994); The Black Irish (2011)
+The Real McKenzies | CA | m | Clash of the Tartans (2000); 10,000 Shots (2005)
+Blood or Whiskey | IE | m | Blood or Whiskey (1996); No Time to Explain (2001)
+Greenland Whalefishers | NO | fx | The Mainstreet Sword (1996); Loboville (2001)
+The Tossers | US | fx | The Valley of the Shadow of Death (2005); Agony (2007)
+Flatfoot 56 | US | m | Jungle of the Midwest Sea (2007); Black Thorn (2010)
+Neck | GB | fx | Sod 'em & Begorrah! (2004); Come Out Fighting (2009)
+The Dreadnoughts | CA | fx | Victory Square (2009); Polka's Not Dead (2010)
+The Rumjacks | AU | m | Gangs of New Holland (2010); Sober & Godless (2015)
+
+## Gypsy punk | gypsy-punk | 1994-2020 | Violon, accordéon et cuivres des Balkans dans la fosse : le punk des migrants et des fêtes sans fin.
+@Balkan Beat Box
+@Dubioza kolektiv
+@Haydamaky
+Gogol Bordello | US, UA | fx | Gypsy Punks: Underdog World Strike (2005)
+The Ukrainians | GB | m | The Ukrainians (1991); Kultura (1994)
+Firewater | US | m | The Ponzi Scheme (1998); The Golden Hour (2008)
+17 Hippies | DE | fx | Ifni (2004); Heimlich (2007)
+DeVotchKa | US | fx | How It Ends (2004); A Mad & Faithful Telling (2008)
+Kultur Shock | US | fx | Fucc the I.N.S. (2001); We Came to Take Your Jobs Away (2006)
+Golem | US | fx | Fresh Off Boat (2006); Citizen Boris (2009)
+Figli di Madre Ignota | IT | | Fez Club (2007); Combat Disco Casbah (2010)
+La Caravane passe | FR | m | Velkom Plèchti! (2008); Ahora in da futur (2010)
+Kal | RS | | Kal (2006); Radio Romanista (2009)
 
 ## Cowpunk | cowpunk | 1981-1985 | Le punk de Los Angeles et du Sud qui retrouve la country, le rockabilly et le blues.
 @Meat Puppets
@@ -227,12 +375,33 @@ Nekromantix | DK, US | m | Curse of the Coffin (1991)
 Tiger Army | US | m | Tiger Army (1999)
 The Cramps | US | fx | Songs the Lord Taught Us (1980); Psychedelic Jungle (1981)
 
-## Horror punk & deathrock | horror-punk-deathrock | 1980-2000 | Punk et rock gothique version série B : maquillage, cimetières, refrains accrocheurs et basses caverneuses.
-@Christian Death
+## Horror punk | horror-punk | 1977-2020 | Punk de série B : zombies, maquillage de squelette et chœurs à reprendre le poing levé.
 Misfits
+Samhain | US | m | Initium (1984)
+The Undead | US | m | Act Your Rage! (1989)
+AFI | US | m | Black Sails in the Sunset (1999); The Art of Drowning (2000); Sing the Sorrow (2003)
+Blitzkid | US | m | Let Flowers Die (2001); Five Cellars Below (2006)
+Murderdolls | US | m | Beyond the Valley of the Murderdolls (2002)
+The Other | DE | m | They're Alive! (2004); The Devils You Know (2012)
+Wednesday 13 | US | m | Transylvania 90210: Songs of Death, Dying, and the Dead (2005); Skeletons (2008)
+Calabrese | US | m | The Traveling Vampire Show (2007); Dayglo Necros (2012)
+
+## Deathrock | deathrock | 1979-2010 | Punk de Los Angeles aux couleurs de cimetière : basses tendues, voix hantées et maquillage de théâtre.
+@Christian Death
+@Rudimentary Peni
 45 Grave | US | fx | Sleep in Safety (1983)
 Alien Sex Fiend | GB | fx | Who's Been Sleeping in My Brain? (1983)
-Samhain | US | m | Initium (1984)
+The Flesh Eaters | US | | A Minute to Pray, a Second to Die (1981); Forever Came Today (1982)
+T.S.O.L. | US | m | Dance With Me (1981); Beneath the Shadows (1982)
+Super Heroines | US | fx | Cry for Help (1982); Souls That Save (1983)
+Voodoo Church | US | fx | Voodoo Church (1982, EP)
+Rikk Agnew | US | m | All by Myself (1982)
+Kommunity FK | US | | The Vision and the Voice (1983); Close One Sad Eye (1993)
+Specimen | GB | m | Batastrophe (1983)
+Sex Gang Children | GB | m | Song and Legend (1983); Blind (1992)
+Theatre of Ice | US | | The Haunting (1983); Murder the Dawn (1990)
+Cinema Strange | US | m | Cinema Strange (2000); The Astonished Eyes of Evening (2002)
+Bloody Dead and Sexy | DE | | Paint It Red (2003); Narcotic Room (2005)
 
 ## Queercore | queercore | 1993-1997 | Le punk des scènes gays, lesbiennes et queer : humour, provocation et revendication.
 @Team Dresch
@@ -267,6 +436,7 @@ Delta 5 | GB | fx | See the Whirl (1981)
 Swell Maps | GB | m | * groupe
 The Durutti Column | GB | m | * groupe
 Killing Joke | GB | m | Killing Joke (1980); Night Time (1985); What's THIS For...! (1981)
+New Model Army | GB | m | Thunder and Consolation (1989); The Ghost of Cain (1986)
 
 ## New wave | new-wave | 1977-1985 | La pop post-punk : synthés, guitares nerveuses, ironie et coupes de cheveux.
 @Talking Heads : More Songs About Buildings and Food
@@ -369,6 +539,20 @@ Lost Sounds | US | fx | Black-Wave (2001)
 Métal Urbain | FR | m | Les hommes morts sont dangereux (1981, compil) > Suicide
 Six Finger Satellite | US | m | Severe Exposure (1995); The Pigeon Is the Most Popular Bird (1993)
 
+## Egg punk | egg-punk | 2013-2025 | Cassettes lo-fi, claviers jouets et voix nasillardes : les petits-enfants farceurs de Devo.
+@Devo
+The Spits | US | m | The Spits (2001); VI (2020)
+Ausmuteants | AU | | Amusements (2013); Order of Operation (2014)
+The Coneheads | US | | L.P.1. (2015); Total Conetrol (2014)
+Lumpy and the Dumpers | US | | Huff My Sack (2016)
+Uranium Club | US | m | All of Them Naturals (2016); Human Exploration (2016)
+Erik Nervous | US | m | Assorted Anxieties (2018); Immaturity (2023)
+Gee Tee | AU | | Gee Tee (2018); Goodnight Neanderthal (2023)
+Alien Nosejob | AU | m | Suddenly Everything Is Twice as Loud (2020); Paint It Clear (2021)
+Research Reactor Corp. | AU | | The Collected Findings of the Research Reactor Corporation (2020)
+Satanic Togas | AU | | X-Ray Vision (2020)
+Snõõper | US | fx | Super Snõõper (2023); Worldwide (2025)
+
 ## Rock gothique | gothic-rock | 1979-1990 | Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.
 Bauhaus | GB | m | In the Flat Field (1980); Mask (1981); The Sky's Gone Out (1982)
 The Cure | GB | m | Disintegration (1989); Pornography (1982); Faith (1981) > Siouxsie and the Banshees, Joy Division, The Smiths
@@ -430,6 +614,51 @@ Letlive | US | m | * groupe
 Circle Takes the Square | US | fx | As the Roots Undo (2004)
 Petrol Girls | GB | fx | Talk of Violence (2016); Baby (2022)
 Ataxia | US | m | Automatic Writing (2004) [groupe] > Red Hot Chili Peppers, Fugazi
+
+## Sass | sass | 1997-2010 | Hardcore hystérique et maniéré : voix de tête, claviers stridents et danse épileptique.
+@SeeYouSpaceCowboy
+Arab on Radar | US | fx | Soak the Saddle (1999); Yahweh or the Highway (2001)
+XBXRX | US | m | Gop Ist Minee (2001); Sixth in Sixes (2005)
+The Blood Brothers | US | m | …Burn, Piano Island, Burn (2003); Crimes (2004)
+An Albatross | US | fx | Eat Lightning, Shit Thunder (2001); Blessphemy (2006)
+The Locust | US | m | The Locust (1998); Plague Soundscapes (2003)
+Ex Models | US | | Other Mathematics (2001); Zoo Psychology (2003)
+Daughters | US | m | Canada Songs (2003); Hell Songs (2006); You Won't Get What You Want (2018)
+The Plot to Blow Up the Eiffel Tower | US | m | Dissertation, Honey (2003); Love in the Fascist Brothel (2005)
+The Number Twelve Looks Like You | US | m | Nuclear. Sad. Nuclear. (2005); Mongrel (2007)
+Test Icicles | GB | m | For Screening Purposes Only (2005)
+Some Girls | US | m | Heaven's Pregnant Teens (2006)
+Head Wound City | US | m | A New Wave of Violence (2016); Head Wound City (2005, EP)
+
+## Swancore | swancore | 2003-2025 | Guitares en cascade et voix très haut perchées : le post-hardcore virtuose de Sacramento.
+Saosin | US | m | Saosin (2006); In Search of Solid Ground (2009)
+The Fall of Troy | US | m | Doppelgänger (2005); Manipulator (2007)
+Circa Survive | US | m | Juturna (2005); Blue Sky Noise (2010)
+Dance Gavin Dance | US | m | Downtown Battle Mountain (2007); Instant Gratification (2015); Mothership (2016)
+Emarosa | US | m | Relativity (2008); Emarosa (2010)
+A Lot Like Birds | US | m | Conversation Piece (2011); No Place (2013)
+Hail the Sun | US | m | Wake (2014); Culture Scars (2016)
+Stolas | US | m | Living Creatures (2013); Allomaternal (2014)
+Strawberry Girls | US | m | French Ghetto (2013); American Graffiti (2015)
+Secret Band | US | m | Secret Band (2014)
+Eidola | US | m | To Speak, to Listen (2017); Degeneraterra (2015)
+Sianvar | US | m | Stay Lost (2016)
+Royal Coda | US | m | Royal Coda (2018); Compassion (2019)
+
+## Electronicore | electronicore | 2003-2025 | Breakdowns et synthés de club : le metalcore branché sur la trance et l'EDM.
+@Crossfaith
+@PassCode
+@Rolo Tomassi
+Horse the Band | US | m | The Mechanical Hand (2005); A Natural Death (2007)
+Genghis Tron | US | m | Board Up the House (2008); Dead Mountain Mouth (2006)
+Enter Shikari | GB | m | Take to the Skies (2007); A Flash Flood of Colour (2012)
+Attack Attack! | US | m | Someday Came Suddenly (2008); Attack Attack! (2010)
+We Butter the Bread With Butter | DE | m | Der Tag an dem die Welt unterging (2010)
+Breathe Carolina | US | m | Hello Fascination (2009); Hell Is What You Make It (2011)
+I See Stars | US | m | Digital Renegade (2012); New Demons (2013)
+Fear, and Loathing in Las Vegas | JP | m | Dance & Scream (2010); Phase 2 (2014)
+The Browning | US | m | Burn This World (2011); Hypernova (2013)
+Electric Callboy | DE | m | Tekkno (2022); Rehab (2019)
 
 ## Emo (midwest & 90s) | midwest-emo | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
 Rites of Spring | US | m | Rites of Spring (1985)

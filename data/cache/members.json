@@ -275,6 +275,188 @@ null
 ]
 }
 ],
+"17-hippies": [
+{
+"mbid": "57c6f35d-1f86-4a0d-aed6-cde388e2b370",
+"name": "Carsten Wegener",
+"spans": [
+[
+"1995",
+"2009"
+]
+]
+},
+{
+"mbid": "625b8359-8777-48db-bd07-29e0895512ed",
+"name": "Lutz 'Lüül' Ulbrich",
+"spans": [
+[
+"1995",
+"2023"
+]
+]
+},
+{
+"mbid": "b906a1b8-1075-4efa-aebe-cb1302bdd3ff",
+"name": "Christopher Blenkinsop",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "ab4dcb5b-0f3c-412c-8e16-1dca36be6195",
+"name": "Kiki Sauer",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "f8727ca0-e46c-497f-ac9e-24894198f6b8",
+"name": "Rike Lau",
+"spans": [
+[
+"1996",
+"2010"
+]
+]
+},
+{
+"mbid": "35697b3a-cfe1-469f-a611-f0b8849e27d9",
+"name": "Elmar Gutmann",
+"spans": [
+[
+"1996",
+"2019"
+]
+]
+},
+{
+"mbid": "ca4060c8-bbd6-4061-ab34-1f561cc06d7c",
+"name": "Antje Henkel",
+"spans": [
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "9c33d604-ad39-4b11-9fb3-c6ef8995fd07",
+"name": "Henry Notroff",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "19fcd1f0-e5b9-487b-8674-88678336ed17",
+"name": "Dirk Trageser",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "9645acb6-5f50-42fe-a184-8110ec9ef5db",
+"name": "Uwe Langer",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "36f04ee4-f104-42ac-bdcb-63d4a5a61686",
+"name": "Volker 'Kruisko' Rettmann",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "604291ec-9377-4078-a0b1-c28e2daab49e",
+"name": "Kerstin Kaernbach",
+"spans": [
+[
+"2001",
+"2023"
+]
+]
+},
+{
+"mbid": "95d80dbd-c90b-42a7-a58d-bfcce526a315",
+"name": "Daniel Friedrichs",
+"spans": [
+[
+"2004",
+"2023"
+]
+]
+},
+{
+"mbid": "88fdc593-03df-4496-8ef4-118e022edd68",
+"name": "Daniel Cordes",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "8548e3ec-89a1-4f24-b535-3728ac33760a",
+"name": "Romain Vicente",
+"spans": [
+[
+"2016",
+"2019"
+]
+]
+},
+{
+"mbid": "6b5b403d-1829-4431-af7f-3dc1a498abb4",
+"name": "Knut Hagedorn",
+"spans": [
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "6e97a4bf-4a64-42ec-810e-86aeaa8c73d4",
+"name": "Paul Brody",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "7f0ce71a-5457-417a-a586-55664c5cb2ce",
+"name": "Benjamin Ostarek",
+"spans": [
+[
+"2021",
+null
+]
+]
+}
+],
 "2-many-djs": [
 {
 "mbid": "9debfcf6-5e59-4db2-815b-063efca10e19",
@@ -619,6 +801,78 @@ null
 {
 "mbid": "7903a3a2-8ad8-4005-bbfd-126bbce90014",
 "name": "Carlton Smith",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"25-ta-life": [
+{
+"mbid": "07fc4b5a-8262-4e35-9274-cef1435436a5",
+"name": "Harry Minas",
+"spans": [
+[
+"1991",
+"1997"
+]
+]
+},
+{
+"mbid": "f0f5f992-dab2-4fd8-8afb-db2a9dfbdde4",
+"name": "Rick Ta Life",
+"spans": [
+[
+"1991",
+"2000"
+]
+]
+},
+{
+"mbid": "a06e07c8-4745-4cdc-ba75-e7b26a888f83",
+"name": "Dave Urban",
+"spans": [
+[
+"1997",
+"2000"
+]
+]
+},
+{
+"mbid": "3d1d33c4-c633-4b5d-93a2-c950b138a1bb",
+"name": "Warren Lee",
+"spans": [
+[
+"",
+"1997"
+]
+]
+},
+{
+"mbid": "7e76d437-7915-4216-b437-92b1fbab0f1f",
+"name": "Rob Rosario",
+"spans": [
+[
+"",
+"1997"
+]
+]
+},
+{
+"mbid": "3b236caa-04d1-4550-bcc3-e2afffa8d537",
+"name": "Fred Mesk",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d9505502-5209-4d02-a00a-050952c7cfbf",
+"name": "Rob Pallotta",
 "spans": [
 [
 "",
@@ -1480,6 +1734,104 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"a-lot-like-birds": [
+{
+"mbid": "b7431c93-d11e-43cf-984d-0ff1646ca2b6",
+"name": "Michael Littlefield",
+"spans": [
+[
+"2009",
+"2015"
+]
+]
+},
+{
+"mbid": "f957fda8-4442-4da1-8f21-337486b54b25",
+"name": "Joseph Arrington",
+"spans": [
+[
+"2009",
+"2018"
+],
+[
+"2024",
+null
+]
+]
+},
+{
+"mbid": "b2afe8b5-8b2f-4da0-bd27-f511bc777811",
+"name": "Michael Franzino",
+"spans": [
+[
+"2009",
+"2018"
+],
+[
+"2024",
+null
+]
+]
+},
+{
+"mbid": "adb882bf-d0a5-487e-bbe2-2d905b7bf61d",
+"name": "Cory Lockwood",
+"spans": [
+[
+"2009",
+"2018"
+]
+]
+},
+{
+"mbid": "a0ddb0ab-df27-43cc-a12c-3befb6b2e6a9",
+"name": "Ben Wiacek",
+"spans": [
+[
+"2009",
+"2018"
+]
+]
+},
+{
+"mbid": "1be7bc65-07e1-4df6-9546-304e5800293e",
+"name": "Kurt Travis",
+"spans": [
+[
+"2011",
+"2016"
+],
+[
+"2024",
+null
+]
+]
+},
+{
+"mbid": "453c7ab1-5419-4f03-98ea-db0d70b9aaee",
+"name": "Matt Coate",
+"spans": [
+[
+"2015",
+"2018"
+],
+[
+"2016",
+"2018"
+]
+]
+},
+{
+"mbid": "c39e3739-f8a2-48e4-9485-880c3b721879",
+"name": "Andy Cizek",
+"spans": [
+[
+"2025",
 null
 ]
 ]
@@ -4061,6 +4413,78 @@ null
 ]
 }
 ],
+"afi": [
+{
+"mbid": "38dff7d0-2bb4-4315-b823-d796067e2af3",
+"name": "Vic Chalker",
+"spans": [
+[
+"1991",
+"1992"
+]
+]
+},
+{
+"mbid": "884af942-37e4-44d1-9f44-80c12623afa4",
+"name": "Markus Stopholese",
+"spans": [
+[
+"1991",
+"1998"
+]
+]
+},
+{
+"mbid": "0d7bf43a-d747-4c8b-bc4c-927d9a7fe03a",
+"name": "Davey Havok",
+"spans": [
+[
+"1991",
+null
+]
+]
+},
+{
+"mbid": "3f15e2a3-cbb3-4de9-b167-ff0b50b265a0",
+"name": "Adam Carson",
+"spans": [
+[
+"1991",
+null
+]
+]
+},
+{
+"mbid": "f108fd23-2a30-48dc-b9fa-07229107f1f2",
+"name": "Geoff Kresge",
+"spans": [
+[
+"1992",
+"1997"
+]
+]
+},
+{
+"mbid": "4583b0e6-a258-4eaf-9941-3b145ae4763a",
+"name": "Hunter Burgan",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "535ae49b-d6a5-4527-a375-3a7d96022194",
+"name": "Jade Puget",
+"spans": [
+[
+"1998",
+null
+]
+]
+}
+],
 "africa-unite": [
 {
 "mbid": "062eabd3-e2f5-4a45-a386-fab65111ee03",
@@ -4686,6 +5110,108 @@ null
 "spans": [
 [
 "2014",
+null
+]
+]
+}
+],
+"against-all-authority": [
+{
+"mbid": "ef469bf8-3e92-4d08-9b5c-aa2a942181ca",
+"name": "Tim Coats",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e457e576-5ce9-4ad5-bc3c-8bb8b90ac5d3",
+"name": "Spikey Goldbach",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5eb84694-a53e-4a93-92c7-5a7340f9cd02",
+"name": "Jeremy Kaiser",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1e989e26-b6de-40fe-852e-6063531c8082",
+"name": "Kris King",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3b9997b6-317d-4526-920a-0cfa75fe9edd",
+"name": "Joe Koontz",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1ec5efd2-929a-48f8-855c-fc6256694730",
+"name": "Jason Lederman",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "362d465b-35f5-4377-935d-84975fbd11ad",
+"name": "Danny Lore",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9f90d963-deca-4b74-ac3d-ae143e94d9e5",
+"name": "Nightswim",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "06ac3c4a-c3d8-4d3c-b3cf-7ca156b3cc24",
+"name": "Macbeth Proenza",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c4459944-64a2-41b6-b2fc-350974ab4bd4",
+"name": "Alan Veronese",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -6683,6 +7209,18 @@ null
 ]
 }
 ],
+"alien-nosejob": [
+{
+"mbid": "af89bf1f-0d93-4123-a6f8-c85a1b95be9a",
+"name": "Jake Robertson",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "alien-sex-fiend": [
 {
 "mbid": "720a8ccc-1678-4a02-9901-75ea1c530c0c",
@@ -6927,6 +7465,48 @@ null
 [
 "2019",
 "2025"
+]
+]
+}
+],
+"all-time-low": [
+{
+"mbid": "fab7edf9-10d1-4386-8978-7d280bbc8daa",
+"name": "Jack Barakat",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ea99139b-1899-4ed3-a567-4e88ab2137ef",
+"name": "Rian Dawson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "15b44cc0-4730-4f72-817e-e7f184a41b37",
+"name": "Alex Gaskarth",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "19e9027e-24b4-4689-9d49-97bc07bb7a97",
+"name": "Zack Merrick",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -11161,6 +11741,58 @@ null
 {
 "mbid": "f9e0b81b-8ecc-45a0-9892-abd95ed8f94e",
 "name": "Dave Wallace",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"arab-on-radar": [
+{
+"mbid": "f0a9ad77-d2d2-4ac6-9fa1-29005f4859df",
+"name": "Andrea Fisset",
+"spans": [
+[
+"1995",
+"1999"
+]
+]
+},
+{
+"mbid": "87be38db-55fa-4edd-a9a9-cf06afe878a1",
+"name": "Craig Kureck",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7ef6649b-b870-4d8b-9982-bd7ab1d17cb2",
+"name": "Steve Mattos",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "378e29fc-24cd-4bee-882b-868de08eea9f",
+"name": "Eric Paul",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "01c8994e-9d49-4324-9090-c005b82a8e7b",
+"name": "Jeff Schneider",
 "spans": [
 [
 "",
@@ -15879,6 +16511,202 @@ null
 ]
 }
 ],
+"attack-attack": [
+{
+"mbid": "7aff805b-0db2-48f2-9557-b19f8080c0a3",
+"name": "Ricky Lortz",
+"spans": [
+[
+"2007",
+"2007"
+],
+[
+"2007",
+"2007"
+]
+]
+},
+{
+"mbid": "4ef2a77c-9595-4d8e-ace3-291f1e514aaa",
+"name": "Austin Carlile",
+"spans": [
+[
+"2007",
+"2008"
+]
+]
+},
+{
+"mbid": "c8be4786-4614-45ec-b5c9-53fb742777d3",
+"name": "Nick White",
+"spans": [
+[
+"2007",
+"2008"
+]
+]
+},
+{
+"mbid": "288f8c97-1ac9-4fa9-a2ef-51b4d0440a93",
+"name": "Johnny Franck",
+"spans": [
+[
+"2007",
+"2010"
+]
+]
+},
+{
+"mbid": "1a6993bb-847d-4782-8dc0-8a6b7d449414",
+"name": "Andrew Wetzel",
+"spans": [
+[
+"2007",
+"2013"
+],
+[
+"2007",
+"2013"
+],
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "cef57845-677d-404d-a8c2-5e87e460cf8b",
+"name": "Andrew Whiting",
+"spans": [
+[
+"2007",
+"2013"
+],
+[
+"2010",
+"2013"
+],
+[
+"2020",
+"2023"
+]
+]
+},
+{
+"mbid": "90e7f3ad-3768-4f30-96e0-9a2b16fe7a7e",
+"name": "Nick Barham",
+"spans": [
+[
+"2008",
+"2009"
+]
+]
+},
+{
+"mbid": "5855b3ad-3fd5-4df8-bdeb-3385406362ea",
+"name": "Caleb Shomo",
+"spans": [
+[
+"2008",
+"2009"
+],
+[
+"2008",
+"2012"
+],
+[
+"2008",
+"2012"
+],
+[
+"2008",
+"2012"
+],
+[
+"2009",
+"2012"
+]
+]
+},
+{
+"mbid": "20d50a43-86ce-4d0d-b081-a7e6c10abd73",
+"name": "John Holgado",
+"spans": [
+[
+"2008",
+"2012"
+],
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "0c13085e-26f0-4d7e-9699-7ddcb4b7acce",
+"name": "Phil Druyor",
+"spans": [
+[
+"2012",
+"2013"
+]
+]
+},
+{
+"mbid": "f7b609c5-c4df-4a2f-bbc5-f7d2fddedd5c",
+"name": "Tyler Sapp",
+"spans": [
+[
+"2012",
+"2013"
+],
+[
+"2012",
+"2013"
+]
+]
+},
+{
+"mbid": "2805680c-0a4d-427c-8580-875a68a8d9c5",
+"name": "Jay Miller",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "5f22a469-806a-4136-933c-0954984b7073",
+"name": "Chris Parketny",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "6408ce99-4859-4902-a919-a06c79c0b76f",
+"name": "Cameron Perry",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "12f934ab-01fc-4694-bb58-88fdde20bb6a",
+"name": "Ryland Raus",
+"spans": [
+[
+"2022",
+null
+]
+]
+}
+],
 "au-pairs": [
 {
 "mbid": "55ae2c4a-5aab-494e-9d3a-32993c4c5b85",
@@ -16135,6 +16963,28 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"ausmuteants": [
+{
+"mbid": "2d5374bb-54be-4fc5-904f-98b5bc5a8087",
+"name": "Billy Gardner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "af89bf1f-0d93-4123-a6f8-c85a1b95be9a",
+"name": "Jake Robertson",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -19689,6 +20539,192 @@ null
 ]
 }
 ],
+"beasts-of-bourbon": [
+{
+"mbid": "f54211d4-0c6a-42cb-b3b2-3750eac4ad82",
+"name": "Terry Doolan",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "8b2df957-79c9-457c-993e-94f311d13daf",
+"name": "Mark Ferrie",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "e10a0b60-12f2-49a8-8f51-96523a384896",
+"name": "Johnny Freidenfelds",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "dc950d6a-6757-4d19-b3ce-0048e7fa6f58",
+"name": "Richard Ploog",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "5a457ca4-9a08-4652-b913-6eeb0913abf5",
+"name": "George Spencer",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "30168897-0cc9-40ec-9b40-3457f24c6c78",
+"name": "Boris Sujdovic",
+"spans": [
+[
+"1983",
+"1984"
+],
+[
+"1988",
+"1990"
+]
+]
+},
+{
+"mbid": "7cfcecb0-a454-4372-aed6-33a7ba7bd874",
+"name": "Brett Rixon",
+"spans": [
+[
+"1984",
+"1984"
+]
+]
+},
+{
+"mbid": "742f4668-e20f-4a6b-97bd-2050bd1e55e5",
+"name": "Brad Shepherd",
+"spans": [
+[
+"1984",
+"1984"
+]
+]
+},
+{
+"mbid": "1f8523fe-21b2-4f6c-ba99-b1a7c9fbd7d0",
+"name": "Tony Thewlis",
+"spans": [
+[
+"1984",
+"1984"
+]
+]
+},
+{
+"mbid": "333c93e6-2dc4-4c29-bb56-1df8d3907802",
+"name": "Graham Hood",
+"spans": [
+[
+"1984",
+"1985"
+]
+]
+},
+{
+"mbid": "afe16b22-1e67-4480-a742-dc694a4d0d36",
+"name": "Stu Spasm",
+"spans": [
+[
+"1984",
+"1985"
+]
+]
+},
+{
+"mbid": "a73188e9-58ec-4de8-a22f-81e34a8a1102",
+"name": "Brian Hooper",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "391a602e-f45a-40ae-a1dc-e16fcb60523c",
+"name": "Charlie Owen",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "bd3ba247-98b1-42c3-bf98-53a126e7cc28",
+"name": "Tony Pola",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "2f9e83f9-5b1a-4c42-af4c-0da1500a2639",
+"name": "James Baker",
+"spans": [
+[
+"",
+"1990"
+]
+]
+},
+{
+"mbid": "6a421719-c4f9-4d6e-943a-b9ccc3021044",
+"name": "Kim Salmon",
+"spans": [
+[
+"",
+"1993"
+]
+]
+},
+{
+"mbid": "8e9364ce-2a37-4887-8042-07df9f5302a5",
+"name": "Spencer P. Jones",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "10b06cef-def5-46a0-bf1a-40984c6e9175",
+"name": "Tex Perkins",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "beat-happening": [
 {
 "mbid": "cac7a688-14a8-46c3-8fc8-11cca866677c",
@@ -21907,6 +22943,148 @@ null
 ]
 }
 ],
+"big-d-and-the-kids-table": [
+{
+"mbid": "ac82f921-6102-4c9c-8f8b-4932aac37ec3",
+"name": "Marc Flynn",
+"spans": [
+[
+"1995",
+"2003"
+]
+]
+},
+{
+"mbid": "674153aa-1be9-4cd8-b43c-05d5b0c9564a",
+"name": "Chris Bush",
+"spans": [
+[
+"1995",
+"2005"
+]
+]
+},
+{
+"mbid": "09025c20-32a9-43bc-8b13-ff2cfe321f6e",
+"name": "Sean P. Rogan",
+"spans": [
+[
+"1995",
+"2009"
+]
+]
+},
+{
+"mbid": "a43ae79f-88d8-409e-85a9-da5e20ca393f",
+"name": "Steve Foote",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "808f5dbf-11c1-4f83-b369-86126c65fcf8",
+"name": "David McWane",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "99ed2fb6-b0f1-4098-8f7b-7e0dfa7f364f",
+"name": "Dan Stoppelman",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "3dc2ed49-5ad0-4914-aad7-11fa099791df",
+"name": "Jason Gilbert",
+"spans": [
+[
+"2001",
+"2004"
+]
+]
+},
+{
+"mbid": "3fe993a4-cd86-4b67-b4d4-3a886f18a6fe",
+"name": "Paul E. Cuttler",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "a7e4cc5f-d124-4f7f-8397-8db0f46a0d9c",
+"name": "Jon Reilly",
+"spans": [
+[
+"2004",
+"2009"
+]
+]
+},
+{
+"mbid": "b1d49065-9df2-4417-9ed6-7e9e955316d9",
+"name": "Ryan O'Connor",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "726ef91b-bafd-484d-a82b-435d7b0e692f",
+"name": "Derek Davis",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "01fee294-f484-4e0e-883b-b7a621972eab",
+"name": "Alex Stern",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "b16a81b3-def7-4181-90ab-cdc0029ceba3",
+"name": "Erin MacKenzie",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e38e8b05-86b0-49c5-9f8d-da7c2aaef487",
+"name": "Chris Lucca",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "big-star": [
 {
 "mbid": "ea8f3875-9e23-485a-b9c9-61ddcab798f2",
@@ -22593,6 +23771,88 @@ null
 {
 "mbid": "ea772e75-1c59-498b-846a-bbcdcefdb045",
 "name": "Jeff Ratner",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"biohazard": [
+{
+"mbid": "cc20f62c-f64b-4335-b49c-92d8bf53aef1",
+"name": "Anthony Meo",
+"spans": [
+[
+"1987",
+"1988"
+]
+]
+},
+{
+"mbid": "08b65723-f72c-4563-8be4-8755d5624fad",
+"name": "Leo Curley",
+"spans": [
+[
+"2000",
+"2002"
+]
+]
+},
+{
+"mbid": "3929ec10-2da5-4fcd-b4e0-eea806fcd407",
+"name": "Carmine Vincent",
+"spans": [
+[
+"2002",
+"2003"
+]
+]
+},
+{
+"mbid": "0b8b2179-3147-4736-acbf-8e44d75d1557",
+"name": "Rob Echeverria",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "02df6165-72db-4cdc-8e9d-eeb5633979d6",
+"name": "Billy Graziadei",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c0a1d4ac-ff60-42a8-8787-1a84bd70fa16",
+"name": "Bobby Hambel",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "78fa95ab-746b-456e-b015-61aa4e823f2e",
+"name": "Danny Schuler",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a084ddb-4a47-4094-8f0a-6c6d627804cb",
+"name": "Evan Seinfeld",
 "spans": [
 [
 "",
@@ -24547,6 +25807,52 @@ null
 ]
 }
 ],
+"blitzkid": [
+{
+"mbid": "cc080a64-edb1-48ba-ad46-4b2a1224a2f3",
+"name": "Argyle Goolsby",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "75f99c62-c55e-4e33-8284-c0ba3dc404f6",
+"name": "TB Monstrosity",
+"spans": [
+[
+"1997",
+null
+],
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "bcc90626-95e0-4059-babe-9f9fed93e02a",
+"name": "Andrew \"Stripes\" Winter",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "71bc5aa0-9ea1-4e63-be83-803ec339029d",
+"name": "Paul Lifeless",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "blo": [
 {
 "mbid": "d141420d-955a-4679-b629-c66c2ed11bd8",
@@ -24881,6 +26187,18 @@ null
 [
 "2015",
 null
+]
+]
+}
+],
+"blood-or-whiskey": [
+{
+"mbid": "357f703f-0c4d-4469-97cf-05ce8a14c263",
+"name": "Barney Murray",
+"spans": [
+[
+"1994",
+"2003"
 ]
 ]
 }
@@ -26231,6 +27549,18 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"bloody-dead-and-sexy": [
+{
+"mbid": "cf17d3fe-c3fa-469a-bf6d-ca7d0cacc782",
+"name": "Rosa Iahn",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -29251,6 +30581,88 @@ null
 ]
 }
 ],
+"boss-hog": [
+{
+"mbid": "b22c5339-8656-44d5-bb55-d115a515eecd",
+"name": "Mark Boyce",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b7a2a562-e0bd-4ecf-9319-d10f9766a484",
+"name": "Jens Jurgensen",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2afa9ae3-317b-4257-b35e-7df96380bd2f",
+"name": "Cristina Martinez",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0405bd1e-7edd-41b9-bc0b-ca8ef8f464ba",
+"name": "Charlie Ondras",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3496d49b-ae39-409a-925b-a8ef30b08b3c",
+"name": "Hollis Queens",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "69ac9576-a978-4ff0-acd6-ad992ef29bc3",
+"name": "Pete Shore",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "33fc0741-8594-48a1-8846-584d8502ac80",
+"name": "Jon Spencer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8f0c8edf-3dc8-4f1e-ab79-f194637996fc",
+"name": "Jerry Teel",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "boston": [
 {
 "mbid": "d3866fc3-02ae-4db1-b552-9e3c6146917f",
@@ -29605,6 +31017,58 @@ null
 ]
 }
 ],
+"bowling-for-soup": [
+{
+"mbid": "f8018145-fd99-479a-a5dd-92642a5495f7",
+"name": "Erik Chandler",
+"spans": [
+[
+"1994",
+"2019"
+]
+]
+},
+{
+"mbid": "5a52ecd1-ef8f-45f8-aa1e-d26cb9c7eed8",
+"name": "Chris Burney",
+"spans": [
+[
+"1994",
+"2025"
+]
+]
+},
+{
+"mbid": "5f840109-aac9-4e72-bfcf-d93cad3797b0",
+"name": "Rob Felicetti",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "26ae8ab1-bbee-4f5c-960b-c4ade28edca3",
+"name": "Jaret Reddick",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ea60d0e8-ec3c-42d9-9fa4-9266610d7446",
+"name": "Gary Wiseman",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "bowy": [
 {
 "mbid": "139f8b23-2809-49b2-8e9b-b758ed4378ac",
@@ -29951,6 +31415,66 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"brand-new": [
+{
+"mbid": "d2479cef-670c-476e-9257-49366ed670d6",
+"name": "Vincent Accardi",
+"spans": [
+[
+"2000",
+"2018"
+]
+]
+},
+{
+"mbid": "7e635a1d-1f57-459d-8af9-1d31066e788c",
+"name": "Jesse Lacey",
+"spans": [
+[
+"2000",
+"2018"
+]
+]
+},
+{
+"mbid": "d99a36ea-deb7-4847-9785-eab9b7466be6",
+"name": "Brian Lane",
+"spans": [
+[
+"2000",
+"2018"
+]
+]
+},
+{
+"mbid": "54519740-f17a-4c10-afad-ca4dc020ef89",
+"name": "Garrett Tierney",
+"spans": [
+[
+"2000",
+"2018"
+]
+]
+},
+{
+"mbid": "daff29d9-cd11-4856-8988-fe8e26ce2cc2",
+"name": "Derrick Sherman",
+"spans": [
+[
+"2005",
+"2013"
+],
+[
+"2005",
+"2013"
+],
+[
+"2005",
+"2013"
 ]
 ]
 }
@@ -30361,6 +31885,82 @@ null
 ]
 }
 ],
+"breathe-carolina": [
+{
+"mbid": "33fec7e7-2338-47d0-b3fb-c7dc5bfb22b8",
+"name": "Kyle Even",
+"spans": [
+[
+"2007",
+"2013"
+]
+]
+},
+{
+"mbid": "8f8446bd-03f9-44a2-851f-2e2a29346bff",
+"name": "David Schmitt",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "75fb39ba-14b0-40c6-ab9f-02650008d8a4",
+"name": "Eric Armenta",
+"spans": [
+[
+"2008",
+"2013"
+],
+[
+"2008",
+"2013"
+]
+]
+},
+{
+"mbid": "6396839a-50af-40f8-bcd4-302e80a0d89e",
+"name": "Luis Bonet",
+"spans": [
+[
+"2008",
+"2015"
+],
+[
+"2008",
+"2015"
+],
+[
+"2008",
+"2015"
+]
+]
+},
+{
+"mbid": "78016625-397d-4fe5-b4de-fa36baf2f461",
+"name": "Tommy Cooperman",
+"spans": [
+[
+"2013",
+null
+],
+[
+"2013",
+null
+],
+[
+"2013",
+null
+],
+[
+"2013",
+null
+]
+]
+}
+],
 "brenda-the-big-dudes": [
 {
 "mbid": "640b75f7-9d8c-4c5a-b12a-ae8d964b79a1",
@@ -30673,6 +32273,18 @@ null
 [
 "2000",
 "2003"
+]
+]
+}
+],
+"broilers": [
+{
+"mbid": "ddfd9824-cbcd-4bb9-b3e3-1d0662c4adc0",
+"name": "Sammy Amara",
+"spans": [
+[
+"1992",
+null
 ]
 ]
 }
@@ -31883,6 +33495,58 @@ null
 ]
 }
 ],
+"bulldoze": [
+{
+"mbid": "1de740bd-54a9-44c8-8fb0-b1571c9f68e5",
+"name": "George Puda",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "7d119a33-965d-4d51-91b2-820e2a89339e",
+"name": "Zack Thorne",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "73c432ea-fc9f-410d-93c3-e171f51541eb",
+"name": "Chris Golas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9cd026ac-ae25-49d3-8c5a-c5a06010cc1e",
+"name": "Mike Milewski",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0cb345d3-a6d1-4d12-ae84-80aada37f3e6",
+"name": "Kevin Cea",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "bulldozer": [
 {
 "mbid": "0b1fa08e-0a98-4732-ad72-7c7a4deca693",
@@ -32439,6 +34103,58 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"but-alive": [
+{
+"mbid": "e1c32ff0-2d6b-4c6b-a102-3d24e8f999f5",
+"name": "Torben Meissner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "86e9644b-fd61-4a66-91d3-53fd25637b15",
+"name": "Frank Tirado Rosales",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f5c7703d-6ed1-4c57-9825-ad919ed73094",
+"name": "Hagen van der Viren",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1e704c16-60ff-4709-8804-6e38c1a6fc16",
+"name": "Marcus Wiebusch",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fde4eb2b-0751-4ecb-a8e5-ed050a2e0286",
+"name": "Ingo",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -33138,6 +34854,38 @@ null
 ],
 [
 "2003",
+null
+]
+]
+}
+],
+"calabrese": [
+{
+"mbid": "432aa0a3-096c-48b7-bbeb-d4fe1fbbc33f",
+"name": "Bobby Calabrese",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "733a3e40-9dc6-4fec-9356-d9588e1789c8",
+"name": "Dave Calabrese",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5250a124-ec60-47a2-941c-1e8d73de0ce3",
+"name": "Jim Calabrese",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -33917,6 +35665,18 @@ null
 ]
 }
 ],
+"canalterror": [
+{
+"mbid": "56ccf9a7-b904-401f-903b-205a50ab87c9",
+"name": "Tommy Koeppe",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+}
+],
 "cancer-bats": [
 {
 "mbid": "c25d5ed3-e637-4d57-85e7-d5a868153fcd",
@@ -34461,6 +36221,18 @@ null
 {
 "mbid": "5a8b6d87-8e75-42a5-9a70-c03e84b22b67",
 "name": "Sam Zurick",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"capdown": [
+{
+"mbid": "20479fa7-47ce-413b-af05-9aa9a2caedfc",
+"name": "Keith Minter",
 "spans": [
 [
 "",
@@ -35903,6 +37675,152 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"catch-22": [
+{
+"mbid": "0d52a9cc-fcc8-4e9f-ae2f-9c6e026c619e",
+"name": "Jason Scharenguivel",
+"spans": [
+[
+"1996",
+"1997"
+],
+[
+"1996",
+"1997"
+]
+]
+},
+{
+"mbid": "4fb2b021-b21d-4731-adcf-982bdf21d43a",
+"name": "Josh Ansley",
+"spans": [
+[
+"1996",
+"1998"
+],
+[
+"1996",
+"1998"
+]
+]
+},
+{
+"mbid": "5a451b9a-f2f8-401b-8da4-dd83805b8b37",
+"name": "Tomas Kalnoky",
+"spans": [
+[
+"1996",
+"1998"
+],
+[
+"1996",
+"1998"
+]
+]
+},
+{
+"mbid": "df280651-25e0-4d14-9521-f262c3b26b06",
+"name": "Ryan Eldred",
+"spans": [
+[
+"1996",
+null
+],
+[
+"1996",
+null
+],
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "4baa03d9-35e2-4fc9-af9f-77f69f45bc75",
+"name": "Chris Greer",
+"spans": [
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "78999c81-507a-459a-a5ba-2492ad4ba51e",
+"name": "Kevin Gunther",
+"spans": [
+[
+"1996",
+null
+],
+[
+"1996",
+null
+],
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "5cb79004-b5df-4bde-a96d-4096d28ed783",
+"name": "Pat Calpin",
+"spans": [
+[
+"1998",
+"1998"
+],
+[
+"1998",
+null
+],
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "7e2b3de7-3d05-4577-8f03-59a5e788d506",
+"name": "Jeff Davidson",
+"spans": [
+[
+"1998",
+"2001"
+]
+]
+},
+{
+"mbid": "3ab42341-9f0d-4a69-a5e4-acb09c60c6ec",
+"name": "Pat Kays",
+"spans": [
+[
+"1998",
+"2019"
+],
+[
+"1998",
+"2019"
+]
+]
+},
+{
+"mbid": "c5a91b43-e765-4b80-8bed-40e7d0228831",
+"name": "Mike Soprano",
+"spans": [
+[
+"1999",
+"2001"
+],
+[
+"1999",
+"2001"
 ]
 ]
 }
@@ -37881,6 +39799,58 @@ null
 ]
 }
 ],
+"choking-victim": [
+{
+"mbid": "d7a2e430-b2ef-4174-b163-2fa40e5fcbd3",
+"name": "Ezra Kire",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "77dec906-a545-4bbe-9d39-e203779c442f",
+"name": "Skwert",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ad9b268e-66e6-41df-b66d-70602ae2edfa",
+"name": "Stza",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1e6d8b64-aec1-48a8-90e0-e30da5e8933d",
+"name": "Shayne Webb",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cb476c1d-f1e6-4aa5-94f8-05f801e1606d",
+"name": "Alec Baillie",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "chris-cosey": [
 {
 "mbid": "8b194f07-66ca-4b11-9cc1-c8cd2cd656b7",
@@ -38642,6 +40612,102 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"cinema-strange": [
+{
+"mbid": "a9365a5a-0315-4188-8eb7-6ce748b981cd",
+"name": "Lucas Lanthier",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7cd33050-ba90-4116-9004-7a2aa1cef050",
+"name": "Daniel Ribiat",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ac0845a0-1960-49d5-82c5-6977d8bda1c3",
+"name": "Michael Ribiat",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"circa-survive": [
+{
+"mbid": "e52823fb-9030-4426-bb0f-606cb391d88e",
+"name": "Nick Beard",
+"spans": [
+[
+"2004",
+null
+],
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "aa479d98-7b82-4ecd-bf2f-97137321c44b",
+"name": "Steve Clifford",
+"spans": [
+[
+"2004",
+null
+],
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "68b0ba33-406f-440f-9623-4979a3bdff55",
+"name": "Brendan Ekstrom",
+"spans": [
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "45377bb8-31ec-43bf-9840-b33bf5bdc2fb",
+"name": "Colin Frangicetto",
+"spans": [
+[
+"2004",
+null
+],
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "eba4c290-2ce6-42c9-affd-5b1ffab84a8f",
+"name": "Anthony Green",
+"spans": [
+[
+"2004",
 null
 ]
 ]
@@ -45343,6 +47409,38 @@ null
 ]
 }
 ],
+"dackelblut": [
+{
+"mbid": "ac2943f3-6dfd-4bbf-bb30-ca595549c53c",
+"name": "Wieland Krämer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a4f28e26-0dc5-4229-87bb-a6a07d6acfca",
+"name": "Andreas Ness",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8fed15fa-065f-4882-b941-56ff168677ba",
+"name": "Jens Rachut",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "dada-life": [
 {
 "mbid": "e3d4a92e-245a-4298-b51d-81c7143d6d8f",
@@ -45516,6 +47614,162 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"dance-gavin-dance": [
+{
+"mbid": "1d7fb1b2-e40a-4b47-9bec-c3a40beea2ce",
+"name": "Jonny Craig",
+"spans": [
+[
+"2005",
+"2007"
+],
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "ce6a5477-205c-4f39-ab3c-9168707848cd",
+"name": "Eric Lodge",
+"spans": [
+[
+"2005",
+"2008"
+],
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "59b0b5f4-7329-4cd1-a78c-ebea4ba83880",
+"name": "Jon Mess",
+"spans": [
+[
+"2005",
+"2008"
+],
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "d1d87e18-04b7-40bf-a280-6feb81421834",
+"name": "Matt Mingus",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "bf74f886-ad4e-4e2c-ba72-795c9a5ed61e",
+"name": "Will Swan",
+"spans": [
+[
+"2005",
+null
+],
+[
+"2008",
+"2010"
+]
+]
+},
+{
+"mbid": "1319cbbc-4972-47b9-b68a-c21a4390dcb9",
+"name": "Sean O’Sullivan",
+"spans": [
+[
+"2006",
+"2007"
+]
+]
+},
+{
+"mbid": "59d43da7-7e4e-4a0b-ab23-662f6d9452c3",
+"name": "Zachary Garren",
+"spans": [
+[
+"2007",
+"2010"
+]
+]
+},
+{
+"mbid": "1be7bc65-07e1-4df6-9546-304e5800293e",
+"name": "Kurt Travis",
+"spans": [
+[
+"2007",
+"2010"
+]
+]
+},
+{
+"mbid": "5a0df381-ba56-4348-b264-3da626cbccf2",
+"name": "Jason Ellis",
+"spans": [
+[
+"2008",
+"2009"
+]
+]
+},
+{
+"mbid": "de3d179a-a266-4fb6-9af4-7222e1277400",
+"name": "Tim Feerick",
+"spans": [
+[
+"2009",
+"2010"
+],
+[
+"2012",
+"2022"
+]
+]
+},
+{
+"mbid": "70a088cf-d64c-4a88-8b3b-749c0178c132",
+"name": "Josh Benton",
+"spans": [
+[
+"2010",
+"2014"
+]
+]
+},
+{
+"mbid": "e1acdbc3-d87a-47df-a267-d1db9b3faeb5",
+"name": "Tilian",
+"spans": [
+[
+"2012",
+"2024"
+]
+]
+},
+{
+"mbid": "bd57ee38-7937-4e09-8011-f453644a6d9a",
+"name": "Andrew Wells",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2024",
 null
 ]
 ]
@@ -46441,6 +48695,82 @@ null
 ]
 }
 ],
+"dashboard-confessional": [
+{
+"mbid": "68f112ce-77ad-4665-8b1e-420add035be8",
+"name": "Mike Marsh",
+"spans": [
+[
+"1999",
+"2015"
+]
+]
+},
+{
+"mbid": "6540e728-e18c-4ed4-b9f5-13bb7adf8040",
+"name": "Chris Carrabba",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "f872123d-d15d-459e-8c06-ea3cd95a8a4a",
+"name": "Daniel Bonebrake",
+"spans": [
+[
+"2000",
+"2003"
+]
+]
+},
+{
+"mbid": "18d0cbbe-c278-4075-a8c8-d8387238ab73",
+"name": "John Lefler",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "dc24c7a4-f38e-44df-93c5-3c5f8706e255",
+"name": "Scott Schoenbeck",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "844e07c4-ff7e-4f7a-bd73-a70f17016839",
+"name": "Henry Olmino",
+"spans": [
+[
+"2006",
+"2007"
+]
+]
+},
+{
+"mbid": "54ba38e4-87e8-49c3-9de3-7ece1ac5e1c9",
+"name": "Benjamin Homola",
+"spans": [
+[
+"2015",
+"2017"
+],
+[
+"2015",
+"2017"
+]
+]
+}
+],
 "datarock": [
 {
 "mbid": "b2acdbb5-ee2e-4b01-bc8d-c92a7dd187b7",
@@ -46458,6 +48788,108 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"daughters": [
+{
+"mbid": "640682c9-4f20-46c8-9753-1e121cd1dde4",
+"name": "Nicholas Andrew Sadler",
+"spans": [
+[
+"2002",
+"2003"
+],
+[
+"2004",
+"2009"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "6306d40f-35c0-45a4-8e92-5b04e575e157",
+"name": "Jeremy Wabiszczewicz",
+"spans": [
+[
+"2002",
+"2003"
+]
+]
+},
+{
+"mbid": "09416644-5740-445b-8ba8-c1ec0e2f8d04",
+"name": "Pat Masterson",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "af2e5f27-80eb-414d-8f39-193dcd216c66",
+"name": "Alexis S.F. Marshall",
+"spans": [
+[
+"2002",
+"2009"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "aaeb3bff-420a-410d-9c44-dfad2645eec9",
+"name": "Jon Syverson",
+"spans": [
+[
+"2002",
+"2009"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "ef6a195c-ce92-402f-b4f0-cd29df59a5d5",
+"name": "Perri Peet",
+"spans": [
+[
+"2003",
+"2004"
+]
+]
+},
+{
+"mbid": "9d28e24d-6c7e-42de-98c3-af3f20c102b9",
+"name": "Brent Frattini",
+"spans": [
+[
+"2003",
+"2007"
+]
+]
+},
+{
+"mbid": "c09b282c-b797-4eb3-973c-cb88b7c19a43",
+"name": "Samuel Moorehouse Walker",
+"spans": [
+[
+"2004",
+"2009"
+],
+[
+"2013",
 null
 ]
 ]
@@ -46712,6 +49144,60 @@ null
 "mbid": "172cf516-2e6c-4b90-9916-7a1738dd50e9",
 "name": "Tomas Asklund",
 "spans": [
+[
+"",
+null
+]
+]
+}
+],
+"days-n-daze": [
+{
+"mbid": "230d3acb-cf16-4c8b-8be1-9db6a2b89bb2",
+"name": "Geoff Bell",
+"spans": [
+[
+"2013",
+"2022"
+],
+[
+"2013",
+"2022"
+]
+]
+},
+{
+"mbid": "4483baec-a15a-487d-8325-ac369bd18d86",
+"name": "Meagan Melancon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9737a761-67a1-4b3b-929c-4a492b983e1a",
+"name": "Jesse Sendejas",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "55ce6225-0b2a-4ff7-9797-116798a8abbe",
+"name": "Whitney Flynn",
+"spans": [
+[
+"",
+null
+],
 [
 "",
 null
@@ -49155,6 +51641,58 @@ null
 ]
 }
 ],
+"defiance-ohio": [
+{
+"mbid": "6a44ee60-60d1-4ae9-8502-e539b45e0bd0",
+"name": "BZ Gibbs",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "751b4044-b1a0-4a53-b738-69c28b5e6204",
+"name": "Theo Hilton",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1b1ab4a1-a4e9-4153-9401-287b811a118b",
+"name": "Sherri Miller",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "62cf1844-9477-4da7-b342-24631a3699b0",
+"name": "Matt Tobey",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "61ed229b-b48f-4810-a103-6d3cc0888c1a",
+"name": "Ryan Woods",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "deftones": [
 {
 "mbid": "ed1c0daa-9cdb-4bd8-8f46-794ec0783544",
@@ -51564,6 +54102,48 @@ null
 "spans": [
 [
 "1996",
+null
+]
+]
+}
+],
+"devotchka": [
+{
+"mbid": "e5c9b2ef-1399-4bce-8d52-2755f089d629",
+"name": "Tom Hagerman",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "54353b0e-2fa2-40c2-8eac-44f416746c1c",
+"name": "Shawn King",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b2f69b29-f627-45bc-a43c-163d05d1aa7e",
+"name": "Jeanie Schroder",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "768dce3e-0ea9-4d69-97ab-514f447e25e9",
+"name": "Nick Urata",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -55481,6 +58061,28 @@ null
 ]
 }
 ],
+"doo-rag": [
+{
+"mbid": "2e8650d4-816a-4544-9a62-958462855170",
+"name": "Bob Log III",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2859ce55-2937-4641-ab80-e3759565dd77",
+"name": "Thermos Malling",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "doom": [
 {
 "mbid": "37113810-f0b0-4709-9a37-7cf12bc7a941",
@@ -56877,6 +59479,62 @@ null
 ]
 }
 ],
+"dritte-wahl": [
+{
+"mbid": "5ad00599-74f5-41c4-b216-1926ff4b05f7",
+"name": "Toralf Bornhöft",
+"spans": [
+[
+"1986",
+"1991"
+]
+]
+},
+{
+"mbid": "67221adb-a6e0-4b2c-99b9-eb75e202c358",
+"name": "Marko Busch",
+"spans": [
+[
+"1986",
+"2005"
+],
+[
+"1991",
+"2005"
+]
+]
+},
+{
+"mbid": "280411c3-5a59-46f4-9eb5-0fcc6989c776",
+"name": "Gunnar Schröder",
+"spans": [
+[
+"1986",
+null
+]
+]
+},
+{
+"mbid": "afe1292a-9969-489b-b70c-c8795485e3ad",
+"name": "Jörn Schröder",
+"spans": [
+[
+"1986",
+null
+]
+]
+},
+{
+"mbid": "82982800-fd37-4757-922c-1cd802cdb021",
+"name": "Stefan Ladwig",
+"spans": [
+[
+"2005",
+null
+]
+]
+}
+],
 "drive-by-truckers": [
 {
 "mbid": "bd7a65ff-a2df-497d-a1ed-aa561acae289",
@@ -58231,6 +60889,18 @@ null
 ]
 }
 ],
+"ea80": [
+{
+"mbid": "b03809a1-7a38-43ba-9f0d-0c40267e8859",
+"name": "Martin Kircher",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "eabs": [
 {
 "mbid": "8f51ad75-8c79-484c-b29e-abe1e0e79ecc",
@@ -58661,6 +61331,98 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"earth-crisis": [
+{
+"mbid": "43b29d15-7b4a-4c7d-99e7-6219e4429dd6",
+"name": "Kris Wiechmann",
+"spans": [
+[
+"1995",
+"1998"
+]
+]
+},
+{
+"mbid": "07a9190a-a6b4-4146-a750-dbe829db8a35",
+"name": "Scott Crouse",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "bdb861a6-7cfc-4a9c-9594-63fbc9c13b55",
+"name": "Erick Edwards",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "97f90ec8-64d1-4189-9d91-b35e488874ef",
+"name": "Ian Edwards",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cb0a458f-c7ab-4e42-88bc-dadf49d8df95",
+"name": "Karl Buechner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2e6d4188-4170-47e3-99df-f31358874cc0",
+"name": "Dennis Merrick",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "472790a5-1c5e-4cf6-b026-c09babf7e880",
+"name": "Ben Read",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "11d20044-250e-4b77-89b4-13427165b45f",
+"name": "Mike Ricardi",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "11d0cab9-61ce-4d15-9e48-b691be4972b9",
+"name": "Jim Winters",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -60133,6 +62895,70 @@ null
 ]
 }
 ],
+"eidola": [
+{
+"mbid": "44220ae2-e096-4df1-a101-aacba10b0ade",
+"name": "Matthew Dommer",
+"spans": [
+[
+"2011",
+null
+],
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "ef328c2a-9756-43b7-9462-06f428a9e5d9",
+"name": "Matthew Hansen",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "55b75c4b-d248-4dd3-a714-509c9507d386",
+"name": "James Johnson",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "bd57ee38-7937-4e09-8011-f453644a6d9a",
+"name": "Andrew Wells",
+"spans": [
+[
+"2011",
+null
+],
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "b78020b6-4001-48f3-b2bf-29c02363c85e",
+"name": "Sergio Medina",
+"spans": [
+[
+"2018",
+null
+],
+[
+"2018",
+null
+]
+]
+}
+],
 "eiffel-65": [
 {
 "mbid": "5a578188-781d-46a3-ac29-1974060702ad",
@@ -60937,6 +63763,126 @@ null
 ]
 }
 ],
+"electric-callboy": [
+{
+"mbid": "04b6a426-f82b-4725-b020-b070f72254d3",
+"name": "Michael Malitzki",
+"spans": [
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "009758c5-0cd5-4963-8383-3252c84c0538",
+"name": "Sebastian “Sushi” Biesler",
+"spans": [
+[
+"2010",
+"2020"
+]
+]
+},
+{
+"mbid": "92f2824e-7e9c-446c-9534-edbb453ef164",
+"name": "Daniel Haniß",
+"spans": [
+[
+"2010",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c74241d5-4492-4416-b41f-7d5793a20439",
+"name": "Daniel Klossek",
+"spans": [
+[
+"2010",
+null
+],
+[
+"2010",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4f2ebf80-64f0-4fc8-816b-441780188168",
+"name": "Pascal Schillo",
+"spans": [
+[
+"2010",
+null
+],
+[
+"2010",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7cd2dbf2-ef6f-4981-a46d-c752a106f236",
+"name": "Kevin Ratajczak",
+"spans": [
+[
+"2010",
+null
+],
+[
+"2010",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7c25ecad-1675-4cc1-999c-854e0b24fc92",
+"name": "David-Karl Friedrich",
+"spans": [
+[
+"2012",
+"2025"
+]
+]
+},
+{
+"mbid": "35e49c59-3b91-4cd2-b27c-b88dfd5873db",
+"name": "Nico Sallach",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "2831a6fb-851e-4ee7-97f5-aaa46a4f6e2f",
+"name": "Frank Zummo",
+"spans": [
+[
+"2025",
+null
+]
+]
+}
+],
 "electric-universe": [
 {
 "mbid": "54363d48-7228-4ba2-9a42-df949ecb26f7",
@@ -61645,6 +64591,48 @@ null
 ]
 }
 ],
+"emarosa": [
+{
+"mbid": "e3d96429-7f65-4f5d-9b36-c3b9d2da1a69",
+"name": "Chris Roberts",
+"spans": [
+[
+"2006",
+"2006"
+]
+]
+},
+{
+"mbid": "1d7fb1b2-e40a-4b47-9bec-c3a40beea2ce",
+"name": "Jonny Craig",
+"spans": [
+[
+"2007",
+"2011"
+]
+]
+},
+{
+"mbid": "f4386322-2ae9-4aed-820d-f740fa68dba5",
+"name": "Bradley Walden",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1c65c728-14dc-4080-b883-c1ffc1dfc1db",
+"name": "Bradley Scott Walden",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "emeralds": [
 {
 "mbid": "9cb75e85-f33a-4f49-9674-72940a94880c",
@@ -62254,6 +65242,64 @@ null
 "spans": [
 [
 "2018",
+null
+]
+]
+}
+],
+"enter-shikari": [
+{
+"mbid": "6e2e4417-589e-4099-a6b6-1226c05ffbba",
+"name": "Chris Batten",
+"spans": [
+[
+"1999",
+"2003"
+],
+[
+"2003",
+null
+]
+]
+},
+{
+"mbid": "517b1430-0b83-4130-ab66-e82c2ef81f43",
+"name": "Rou Reynolds",
+"spans": [
+[
+"1999",
+"2003"
+],
+[
+"1999",
+"2003"
+],
+[
+"2003",
+null
+]
+]
+},
+{
+"mbid": "30dbdbed-d60b-481a-aad2-cf5bc5c44f97",
+"name": "Rob Rolfe",
+"spans": [
+[
+"1999",
+"2003"
+],
+[
+"2003",
+null
+]
+]
+},
+{
+"mbid": "cf1b5fec-04ba-4fb4-b44e-063336cd1bfc",
+"name": "Rory Clewlow",
+"spans": [
+[
+"2003",
 null
 ]
 ]
@@ -64180,6 +67226,28 @@ null
 "spans": [
 [
 "2018",
+null
+]
+]
+}
+],
+"ex-models": [
+{
+"mbid": "1f644905-88e3-445b-80a3-93c2531709c6",
+"name": "Shahin Motia",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "56713806-1887-45d4-8f52-3245fcd0e3b1",
+"name": "Shahryar Motia",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -66727,6 +69795,88 @@ null
 ]
 }
 ],
+"fear-and-loathing-in-las-vegas": [
+{
+"mbid": "c83b34d5-1f5b-42ba-b68a-2ce65526a88c",
+"name": "Mashu",
+"spans": [
+[
+"2008",
+"2013"
+]
+]
+},
+{
+"mbid": "f765ec84-2d3a-4ca8-a81b-e2618d18b41f",
+"name": "Shun",
+"spans": [
+[
+"2008",
+"2018"
+]
+]
+},
+{
+"mbid": "0d1036fd-da90-43aa-8f88-682f69861fe5",
+"name": "Minami",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "60516b0d-2909-4bda-bf75-ea00b61d8d40",
+"name": "Taiki",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "7094eb0e-9111-4e65-b9a3-87fd60ff3563",
+"name": "Tomonori",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "5e72883c-d640-44f8-bbe7-150b98ac1ef8",
+"name": "So",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "952976c2-85a2-4574-a04e-c52a19b8fe0e",
+"name": "Kei",
+"spans": [
+[
+"2013",
+"2019"
+]
+]
+},
+{
+"mbid": "51608819-cb85-41c1-8b02-87662f418386",
+"name": "Tetsuya",
+"spans": [
+[
+"2019",
+null
+]
+]
+}
+],
 "fear-factory": [
 {
 "mbid": "b59e865f-4e5a-48dd-83e3-37a4575b4290",
@@ -67012,6 +70162,86 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"feine-sahne-fischfilet": [
+{
+"mbid": "d12f7714-54a7-4338-8d0e-5e97a9711227",
+"name": "Jacobus North",
+"spans": [
+[
+"2007",
+"2022"
+]
+]
+},
+{
+"mbid": "f257b3bf-5639-484a-8e44-c5596c15e7c9",
+"name": "Christoph Sell",
+"spans": [
+[
+"2007",
+"2022"
+],
+[
+"2007",
+"2022"
+]
+]
+},
+{
+"mbid": "9b1300dc-ab6c-48a4-bc2b-4f9b98d57a8b",
+"name": "Max Bobzin",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "d07ecb08-2ad7-4402-9b1c-7c45c48a4bd3",
+"name": "Kai Irrgang",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "8b4dc5f0-99c4-4136-8800-ca87fa069bd0",
+"name": "Monchi",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "a5ae1c82-cd63-4048-a085-717bc5fe250f",
+"name": "Olaf Ney",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "dce9e878-312d-4886-9d79-71d3a23541e1",
+"name": "Hauke Segert",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2022",
 null
 ]
 ]
@@ -67397,6 +70627,128 @@ null
 {
 "mbid": "7ad61ebe-d2e1-48f6-b334-bf8e5d26b252",
 "name": "Marco Prince",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"fiddler-s-green": [
+{
+"mbid": "64918b89-b549-41ab-bb6f-60515eaee27b",
+"name": "Tobias Rempe",
+"spans": [
+[
+"1991",
+"1995"
+]
+]
+},
+{
+"mbid": "87c168c3-73c2-45d2-acbd-ea4d88488027",
+"name": "Stefan Klug",
+"spans": [
+[
+"1991",
+null
+]
+]
+},
+{
+"mbid": "27c59e8f-1416-47f8-87c3-4e4ae586758e",
+"name": "Tobias Schäfer",
+"spans": [
+[
+"1995",
+"2000"
+]
+]
+},
+{
+"mbid": "6f62a2ec-7f07-4f3f-9149-ce7696f1ef69",
+"name": "Wolfram Kellner",
+"spans": [
+[
+"1995",
+"2001"
+]
+]
+},
+{
+"mbid": "85507acc-9b2a-48d3-9a1b-99069d6ee3b9",
+"name": "Tobias Heindl",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "6de08d03-7f7f-4e63-8c0f-88550aaa1d1d",
+"name": "Frank Jooss",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "b2fb5cd6-de26-4ec1-9549-8c05fda95208",
+"name": "Pat Prziwara",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "d70c428f-003d-4f48-9aca-b9adc23f7506",
+"name": "Robert Oppel",
+"spans": [
+[
+"",
+"1991"
+]
+]
+},
+{
+"mbid": "33f51a92-273a-4c11-854b-b69dd94cbdab",
+"name": "Eric Obst",
+"spans": [
+[
+"",
+"1995"
+]
+]
+},
+{
+"mbid": "6aea6fd8-fdf9-48db-84a4-e0d1f793e6ab",
+"name": "Peter Pathos",
+"spans": [
+[
+"",
+"2006"
+]
+]
+},
+{
+"mbid": "f568ecf3-7a3d-4578-8d12-0547c814bb4c",
+"name": "Ralf Albers",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cd961994-3f5a-4c88-bc45-ee78f4a65f09",
+"name": "Rainer Schulz",
 "spans": [
 [
 "",
@@ -68117,6 +71469,138 @@ null
 ]
 }
 ],
+"firewater": [
+{
+"mbid": "af1cede8-93fe-4244-a00d-e14443a2554c",
+"name": "Tod Ashley",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2c168a88-a29a-4f1b-8bac-ed7286e10405",
+"name": "Uri Brauner Kinrot",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a22c1ff-42c8-4c53-afa8-58f4766b9096",
+"name": "Duane Denison",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6f4c7509-8559-4c39-ae3f-3e54b5ea35ab",
+"name": "Yuval Gabay",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "154eb664-9e84-43b9-9a7a-26b7efe7e215",
+"name": "Kurt Hofman",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f2f6bb4c-0768-4d89-9ab4-609f984f0bf4",
+"name": "George Javori",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "20b96123-db47-4d09-a238-5ca339594985",
+"name": "Ori Kaplan",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7a610a17-7575-447a-ae39-a47d7e4fd365",
+"name": "תמיר מוסקט",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9377aa12-662e-4de8-bc54-c41611672ad8",
+"name": "Tim Otto",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "72707fac-9f81-4b7d-abdf-019840f997f2",
+"name": "David Ouimet",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "14093e0f-a84e-4731-9c19-691c4c8848fa",
+"name": "Hahn Rowe",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d497b4f3-782a-4dbc-8c3f-1572767ad855",
+"name": "Paul Wallfisch",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "93ed63b4-5dc3-4f4d-9a74-b891e0354b76",
+"name": "Jim Kimball",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "first-aid-kit": [
 {
 "mbid": "5ac4c70d-9f95-4188-ba5b-2593a1b988b8",
@@ -68606,6 +72090,48 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"flatfoot-56": [
+{
+"mbid": "e85accdb-5e23-4199-bf08-d50ae937eb84",
+"name": "Justin Bawinkel",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "4a7b4765-d3b3-4827-bc0e-5c9a99547b05",
+"name": "Kyle Bawinkel",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "13295850-cbc0-4001-bbb2-00869c353f16",
+"name": "Tobin Bawinkel",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "6fb5895c-7717-4779-9270-e1bcb36825ed",
+"name": "Joshua Robieson",
+"spans": [
+[
+"2001",
 null
 ]
 ]
@@ -73309,6 +76835,18 @@ null
 ]
 }
 ],
+"gee-tee": [
+{
+"mbid": "01f82cc0-db07-477e-8e41-4cb3d005b4fd",
+"name": "Gordo Blackers",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "gehenna": [
 {
 "mbid": "26003383-0057-48d2-a1bb-0b04e3bd069b",
@@ -73749,6 +77287,66 @@ null
 [
 "1997",
 "1999"
+]
+]
+}
+],
+"genghis-tron": [
+{
+"mbid": "f5de07f5-ff19-499c-bbec-60e0e8be97b7",
+"name": "Hamilton Jordan",
+"spans": [
+[
+"2004",
+"2010"
+],
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "11e8b1c9-9550-4f65-8138-73da511fb35e",
+"name": "Mookie Singerman",
+"spans": [
+[
+"2004",
+"2010"
+]
+]
+},
+{
+"mbid": "d1f2d803-f23c-498a-b527-572088595365",
+"name": "Michael Sochynsky",
+"spans": [
+[
+"2004",
+"2010"
+],
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "ce5d5027-ac3e-48c5-8366-420e09adaca6",
+"name": "Tony Wolski",
+"spans": [
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "519d13c5-0ff0-42f0-812a-67268a712da2",
+"name": "Nick Yacyshyn",
+"spans": [
+[
+"2020",
+null
 ]
 ]
 }
@@ -76135,6 +79733,18 @@ null
 ]
 }
 ],
+"golem": [
+{
+"mbid": "682495b1-5b48-4261-9027-7500f81055cc",
+"name": "Aaron Diskin",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "golpes-bajos": [
 {
 "mbid": "3c371b41-f4ab-489b-b561-8d364c93206b",
@@ -77125,6 +80735,78 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"good-charlotte": [
+{
+"mbid": "d8fd78cd-9cdd-4c5a-a426-81ca784b99ae",
+"name": "Aaron Escolopio",
+"spans": [
+[
+"1996",
+"2001"
+]
+]
+},
+{
+"mbid": "d1673e08-c8d9-466d-a74b-4cae609f5849",
+"name": "Benji Madden",
+"spans": [
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "42d67ddc-fe5e-425b-b37c-eb71340fc1ec",
+"name": "Joel Madden",
+"spans": [
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "5e2d0dd7-26b6-47ae-af57-c23162c39e45",
+"name": "Paul Thomas",
+"spans": [
+[
+"1996",
+null
+]
+]
+},
+{
+"mbid": "9eeb049f-d859-410e-b505-76c5f87499bc",
+"name": "Billy Martin",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "e62a6421-e60d-457a-809b-af5099663823",
+"name": "Chris Wilson",
+"spans": [
+[
+"2003",
+"2005"
+]
+]
+},
+{
+"mbid": "8c048a8e-17a6-452c-abf5-105b5c2680cc",
+"name": "Dean Butterworth",
+"spans": [
+[
+"2005",
+null
 ]
 ]
 }
@@ -78435,6 +82117,120 @@ null
 [
 "2012",
 "2016"
+]
+]
+}
+],
+"greenland-whalefishers": [
+{
+"mbid": "e5c67ecf-77d1-47cd-9ba8-c1c2f7e46646",
+"name": "Odin Døssland",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f5279d21-c904-416c-9dc9-2b20c7388e29",
+"name": "Arvid Grov",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7db6170a-440a-44e2-ae20-a99571a39f3e",
+"name": "Trond",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "04344830-57e8-45ca-9796-710ebcea8e1f",
+"name": "Atle-Hjørn Øien",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4ddbb74b-3128-4494-9811-eb5248355f61",
+"name": "Ørjan Risan",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "bff83360-2c1e-44dc-ab41-5ed96375dcef",
+"name": "Agnes Skollevoll",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c2971ef8-0944-49ae-aba9-09ab7bb5f8d1",
+"name": "Twosheds",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"grinderman": [
+{
+"mbid": "5db175ee-00e3-43d6-bbee-a3346e1c95e6",
+"name": "Martyn P. Casey",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "4aae17a7-9f0c-487b-b60e-f8eafb410b1d",
+"name": "Nick Cave",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "b083866c-6ef3-4c27-b360-7b601503c1e3",
+"name": "Warren Ellis",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "dc24f4fa-1b47-412f-891c-0f0a43664b8b",
+"name": "Jim Sclavunos",
+"spans": [
+[
+"2006",
+null
 ]
 ]
 }
@@ -80257,6 +84053,52 @@ null
 ]
 }
 ],
+"hail-the-sun": [
+{
+"mbid": "1b34b52e-5e40-44ec-b4bd-5ee68d61b388",
+"name": "Shane Gann",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "48c7e4c2-61db-4518-8f6d-c85d555c04cb",
+"name": "Aric Garcia",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "4c05ca76-a6be-49f4-be6e-49f7d19e713f",
+"name": "Donovan Melero",
+"spans": [
+[
+"2009",
+null
+],
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "0624004d-542f-4799-a266-7a9668d9a73d",
+"name": "John Stirrat",
+"spans": [
+[
+"2009",
+null
+]
+]
+}
+],
 "haim": [
 {
 "mbid": "73669ef9-9276-49d3-81d9-154f44ce3f85",
@@ -80865,6 +84707,28 @@ null
 ]
 }
 ],
+"hans-a-plast": [
+{
+"mbid": "d5e6fe35-2e49-46e1-a032-719f17c8839b",
+"name": "Annette Benjamin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "815ae127-6450-4f41-a6f8-4346a5e688f6",
+"name": "Bettina Schröder",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "hanson": [
 {
 "mbid": "91e4421a-cda6-4212-b5f4-cdbf6127f9ce",
@@ -81279,6 +85143,28 @@ null
 [
 "1978",
 "1979"
+]
+]
+}
+],
+"harms-way": [
+{
+"mbid": "3b272a96-bd97-43ce-a153-b61e32304b51",
+"name": "Bo Lueders",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "27366838-7ca4-4364-b31b-22c3b9816350",
+"name": "John Hoffman",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -82051,6 +85937,72 @@ null
 ]
 }
 ],
+"hawthorne-heights": [
+{
+"mbid": "673852eb-c960-40d0-8f5c-af7c08ae9938",
+"name": "Eron Bucciarelli",
+"spans": [
+[
+"2001",
+"2014"
+]
+]
+},
+{
+"mbid": "6381ae63-4935-472d-9e24-c77cf483583f",
+"name": "Micah Carli",
+"spans": [
+[
+"2001",
+"2015"
+]
+]
+},
+{
+"mbid": "5ce90fd9-b665-449a-8185-736c74cffac9",
+"name": "Matt Ridenour",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "da332f31-80c4-427b-b2e0-69202a19dea1",
+"name": "JT Woodruff",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "206cd690-c0a8-4619-80c5-73f8b4ccae29",
+"name": "Casey Calvert",
+"spans": [
+[
+"2002",
+"2007"
+]
+]
+},
+{
+"mbid": "82e65c26-7b93-4256-8407-86c50fd236ce",
+"name": "Mark McMillon",
+"spans": [
+[
+"2013",
+null
+],
+[
+"2013",
+null
+]
+]
+}
+],
 "haydamaky": [
 {
 "mbid": "b382f804-745a-48d4-b59b-60c27f3b2e82",
@@ -82058,6 +86010,62 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"head-wound-city": [
+{
+"mbid": "ac16054e-0915-48ee-89d9-296c8e439b51",
+"name": "Gabe Serbian",
+"spans": [
+[
+"2005",
+"2005"
+],
+[
+"2014",
+"2022"
+]
+]
+},
+{
+"mbid": "82179150-326a-4367-81ae-d4433ff59eab",
+"name": "Jordan Blilie",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "b42337c1-0c07-40bb-a972-1d61dfa67f97",
+"name": "Justin Pearson",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "5b7d2c3f-7961-414b-b26d-742766f6a657",
+"name": "Cody Votolato",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "20dc35ec-6cc1-4c66-98a3-4a6116cb3869",
+"name": "Nick Zinner",
+"spans": [
+[
+"2005",
 null
 ]
 ]
@@ -85739,6 +89747,252 @@ null
 ]
 }
 ],
+"horse-the-band": [
+{
+"mbid": "4e2b0ebf-7065-404c-b4d7-c1a70604f485",
+"name": "Risto Metso",
+"spans": [
+[
+"1998",
+"1999"
+]
+]
+},
+{
+"mbid": "a5702feb-d119-425c-b908-cbc7e2363a5d",
+"name": "Jason Robert Redmer",
+"spans": [
+[
+"1998",
+"1999"
+]
+]
+},
+{
+"mbid": "a24ce643-e6ac-4c45-9088-542499d91613",
+"name": "Adam Crook",
+"spans": [
+[
+"1998",
+"2002"
+]
+]
+},
+{
+"mbid": "45d6fa2f-ecb0-47a1-9420-ae2c348f3709",
+"name": "Erik Engstrom",
+"spans": [
+[
+"1998",
+null
+],
+[
+"2000",
+"2001"
+]
+]
+},
+{
+"mbid": "f5363cc6-6233-4bdb-942d-7ad6f57507a6",
+"name": "David Isen",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "00816064-5727-4f41-9b67-af9df993ce5f",
+"name": "Jeremy Elder",
+"spans": [
+[
+"1998",
+""
+]
+]
+},
+{
+"mbid": "1258d68c-b390-4ba4-ac2a-f94d0b70642c",
+"name": "Nicole",
+"spans": [
+[
+"1998",
+""
+]
+]
+},
+{
+"mbid": "ddcd6475-076b-4887-a2a9-a0b4b8abc498",
+"name": "Guy Morgenshtern",
+"spans": [
+[
+"1999",
+"2001"
+]
+]
+},
+{
+"mbid": "36d11598-8566-4d06-bd5a-9c54a058672a",
+"name": "Nathan Winneke",
+"spans": [
+[
+"2000",
+"2001"
+],
+[
+"2001",
+"2002"
+],
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "f5bbf13a-9a09-4dbb-b49b-5f4d019369fb",
+"name": "Jason Karuza",
+"spans": [
+[
+"2001",
+"2004"
+],
+[
+"",
+"2000"
+]
+]
+},
+{
+"mbid": "c30dea88-d7ca-469f-bfc6-134261214ff9",
+"name": "Mike Benitez",
+"spans": [
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "13488671-77ff-40ee-a97f-39bc914003e5",
+"name": "Andy Stokes",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "cb2e984b-3174-47d2-83fb-300e26330887",
+"name": "Alex Duddy",
+"spans": [
+[
+"2004",
+"2004"
+]
+]
+},
+{
+"mbid": "f4fb538d-ba1d-4d19-afca-8ca1f291c07f",
+"name": "Eli Green",
+"spans": [
+[
+"2004",
+"2006"
+]
+]
+},
+{
+"mbid": "860c9cc2-5516-43a7-8398-7e1e7cba00a4",
+"name": "Dashiell Han Arkenstone",
+"spans": [
+[
+"2004",
+"2008"
+]
+]
+},
+{
+"mbid": "9aced565-bd7c-4739-b0cb-ad619fcd6d64",
+"name": "Daniel Pouliot",
+"spans": [
+[
+"2004",
+"2004"
+],
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "952f17ef-9e8b-4a92-92d2-ec2e73f76559",
+"name": "Chris Prophet",
+"spans": [
+[
+"2006",
+"2008"
+]
+]
+},
+{
+"mbid": "a62bc5a7-2ff8-4c90-973a-0ab645ec7ec3",
+"name": "Jon Karel",
+"spans": [
+[
+"2008",
+"2008"
+]
+]
+},
+{
+"mbid": "be4bd019-b7fd-40a4-a791-b8e27c79b95f",
+"name": "Brian Grover",
+"spans": [
+[
+"2009",
+"2009"
+],
+[
+"2012",
+"2012"
+]
+]
+},
+{
+"mbid": "fa432f90-fce7-462a-97c6-3733339e29c0",
+"name": "Jeremiah Bignell",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "7fd57f3c-e7d6-42e9-8c80-efcac7ba7ed0",
+"name": "Ed Edge",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "18a10cf9-faf2-4a3f-b914-5f4b43ca0ef2",
+"name": "Jeremy",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "hot-chip": [
 {
 "mbid": "a5ac5696-10f8-411a-a677-57664828aa61",
@@ -86687,6 +90941,126 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"i-see-stars": [
+{
+"mbid": "ef65d388-fdd5-4c68-9a7e-4e669f7031e1",
+"name": "Zach Johnson",
+"spans": [
+[
+"2006",
+"2009"
+],
+[
+"2006",
+"2009"
+],
+[
+"2006",
+"2009"
+],
+[
+"2010",
+"2015"
+],
+[
+"2010",
+"2015"
+],
+[
+"2010",
+"2015"
+]
+]
+},
+{
+"mbid": "c4a55f06-34bc-4c4d-b889-8afb576f0864",
+"name": "Jimmy Gregerson",
+"spans": [
+[
+"2006",
+"2015"
+]
+]
+},
+{
+"mbid": "d9845c77-91d1-4789-89be-5d6d2017b468",
+"name": "Andrew Oliver",
+"spans": [
+[
+"2006",
+"2015"
+],
+[
+"2006",
+"2015"
+],
+[
+"2006",
+"2015"
+],
+[
+"2011",
+null
+],
+[
+"2015",
+null
+],
+[
+"2015",
+null
+]
+]
+},
+{
+"mbid": "02e2dfb9-8207-444c-9d13-78bf45c9ef98",
+"name": "Brent Allen",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "a7d1bf20-e640-4295-9d2e-671f2c002272",
+"name": "Devin Oliver",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "64f0d0fc-d7b5-4436-ae3a-59e1361b0f27",
+"name": "Jeff Valentine",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "b3a71637-a979-41e6-83e3-4142edca9dd9",
+"name": "Chris Moore",
+"spans": [
+[
+"2009",
+"2010"
+],
+[
+"2009",
+"2010"
+],
+[
+"2009",
+"2010"
 ]
 ]
 }
@@ -89763,6 +94137,82 @@ null
 {
 "mbid": "070dc796-f094-4e5a-a13a-ad5604321e92",
 "name": "Damon Kirkham",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"integrity": [
+{
+"mbid": "1f27f407-dbbb-4d9a-b186-fdf5a613a855",
+"name": "Dwid Hellion",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "b7befdca-a6f9-4440-8d24-95611017537a",
+"name": "Frank Novinec",
+"spans": [
+[
+"1994",
+"1998"
+]
+]
+},
+{
+"mbid": "56336e3b-4552-4ec0-aedb-af31c881eb22",
+"name": "Craig Martini",
+"spans": [
+[
+"1998",
+"2000"
+]
+]
+},
+{
+"mbid": "bcd5dc82-26de-4f95-b50f-397b7631feab",
+"name": "Steve Rauckhorst",
+"spans": [
+[
+"2002",
+"2003"
+],
+[
+"2005",
+"2010"
+]
+]
+},
+{
+"mbid": "ffd9d72f-243e-43c3-b082-dde5583e2112",
+"name": "John Comprix",
+"spans": [
+[
+"2003",
+"2003"
+]
+]
+},
+{
+"mbid": "e2d4a591-1097-4b83-a3c7-4bd5b203e4f9",
+"name": "Domenic Romeo",
+"spans": [
+[
+"2014",
+null
+]
+]
+},
+{
+"mbid": "e4c994e0-c654-4966-a8ed-803eb03bf16e",
+"name": "Joshua Brettell",
 "spans": [
 [
 "",
@@ -96717,6 +101167,18 @@ null
 ]
 }
 ],
+"kal": [
+{
+"mbid": "dc8bac8f-d3ff-49d6-a8a3-654952d2f55f",
+"name": "Branko Isaković",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "kaliber-44": [
 {
 "mbid": "b47deb5e-27be-463d-811d-8b3805766930",
@@ -99657,6 +104119,70 @@ null
 ]
 }
 ],
+"king-prawn": [
+{
+"mbid": "c1f54ddb-605c-4003-b106-1b24e5c4eba1",
+"name": "Babar Luck",
+"spans": [
+[
+"1993",
+"2003"
+]
+]
+},
+{
+"mbid": "e31de1d1-2a72-49f2-8fe2-8b0efbb4f93a",
+"name": "Hans Deville",
+"spans": [
+[
+"1993",
+"2003"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "edc99fa0-2835-45aa-b368-8d6cb769b499",
+"name": "Nikolai Jones",
+"spans": [
+[
+"1993",
+"2003"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "1780023f-d245-4432-8517-afdd429ba5c3",
+"name": "Al Rumjen",
+"spans": [
+[
+"1993",
+"2003"
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "7b11468b-725b-4a42-8b34-98bd041d29d3",
+"name": "Zac Chang",
+"spans": [
+[
+"2013",
+null
+]
+]
+}
+],
 "kings-of-leon": [
 {
 "mbid": "2d0b432c-d5fd-43e7-aa7f-4640d835c71b",
@@ -100817,6 +105343,38 @@ null
 {
 "mbid": "f28865c0-f071-4919-9c8a-3801c552fb06",
 "name": "Richie Seivwright",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"kommunity-fk": [
+{
+"mbid": "54c49b97-22bd-4e0e-998f-60ba4b9d7abf",
+"name": "Jason Falkner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ff248142-036d-46f0-9007-12340a4555d4",
+"name": "Patrick Mata",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0780dce4-94d0-40b9-ad84-4b0b12960802",
+"name": "Shane Talada",
 "spans": [
 [
 "",
@@ -102447,6 +107005,48 @@ null
 ]
 }
 ],
+"kultur-shock": [
+{
+"mbid": "cfbe877a-f788-4883-862f-d08be92867bc",
+"name": "Guy Davis",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3d65d720-57fa-4c76-b00f-dca4abd7ca19",
+"name": "Amy Denio",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d2cc894c-c29a-4c72-820a-0f33df91e4ca",
+"name": "Paris Hurley",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "81abf629-b48e-44cb-9ccf-128bf41d92b2",
+"name": "Matty Noble",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "kvelertak": [
 {
 "mbid": "a48b591b-80e6-47bb-8b49-0e699d807fc0",
@@ -102989,6 +107589,38 @@ null
 {
 "mbid": "07ca156e-4936-42fc-80a5-61364364b1c7",
 "name": "Natascha Wright",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"la-caravane-passe": [
+{
+"mbid": "1e69f557-9b25-46a4-bc99-2ee8e7a2e3a1",
+"name": "Ben Body",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ba7208c0-a4aa-4d41-b884-c29c1e4142dd",
+"name": "Thomas Feterman",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "dcdd02af-6f05-4b7e-a09d-19c275249376",
+"name": "Cyril Moret",
 "spans": [
 [
 "",
@@ -105009,6 +109641,28 @@ null
 ]
 }
 ],
+"left-lane-cruiser": [
+{
+"mbid": "f8692c11-1ba2-4e51-91ee-28712f620e2a",
+"name": "Brenn Beck",
+"spans": [
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "4661e35e-5953-4447-9b4b-cc929cb3609a",
+"name": "Fredrick \"Joe\" Evans IV",
+"spans": [
+[
+"2004",
+null
+]
+]
+}
+],
 "leftfield": [
 {
 "mbid": "c0e73898-fbe2-4d9f-b18c-ad7c6ac17f70",
@@ -105037,6 +109691,88 @@ null
 [
 "1990",
 "1999"
+]
+]
+}
+],
+"leftover-crack": [
+{
+"mbid": "ccda2fad-667a-4a30-8fc9-def86b1be332",
+"name": "Ara Babajian",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d7a2e430-b2ef-4174-b163-2fa40e5fcbd3",
+"name": "Ezra Kire",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "93be7a70-6573-4efc-90a6-40394e327bfe",
+"name": "Brad Logan",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "54f099e3-157f-42fb-8a64-0be00822224f",
+"name": "Chris Mann",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8c7ceddf-e642-4909-ba9d-ac5483285d3f",
+"name": "Donny Morris",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ad9b268e-66e6-41df-b66d-70602ae2edfa",
+"name": "Stza",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c8794ed2-e879-41db-8d66-250764800225",
+"name": "Veronica Pullis",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cb476c1d-f1e6-4aa5-94f8-05f801e1606d",
+"name": "Alec Baillie",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -106893,6 +111629,114 @@ null
 ]
 }
 ],
+"levellers": [
+{
+"mbid": "7a2aa6d3-333f-4ae6-bad5-ecfd1b52b2ae",
+"name": "Alan Miles",
+"spans": [
+[
+"1988",
+"1990"
+],
+[
+"1988",
+"1990"
+],
+[
+"1988",
+"1990"
+]
+]
+},
+{
+"mbid": "6b77c5b6-c465-4bcd-9ee2-b855255ef483",
+"name": "Mark Chadwick",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "e98ee996-096e-41de-894a-691af4a9be80",
+"name": "Jeremy Cunningham",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "c23aaba8-fdc5-4277-bd2c-810029cb7152",
+"name": "Charlie Heather",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "dee18767-ef8f-4a8e-854a-3c70c743f6aa",
+"name": "Jon Sevink",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "73e105ba-fd2c-4e9a-a38d-a880a31db23a",
+"name": "Simon Friend",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "bcbe46d7-28d6-46dd-869a-d30a20e19cc9",
+"name": "Dan Donnelly",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "9483d02c-73e4-4bad-9fee-4350436c5e27",
+"name": "Stephen Boakes",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b4410bbb-b111-4b25-8e72-f5a9f45bcef7",
+"name": "Matt Savage",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "lfo": [
 {
 "mbid": "db2521dc-726b-4bd1-8a45-cf0b43b7069a",
@@ -107713,6 +112557,148 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"link-80": [
+{
+"mbid": "6481f569-4553-447a-a22f-b04cf69b7c5d",
+"name": "Matt Bettinelli-Olpin",
+"spans": [
+[
+"1993",
+"1998"
+]
+]
+},
+{
+"mbid": "903c4b89-3442-42fe-b07f-29550f4831b3",
+"name": "Adam Pereira",
+"spans": [
+[
+"1993",
+"2000"
+]
+]
+},
+{
+"mbid": "788731e1-f795-4f9c-906b-9c74ff4d0254",
+"name": "Joey Bustos",
+"spans": [
+[
+"1993",
+"2002"
+]
+]
+},
+{
+"mbid": "b227711c-54cf-4e9e-b303-6908005f174f",
+"name": "Nick Traina",
+"spans": [
+[
+"1995",
+"1997"
+]
+]
+},
+{
+"mbid": "291958fe-d143-4dc3-ae6d-041c71f68e67",
+"name": "Brian Beggs",
+"spans": [
+[
+"1995",
+"1997"
+]
+]
+},
+{
+"mbid": "8335533f-d4a5-47a6-9d75-ad0a233334af",
+"name": "Aaron Nagel",
+"spans": [
+[
+"1995",
+"2002"
+]
+]
+},
+{
+"mbid": "a4e4625c-33eb-4a68-8886-56d0a096aa27",
+"name": "Jason Lechner",
+"spans": [
+[
+"1996",
+"2000"
+]
+]
+},
+{
+"mbid": "89ca4067-7e7a-4e2c-8254-a0584928d7a5",
+"name": "Stoney Moak",
+"spans": [
+[
+"1997",
+"1997"
+]
+]
+},
+{
+"mbid": "0040da0e-5162-4fed-ab50-696db38bc98e",
+"name": "Seth Blankenship",
+"spans": [
+[
+"1997",
+"2002"
+]
+]
+},
+{
+"mbid": "dee00ffc-abc0-4a1c-9634-5268cb41b204",
+"name": "Ryan Noble",
+"spans": [
+[
+"1997",
+"2002"
+]
+]
+},
+{
+"mbid": "a655538a-7a59-4bb9-8306-7d03e419c244",
+"name": "Adam Davis",
+"spans": [
+[
+"1998",
+"2002"
+]
+]
+},
+{
+"mbid": "11b11f72-2ad6-441e-b927-2a761b22639b",
+"name": "Ambrose Nzams",
+"spans": [
+[
+"2000",
+"2000"
+]
+]
+},
+{
+"mbid": "ce2ccaec-c52a-42f0-9fe9-cfb4ecd175ab",
+"name": "Steve Borth II",
+"spans": [
+[
+"2000",
+"2002"
+]
+]
+},
+{
+"mbid": "11906b6e-49e4-4ba2-a764-cac08708f792",
+"name": "Barry Krippene",
+"spans": [
+[
+"2000",
+"2002"
 ]
 ]
 }
@@ -113541,6 +118527,102 @@ null
 ]
 }
 ],
+"mad-caddies": [
+{
+"mbid": "98d7a82b-5bcb-4712-8855-8dbd7acdf5f2",
+"name": "Todd Rosenberg",
+"spans": [
+[
+"1995",
+"1999"
+],
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "aca28699-4327-4436-b424-2f4a232ecb5b",
+"name": "Carter Benson",
+"spans": [
+[
+"1995",
+"2002"
+]
+]
+},
+{
+"mbid": "9436d0b4-c389-4191-ab50-18a9d5ef9118",
+"name": "Sascha Lazor",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "a92c98d2-54f1-40af-824c-067145bbd4fe",
+"name": "Chuck Robertson",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "fac9107f-f3c0-4980-9e03-6fab3f7e388b",
+"name": "Mark Iversen",
+"spans": [
+[
+"",
+"2006"
+]
+]
+},
+{
+"mbid": "3690ef3a-e383-45ae-9f6d-a9cc2a8515bf",
+"name": "Brian Flenniken",
+"spans": [
+[
+"",
+"2008"
+]
+]
+},
+{
+"mbid": "3dc75d8d-7194-4784-8be7-0bf3b8760156",
+"name": "Keith Douglas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c43a5390-8cb3-4ede-be12-ad18e99fb48a",
+"name": "Jon Gazi",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a2a7fe4d-ed96-401b-abe3-db72fe301b2d",
+"name": "Eduardo Hernandez",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "mad-season": [
 {
 "mbid": "ddf488d8-f809-47a0-adb3-95bbc7aa20f0",
@@ -113645,6 +118727,122 @@ null
 [
 "1997",
 "1999"
+]
+]
+}
+],
+"madball": [
+{
+"mbid": "ab51d57f-5007-4ee4-8461-a4050f8d939d",
+"name": "Roger Miret",
+"spans": [
+[
+"1988",
+"1993"
+]
+]
+},
+{
+"mbid": "8eadfa85-ca19-4a47-9000-e27930e3b1e2",
+"name": "Freddy Cricien",
+"spans": [
+[
+"1988",
+null
+]
+]
+},
+{
+"mbid": "ebc05559-b4e0-4080-87d7-1c6672451491",
+"name": "Vinnie Stigma",
+"spans": [
+[
+"1988",
+""
+]
+]
+},
+{
+"mbid": "b1c9e446-88ba-4f2c-936e-4899bf1dc8c7",
+"name": "John Lafata",
+"spans": [
+[
+"1997",
+"2000"
+],
+[
+"2001",
+"2002"
+]
+]
+},
+{
+"mbid": "40bccd7f-a0ec-4314-87a0-d909ecd249fe",
+"name": "Jay Weinberg",
+"spans": [
+[
+"2010",
+"2010"
+]
+]
+},
+{
+"mbid": "b15dbb33-c987-417c-84ea-faefb2dfbcfc",
+"name": "Will Shepler",
+"spans": [
+[
+"",
+"1997"
+]
+]
+},
+{
+"mbid": "f38a411e-2e93-4ef8-9b25-bff6edc534ee",
+"name": "Mitts",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7b3a5661-ecdd-4a20-9c4a-0954274e1d04",
+"name": "Brendan Porray",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "af2b893b-fd44-43b3-a4b1-6f6b889edaeb",
+"name": "Hoya Roc",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4251ec6d-7ba1-4b1f-9aba-27197fa6aff0",
+"name": "Rigg Ross",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4a5ea7e6-9ffa-41ab-b32a-93682622f758",
+"name": "Walter Ryan",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -115023,6 +120221,28 @@ null
 ]
 }
 ],
+"makin-time": [
+{
+"mbid": "f324c058-e47a-4fd1-9105-edb06a27d83b",
+"name": "Martin Blunt",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2c5a5156-9e57-42e8-bd66-1e0c32e22ca8",
+"name": "Fay Hallam",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "makiza": [
 {
 "mbid": "0a4cbf4c-c41a-40dd-9aeb-f981955af7fa",
@@ -115138,6 +120358,38 @@ null
 ],
 [
 "1997",
+null
+]
+]
+}
+],
+"male": [
+{
+"mbid": "cf5acbc9-1357-4afd-9bec-067f73ffbf3c",
+"name": "Jürgen Engler",
+"spans": [
+[
+"1976",
+null
+]
+]
+},
+{
+"mbid": "eab5b8b7-507f-4da4-b370-247effc7c9be",
+"name": "Bernward Malaka",
+"spans": [
+[
+"1976",
+null
+]
+]
+},
+{
+"mbid": "07193a82-f839-40bc-9857-66c1c3fa31ca",
+"name": "Stefan Schwaab",
+"spans": [
+[
+"1976",
 null
 ]
 ]
@@ -118345,6 +123597,68 @@ null
 ]
 }
 ],
+"mayday-parade": [
+{
+"mbid": "ca0bd4af-fbff-4c53-a003-ba582a41f537",
+"name": "Jason Lancaster",
+"spans": [
+[
+"2005",
+"2007"
+]
+]
+},
+{
+"mbid": "3bb1c0c0-d670-44d2-bb93-248303f669fb",
+"name": "Brooks Betts",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "0f7ab523-957b-43a6-8fa0-3e49d058a4cb",
+"name": "Jake Bundrick",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "33b2d54f-18f1-44fc-b6d8-a5ec920cc3d3",
+"name": "Alex Garcia",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "046d4f68-6d71-42ff-b741-62ee67bdcfa1",
+"name": "Jeremy Lenzo",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "33e409fb-b94b-480b-bba7-f8195a07abf6",
+"name": "Derek Sanders",
+"spans": [
+[
+"2005",
+null
+]
+]
+}
+],
 "mayhem": [
 {
 "mbid": "dba66ac9-8255-4dd9-ae5f-e27fac611ee8",
@@ -119837,6 +125151,132 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"merauder": [
+{
+"mbid": "3c6c8642-d44e-4432-8944-c7f7cbdf36a7",
+"name": "Jorge Rosado",
+"spans": [
+[
+"1995",
+"2003"
+],
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "9801166a-bd5e-4fa0-90cd-2db2545ac5fc",
+"name": "Dylan Mikos",
+"spans": [
+[
+"2016",
+"2016"
+]
+]
+},
+{
+"mbid": "cd860e77-c5db-4bd3-a0f2-a63e5cc2f5cc",
+"name": "Joe Branciforte",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "42e2b2b0-70f2-47e7-84cf-f35652fab7eb",
+"name": "Javier Carpio",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "d403f658-db51-48b7-ac2c-1e02e3e8d69f",
+"name": "Dave Chavarri",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "8d92b3f4-3145-4264-b017-5598f0ff7abe",
+"name": "Rick Lopez",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "bd50e46a-abd2-4f6b-ad64-3b436d24241b",
+"name": "Michael MacIvor",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "278082b9-15a0-4512-8839-028ec730c815",
+"name": "Anthony Muccini",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "ef02c184-77ba-4a9c-83c1-4e5e431a8346",
+"name": "Pokey",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "97105c5f-4eef-4645-808e-0aaa1a48e41b",
+"name": "Dave Stafford",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "e93146fd-3486-4526-99c6-440a14d1ba2f",
+"name": "Eddie Sutton",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "b85d869b-efd2-4f10-bb43-e3cecd4c1281",
+"name": "Vinnie Vitale",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -125539,6 +130979,194 @@ null
 ]
 }
 ],
+"motion-city-soundtrack": [
+{
+"mbid": "b985815b-f93b-4c84-9c60-2b528766639a",
+"name": "Joshua Cain",
+"spans": [
+[
+"1997",
+"1997"
+],
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"2016"
+],
+[
+"1998",
+"2001"
+],
+[
+"1998",
+"2001"
+],
+[
+"1998",
+"2001"
+],
+[
+"2002",
+"2002"
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "3c724c9a-fdc8-458e-9825-cc72e5d72da3",
+"name": "Justin Courtney Pierre",
+"spans": [
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"1998"
+],
+[
+"1997",
+"2016"
+],
+[
+"1998",
+"2001"
+],
+[
+"1998",
+"2001"
+],
+[
+"1998",
+"2001"
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "fb07d7a0-798c-4538-b213-2d23e8e6a687",
+"name": "Andrew Gruhn",
+"spans": [
+[
+"1998",
+"1998"
+],
+[
+"1998",
+"1998"
+],
+[
+"1998",
+"1998"
+]
+]
+},
+{
+"mbid": "2601512f-77d3-47d7-9782-585fbe5fed60",
+"name": "Jesse Johnson",
+"spans": [
+[
+"2001",
+"2016"
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "d890dedb-e97a-4eca-bca3-ca298ae0821c",
+"name": "Tony Thaxton",
+"spans": [
+[
+"2002",
+"2013"
+],
+[
+"2016",
+"2016"
+],
+[
+"2016",
+"2016"
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "f7866ebe-46de-422e-9425-af1dfa5f6b15",
+"name": "Matthew Taylor",
+"spans": [
+[
+"2002",
+"2016"
+],
+[
+"2019",
+null
+],
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "e6a6d8dc-fa8d-4d5a-8f10-643dc218381c",
+"name": "Claudio Rivera",
+"spans": [
+[
+"2013",
+"2016"
+]
+]
+}
+],
 "motionless-in-white": [
 {
 "mbid": "5eaf12c5-1f0a-4ca8-9c47-9628d27a704c",
@@ -126821,6 +132449,68 @@ null
 ]
 }
 ],
+"murderdolls": [
+{
+"mbid": "01c13c36-3acd-4d7c-bbc0-8d4a14f8a14d",
+"name": "Ben Graves",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "8c83bc08-0833-4337-aed1-84908fd9cbb9",
+"name": "Eric Griffin",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "ba67b04a-0c85-45b0-93ee-0d0e66fc19df",
+"name": "Joey Jordison",
+"spans": [
+[
+"2002",
+"2004"
+],
+[
+"2002",
+"2004"
+],
+[
+"2002",
+"2004"
+],
+[
+"2002",
+"2004"
+],
+[
+"2010",
+"2011"
+]
+]
+},
+{
+"mbid": "239a6be5-3018-4bc9-9385-bbaf2c688b24",
+"name": "Wednesday 13",
+"spans": [
+[
+"2002",
+"2004"
+],
+[
+"2010",
+"2011"
+]
+]
+}
+],
 "muse": [
 {
 "mbid": "00fc124e-6645-4530-8d0b-7def83c5ee25",
@@ -126996,6 +132686,48 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"mxpx": [
+{
+"mbid": "b0bd1e18-503d-4172-b6bd-937793fcc417",
+"name": "Andy Husted",
+"spans": [
+[
+"1992",
+"1995"
+]
+]
+},
+{
+"mbid": "c0c7cb75-1124-4a15-b7e9-eb0fbec4566a",
+"name": "Yuri Ruley",
+"spans": [
+[
+"1992",
+"2010"
+]
+]
+},
+{
+"mbid": "e2bf48bd-cf01-46dd-ab43-2de25a762c30",
+"name": "Mike Herrera",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "f53c23ce-3320-4131-89f4-28a8148018a4",
+"name": "Tom Wisniewski",
+"spans": [
+[
+"1995",
 null
 ]
 ]
@@ -128867,6 +134599,30 @@ null
 ]
 }
 ],
+"neck": [
+{
+"mbid": "a15ab4b0-e229-4e80-80df-8416cebe9502",
+"name": "Jason R. Cook",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"neck-deep": [
+{
+"mbid": "33a0bbd9-c5c0-40e6-8ae3-e946d308b3bd",
+"name": "Ben Barlow",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "necromantia": [
 {
 "mbid": "73210a4c-c0be-4f8b-a230-a43d40f92fc2",
@@ -130357,6 +136113,68 @@ null
 ]
 }
 ],
+"new-found-glory": [
+{
+"mbid": "809789d1-0693-4913-ad33-2261de0ffd23",
+"name": "Cyrus Bolooki",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "d0941f23-9422-45ed-8ee4-b15e5315f21a",
+"name": "Joe Moreno",
+"spans": [
+[
+"1997",
+"1997"
+]
+]
+},
+{
+"mbid": "946b3756-e366-4712-b2a9-79d64386d164",
+"name": "Steve Klein",
+"spans": [
+[
+"1997",
+"2013"
+]
+]
+},
+{
+"mbid": "4ed8c877-0036-44c7-bf6f-4c9c8e8ccedb",
+"name": "Chad Gilbert",
+"spans": [
+[
+"1997",
+"2026"
+]
+]
+},
+{
+"mbid": "0dc9fef0-30a3-4a56-b32d-ee51ec3a3a3c",
+"name": "Ian Grushka",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "3f1cd3bf-6d2c-4138-b7a1-f7cee0359ea8",
+"name": "Jordan Pundik",
+"spans": [
+[
+"1997",
+null
+]
+]
+}
+],
 "new-kids-on-the-block": [
 {
 "mbid": "6828a086-87b6-4ee0-91ef-3b5f16ca0536",
@@ -130401,6 +136219,158 @@ null
 {
 "mbid": "7ad1c760-1df1-473b-96f9-82817fc554e6",
 "name": "Danny Wood",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"new-model-army": [
+{
+"mbid": "d33bc5f6-b690-46cf-ba5e-89dd835042cd",
+"name": "Phil Tompkins",
+"spans": [
+[
+"1980",
+"1980"
+]
+]
+},
+{
+"mbid": "0ddc1cc3-2a1c-4654-9689-8525c0c6440a",
+"name": "Rob Waddington",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+},
+{
+"mbid": "8dd734b0-55af-4043-9d6d-ba235c0c4751",
+"name": "Stuart Morrow",
+"spans": [
+[
+"1980",
+"1985"
+]
+]
+},
+{
+"mbid": "8d79ade1-5952-421e-a533-4b330f4e4f36",
+"name": "Justin Sullivan",
+"spans": [
+[
+"1980",
+null
+]
+]
+},
+{
+"mbid": "47f395ee-150f-4111-8e11-a1321c033838",
+"name": "Robert Heaton",
+"spans": [
+[
+"1982",
+"1998"
+]
+]
+},
+{
+"mbid": "b04ce64f-e3be-433c-8353-f3b3cb452e66",
+"name": "Moose Harris",
+"spans": [
+[
+"1985",
+"1990"
+]
+]
+},
+{
+"mbid": "e7e157c9-bef5-4aba-b8b8-cb05d5b651cf",
+"name": "Ed Alleyne‐Johnson",
+"spans": [
+[
+"1989",
+"1994"
+]
+]
+},
+{
+"mbid": "1c0c9124-aae2-4d1b-af55-2f10572b5837",
+"name": "Adrian Portas",
+"spans": [
+[
+"1990",
+"1992"
+]
+]
+},
+{
+"mbid": "ad1ac60d-b98e-4eeb-afeb-b50de5591c79",
+"name": "Nelson",
+"spans": [
+[
+"1990",
+"2012"
+]
+]
+},
+{
+"mbid": "965bf345-b854-427b-96d5-0e09ea6245ef",
+"name": "Dave Blomberg",
+"spans": [
+[
+"1992",
+"2005"
+]
+]
+},
+{
+"mbid": "b86a0bcd-7371-470c-a5a1-5055d9108010",
+"name": "Dean White",
+"spans": [
+[
+"1994",
+null
+]
+]
+},
+{
+"mbid": "2843fd43-72a7-4e3b-95c3-f038ee470dd6",
+"name": "Michael Dean",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "1b9ed00c-a6af-4ad0-b5e5-b7ce03b5f484",
+"name": "Marshall Gill",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "ebc22bbc-5e4a-4190-88fd-c70e8c6dca27",
+"name": "Ceri Monger",
+"spans": [
+[
+"2012",
+null
+]
+]
+},
+{
+"mbid": "d290c315-ac30-4da7-8108-dcd5ad4d83ca",
+"name": "Ricky Warwick",
 "spans": [
 [
 "",
@@ -133113,6 +139083,88 @@ null
 {
 "mbid": "4b461063-b796-4dc3-a76c-de0efe7ca6db",
 "name": "Umbi Maggi",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"normahl": [
+{
+"mbid": "8782650e-a3dd-4166-994d-c40233649c15",
+"name": "Lars Besa",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "66395b10-65d0-437a-acbc-a54f175574d9",
+"name": "Helmut Krizsan",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b85552ba-a3c3-4ca5-88fb-3539401491a1",
+"name": "Jürgen Pirpamer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "79fa3e64-cc7d-42b0-b54b-a6c5759234f4",
+"name": "Manny Rutzen",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "62387a4d-7052-46d7-b3b3-700296c219f0",
+"name": "Mick Scheuerle",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c39186e0-5357-4ff6-bf8d-439046a54710",
+"name": "Raimund Skobowsky",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a9c38553-ebbf-477f-b5d6-ae10760def13",
+"name": "Rüdiger Stamer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b5b1ce82-3bb3-4ec8-aa7a-2d61e457ac93",
+"name": "Jogi Venxion",
 "spans": [
 [
 "",
@@ -140327,6 +146379,90 @@ null
 ]
 }
 ],
+"panic-at-the-disco": [
+{
+"mbid": "7d326a6a-b4cf-422c-87b4-7d4908d139d8",
+"name": "Brent Wilson",
+"spans": [
+[
+"2004",
+"2006"
+]
+]
+},
+{
+"mbid": "f10f8200-9dec-4670-a1dd-eeba14f02def",
+"name": "Ryan Ross",
+"spans": [
+[
+"2004",
+"2009"
+]
+]
+},
+{
+"mbid": "3efdb042-6e1c-45f3-b66b-d56ce59f9025",
+"name": "Spencer Smith",
+"spans": [
+[
+"2004",
+"2015"
+]
+]
+},
+{
+"mbid": "fa9b664a-cfd0-4088-8ed4-a4d7045d351f",
+"name": "Brendon Urie",
+"spans": [
+[
+"2004",
+"2023"
+],
+[
+"2005",
+"2010"
+],
+[
+"2015",
+"2023"
+],
+[
+"2015",
+"2023"
+]
+]
+},
+{
+"mbid": "52dd5890-b068-499e-a192-6f3e9a4cee07",
+"name": "Jon Walker",
+"spans": [
+[
+"2006",
+"2009"
+]
+]
+},
+{
+"mbid": "f941b2b7-ddbe-4cf6-937b-ac7d8b2f5e91",
+"name": "Ian Crawford",
+"spans": [
+[
+"2009",
+"2012"
+]
+]
+},
+{
+"mbid": "de43ed95-80a3-4f72-96d0-ef24a661fb38",
+"name": "Dallon Weekes",
+"spans": [
+[
+"2010",
+"2015"
+]
+]
+}
+],
 "panic-kr": [
 {
 "mbid": "552d3421-4b3d-403b-82b1-a30e0d9dbcbc",
@@ -141796,6 +147932,68 @@ null
 "spans": [
 [
 "2003",
+null
+]
+]
+}
+],
+"pascow": [
+{
+"mbid": "cee27690-f2f8-4e8f-972a-d3085f005a0f",
+"name": "B.B.Blinn",
+"spans": [
+[
+"1998",
+"2004"
+]
+]
+},
+{
+"mbid": "217cf579-eb32-48a1-b361-13a5786fb015",
+"name": "Alex Pascow",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "01ca8054-c5f1-4571-880f-c3afd23c3ab6",
+"name": "Ollo Pascow",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "6854386e-a9f4-4f69-9b3b-d5604f9def0d",
+"name": "Swen Pascow",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "a9cb6a8f-cc7b-48d6-bd10-2a4afeba600e",
+"name": "Bieber",
+"spans": [
+[
+"2004",
+"2008"
+]
+]
+},
+{
+"mbid": "5bb2106c-6b0a-429e-8fee-b662de19c0e8",
+"name": "Flo Pascow",
+"spans": [
+[
+"2008",
 null
 ]
 ]
@@ -151857,6 +158055,110 @@ null
 ]
 }
 ],
+"ramshackle-glory": [
+{
+"mbid": "93951e76-60cf-44cd-a695-cb15a1f916b5",
+"name": "Nick Berger",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "209e879d-2c4c-4b79-bf10-4078bd90400d",
+"name": "Douglas Fur",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "32aa7585-db1d-482e-add6-8d19e512851f",
+"name": "Wyndham Maxwell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1c455a45-2822-495a-a3df-e9e55d31f147",
+"name": "Pat The Bunny",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c4b4c529-8f65-4939-a412-068117f1dc38",
+"name": "Luke Romano",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "34a2241b-2f67-400d-8b51-bb5c9da2065f",
+"name": "Michael Schneeweis",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "536a7629-947b-4a75-8fa9-750ddc5852a2",
+"name": "Michael Jordan Touchdown Pass",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "rancid": [
 {
 "mbid": "beaecc2d-20c7-4221-8fd2-682c82f0faab",
@@ -155185,6 +161487,18 @@ null
 ]
 }
 ],
+"roaring-jack": [
+{
+"mbid": "a1ac6ecd-3538-494c-b27c-9e1d4c5d6a46",
+"name": "Alistair Hulett",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "rodrigo-y-gabriela": [
 {
 "mbid": "e6d456f3-a45c-47f5-8093-be3bb3367c9f",
@@ -156056,6 +162370,78 @@ null
 "spans": [
 [
 "2013",
+null
+]
+]
+}
+],
+"royal-coda": [
+{
+"mbid": "f957fda8-4442-4da1-8f21-337486b54b25",
+"name": "Joseph Arrington",
+"spans": [
+[
+"2017",
+null
+]
+]
+},
+{
+"mbid": "b78020b6-4001-48f3-b2bf-29c02363c85e",
+"name": "Sergio Medina",
+"spans": [
+[
+"2017",
+null
+]
+]
+},
+{
+"mbid": "1be7bc65-07e1-4df6-9546-304e5800293e",
+"name": "Kurt Travis",
+"spans": [
+[
+"2017",
+null
+]
+]
+},
+{
+"mbid": "ee06d27b-a6e8-47be-aa65-071952cc38e4",
+"name": "Thomas Erak",
+"spans": [
+[
+"2018",
+"2018"
+]
+]
+},
+{
+"mbid": "5a0df381-ba56-4348-b264-3da626cbccf2",
+"name": "Jason Ellis",
+"spans": [
+[
+"2018",
+null
+]
+]
+},
+{
+"mbid": "bf74f886-ad4e-4e2c-ba72-795c9a5ed61e",
+"name": "Will Swan",
+"spans": [
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "17f2e5dc-be02-4b26-9a59-4e2868ec6988",
+"name": "Steffen Gotsch",
+"spans": [
+[
+"2020",
 null
 ]
 ]
@@ -159349,6 +165735,102 @@ null
 ]
 }
 ],
+"saosin": [
+{
+"mbid": "6e756ddb-b4ff-477f-856f-bba22a2f3024",
+"name": "Zach Kennedy",
+"spans": [
+[
+"2003",
+"2003"
+]
+]
+},
+{
+"mbid": "0fbfcb41-a2cd-4eac-a79a-7813202a09a1",
+"name": "Pat Magrath",
+"spans": [
+[
+"2003",
+"2003"
+]
+]
+},
+{
+"mbid": "eba4c290-2ce6-42c9-affd-5b1ffab84a8f",
+"name": "Anthony Green",
+"spans": [
+[
+"2003",
+"2004"
+],
+[
+"2014",
+"2023"
+]
+]
+},
+{
+"mbid": "de39e6fd-7dec-4697-af65-f45823987755",
+"name": "Justin Shekoski",
+"spans": [
+[
+"2003",
+"2015"
+]
+]
+},
+{
+"mbid": "bf76ef35-e384-44e1-9a35-39a16dacee2e",
+"name": "Beau Burchell",
+"spans": [
+[
+"2003",
+null
+]
+]
+},
+{
+"mbid": "01f18c9b-a7cb-482a-9591-2492edcdd18d",
+"name": "Chris Sorenson",
+"spans": [
+[
+"2003",
+null
+]
+]
+},
+{
+"mbid": "08363a53-ea4b-4ec2-8fb3-e1caed40037e",
+"name": "Cove Reber",
+"spans": [
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "775b06c9-75fa-4205-a896-15fa9ffd37aa",
+"name": "Phil Sgrosso",
+"spans": [
+[
+"2024",
+null
+]
+]
+},
+{
+"mbid": "8b561820-6b13-4b51-af95-ab4d1b41efd5",
+"name": "Alex Rodriguez",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "sarcofago": [
 {
 "mbid": "14eb1780-2346-4eb5-b958-d20ac26359ee",
@@ -159807,6 +166289,280 @@ null
 ]
 }
 ],
+"saves-the-day": [
+{
+"mbid": "08c10d9f-3ad6-4d69-b832-704b490bfeed",
+"name": "Justin Gaylord",
+"spans": [
+[
+"1994",
+"1997"
+]
+]
+},
+{
+"mbid": "70d146cb-92c7-4b2f-9d77-35fc0e01bc40",
+"name": "Chris Conley",
+"spans": [
+[
+"1994",
+"1998"
+],
+[
+"1994",
+null
+],
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "ae8cd535-692a-4450-b5b0-8c5cfe977c41",
+"name": "Bryan Newman",
+"spans": [
+[
+"1994",
+"2002"
+],
+[
+"1994",
+"2002"
+]
+]
+},
+{
+"mbid": "0f384260-3345-4388-a696-c74532f303ee",
+"name": "Anthony Anastasio",
+"spans": [
+[
+"1997",
+"1998"
+]
+]
+},
+{
+"mbid": "08138bf8-1b1c-41f5-a994-b4f5b21be9bf",
+"name": "Chris Zampella",
+"spans": [
+[
+"1997",
+"1998"
+]
+]
+},
+{
+"mbid": "751536cd-9a8b-4653-ab7d-8fb33983fcef",
+"name": "Sean McGrath",
+"spans": [
+[
+"1998",
+"1999"
+]
+]
+},
+{
+"mbid": "784fea02-92cc-4c4e-8154-1285762c800a",
+"name": "Ted Alexander",
+"spans": [
+[
+"1998",
+"2002"
+]
+]
+},
+{
+"mbid": "3ddcfe12-1304-49a5-aaf3-c17ffe5f043a",
+"name": "David Soloway",
+"spans": [
+[
+"1998",
+"2009"
+],
+[
+"1998",
+"2009"
+]
+]
+},
+{
+"mbid": "3681071a-8ee5-4fd9-8494-4616737e7bfb",
+"name": "Eben D'Amico",
+"spans": [
+[
+"1999",
+"2005"
+],
+[
+"1999",
+"2005"
+]
+]
+},
+{
+"mbid": "19de6d7c-c1d1-4940-a8c1-6ba655b6c676",
+"name": "Damon Atkinson",
+"spans": [
+[
+"2002",
+"2002"
+],
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "ac7a9db9-ffe8-409b-afc4-8548fbcea251",
+"name": "Alex Garcia-Rivera",
+"spans": [
+[
+"2002",
+"2002"
+],
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "0ffd6ca7-0d54-4ad0-952b-628e106904c1",
+"name": "Pete Parada",
+"spans": [
+[
+"2002",
+"2007"
+],
+[
+"2002",
+"2007"
+]
+]
+},
+{
+"mbid": "e7f3669a-45cb-4af2-be98-a3f7fa4e588f",
+"name": "Reed Black",
+"spans": [
+[
+"2003",
+"2005"
+]
+]
+},
+{
+"mbid": "cf34880a-aa37-4d96-a54d-c57fe00c6461",
+"name": "Manuel Carrero",
+"spans": [
+[
+"2005",
+"2009"
+]
+]
+},
+{
+"mbid": "42c3124a-fa12-4e3f-a373-6bc155dd416f",
+"name": "Durijah Lang",
+"spans": [
+[
+"2007",
+"2009"
+],
+[
+"2007",
+"2009"
+]
+]
+},
+{
+"mbid": "d2107b70-5e39-4539-8ac0-82ab456822c4",
+"name": "Arun Bali",
+"spans": [
+[
+"2009",
+null
+],
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "79247aea-ac03-4d89-8405-329f3a0fe3cf",
+"name": "Spencer Peterson",
+"spans": [
+[
+"2009",
+"2010"
+],
+[
+"2009",
+"2010"
+]
+]
+},
+{
+"mbid": "0c2df5f8-883d-4ef8-92c8-75dd6bd7234a",
+"name": "Rodrigo Palma",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "a4dcea7f-780b-48ed-b413-3506d0f8830e",
+"name": "Thomas Hunter",
+"spans": [
+[
+"2009",
+"2009"
+]
+]
+},
+{
+"mbid": "5085e269-ab2b-4df9-aa44-743bcc6037d6",
+"name": "Alexander Kent",
+"spans": [
+[
+"2009",
+"2009"
+]
+]
+},
+{
+"mbid": "e6a6d8dc-fa8d-4d5a-8f10-643dc218381c",
+"name": "Claudio Rivera",
+"spans": [
+[
+"2010",
+"2013"
+],
+[
+"2020",
+null
+]
+]
+},
+{
+"mbid": "fb82f9af-96f1-4784-8b46-2adc5f9e8c9d",
+"name": "Dennis Wilson",
+"spans": [
+[
+"2013",
+"2020"
+],
+[
+"2013",
+"2020"
+]
+]
+}
+],
 "savoy-brown": [
 {
 "mbid": "a2a1adcd-ac4b-4285-a175-70ae118a5f4c",
@@ -160039,6 +166795,310 @@ null
 [
 "2004",
 "2005"
+]
+]
+}
+],
+"say-anything": [
+{
+"mbid": "b3e2c240-9ed1-4c98-b3c0-073f3f840cd4",
+"name": "Max Bemis",
+"spans": [
+[
+"2000",
+"2000"
+],
+[
+"2000",
+"2000"
+],
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "6f38d7f6-9e5c-4184-9a34-422eb2914253",
+"name": "Josh Eichenstein",
+"spans": [
+[
+"2000",
+"2000"
+]
+]
+},
+{
+"mbid": "90341c9d-b5a5-4abc-8796-2a0ac97a244b",
+"name": "Evan Span",
+"spans": [
+[
+"2000",
+"2001"
+]
+]
+},
+{
+"mbid": "23ee1bb0-969a-4416-a425-277ddb04cfe3",
+"name": "Michael Levin",
+"spans": [
+[
+"2000",
+"2002"
+]
+]
+},
+{
+"mbid": "ecd60a07-1262-42ee-839a-b1256a54cee4",
+"name": "Coby Linder",
+"spans": [
+[
+"2000",
+"2012"
+],
+[
+"2000",
+"2012"
+],
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "456a3ab9-54ee-4974-8a16-c151e8436e25",
+"name": "Dan DeLauro",
+"spans": [
+[
+"2003",
+"2004"
+]
+]
+},
+{
+"mbid": "94bfdfbc-6b96-4252-a267-53c75a3f8db4",
+"name": "Casper Adams",
+"spans": [
+[
+"2003",
+"2005"
+]
+]
+},
+{
+"mbid": "19a72caf-756b-4033-8f90-92cdd9428e28",
+"name": "Alex Hedrick",
+"spans": [
+[
+"2004",
+"2004"
+]
+]
+},
+{
+"mbid": "b5347301-fbc5-4dfc-ac6c-fbac2a00933a",
+"name": "Kevin Seaton",
+"spans": [
+[
+"2004",
+"2005"
+],
+[
+"2004",
+"2005"
+]
+]
+},
+{
+"mbid": "bf270008-2337-4bf0-9685-bc854e8198db",
+"name": "Alex Kent",
+"spans": [
+[
+"2004",
+"2010"
+],
+[
+"2004",
+"2010"
+],
+[
+"2016",
+"2016"
+],
+[
+"2016",
+"2016"
+],
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "df7999b9-8bf2-4d9c-9639-72b8f303c50f",
+"name": "Jake Turner",
+"spans": [
+[
+"2005",
+"2014"
+],
+[
+"2005",
+"2014"
+]
+]
+},
+{
+"mbid": "9b674acb-af06-461e-8c46-a7583465eb0c",
+"name": "Jeff Turner",
+"spans": [
+[
+"2005",
+"2014"
+],
+[
+"2005",
+"2014"
+]
+]
+},
+{
+"mbid": "58b14efe-c707-4e36-97ba-9acaf884dcff",
+"name": "Parker Case",
+"spans": [
+[
+"2005",
+"2018"
+],
+[
+"2005",
+"2018"
+],
+[
+"2005",
+"2018"
+],
+[
+"2022",
+null
+],
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "1e9a851a-8888-4ce5-88a3-6b2d66645f7c",
+"name": "Adam T. Siska",
+"spans": [
+[
+"2011",
+"2013"
+]
+]
+},
+{
+"mbid": "72e5a7b5-12f4-4a2d-bb9b-8358726dccd3",
+"name": "Kenny Bridges",
+"spans": [
+[
+"2013",
+"2017"
+],
+[
+"2013",
+"2017"
+]
+]
+},
+{
+"mbid": "7a93d79b-dac5-4229-bac0-029551128f6f",
+"name": "Reed Murray",
+"spans": [
+[
+"2013",
+"2017"
+],
+[
+"2013",
+"2017"
+]
+]
+},
+{
+"mbid": "8046c67a-d4c0-492e-9a26-4b5be74bc0ae",
+"name": "Garron DuPree",
+"spans": [
+[
+"2013",
+"2018"
+]
+]
+},
+{
+"mbid": "20f407e8-2ccb-45b1-87bf-9f50ea8214ab",
+"name": "Remington Dupree",
+"spans": [
+[
+"2017",
+"2018"
+],
+[
+"2017",
+"2018"
+]
+]
+},
+{
+"mbid": "e7d1799c-7392-43e4-9a22-cf4e857c1cb8",
+"name": "Karl Kuehn",
+"spans": [
+[
+"2018",
+"2018"
+]
+]
+},
+{
+"mbid": "a0faf3c5-6e5c-4743-aefe-eab8a6639ae0",
+"name": "Fred Mascherino",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "5ceb308d-d5c6-4d19-b333-c5b2bd72eb46",
+"name": "Brian Warren",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2022",
+null
 ]
 ]
 }
@@ -161085,6 +168145,128 @@ null
 ]
 }
 ],
+"screeching-weasel": [
+{
+"mbid": "038d8767-967e-4cde-b703-419d40643e3f",
+"name": "John 'Jughead' Pierson",
+"spans": [
+[
+"1986",
+"2001"
+]
+]
+},
+{
+"mbid": "bdce6736-8bc6-4818-8fd7-781822b674a9",
+"name": "Ben Weasel",
+"spans": [
+[
+"1986",
+null
+]
+]
+},
+{
+"mbid": "ae40aa3a-2f5e-4574-97ec-ac91b34a650b",
+"name": "Brian Vermin",
+"spans": [
+[
+"1988",
+"1989"
+]
+]
+},
+{
+"mbid": "2aab7926-93db-45ba-bbf7-eea0fe8af3d4",
+"name": "Dan Panic",
+"spans": [
+[
+"1991",
+"1996"
+]
+]
+},
+{
+"mbid": "00a77fc9-cb4a-4206-878b-f9f0b21934c8",
+"name": "Dan Lumley",
+"spans": [
+[
+"1996",
+"2001"
+]
+]
+},
+{
+"mbid": "551d401b-d4ba-499f-a7dc-7c036ac475aa",
+"name": "Justin Perkins",
+"spans": [
+[
+"2008",
+"2011"
+]
+]
+},
+{
+"mbid": "21c1ae39-ccbb-402e-8c35-bac360c9594f",
+"name": "Dave Klein",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8593e5c4-c146-4949-8924-0d080fac0bec",
+"name": "Vince Vogel",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d6c0b7fd-c3f4-4cc4-a26a-41438702cc22",
+"name": "Zac Damon",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "abcbcb2a-f783-4300-ba85-3cb1a32c6b2b",
+"name": "Mass Giorgini",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "cf99c0ca-6b29-4dbe-8969-5aace0a2de35",
+"name": "Danny Vapid",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "abe22da0-06d5-448d-a63f-30e0a79bbe5d",
+"name": "Douglas Ward",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "scritti-politti": [
 {
 "mbid": "cc8f920b-2681-4eee-9985-0ee1f87b023c",
@@ -161328,6 +168510,118 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"secret-affair": [
+{
+"mbid": "935b93ed-71b0-4e26-bf1a-b86a69d26756",
+"name": "Seb Shelton",
+"spans": [
+[
+"1978",
+"1980"
+]
+]
+},
+{
+"mbid": "ef87f549-5dc6-4e5a-9c59-3763f0d9ca0a",
+"name": "Dave Winthrop",
+"spans": [
+[
+"1979",
+"1982"
+],
+[
+"2002",
+"2008"
+]
+]
+},
+{
+"mbid": "550ec4d0-a723-482b-9ef9-2953a92b645d",
+"name": "David Cairns",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c97203a3-b114-450e-a23a-ef01cfdd3b4c",
+"name": "Ian Page",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"secret-band": [
+{
+"mbid": "ce6a5477-205c-4f39-ab3c-9168707848cd",
+"name": "Eric Lodge",
+"spans": [
+[
+"2011",
+"2013"
+]
+]
+},
+{
+"mbid": "59b0b5f4-7329-4cd1-a78c-ebea4ba83880",
+"name": "Jon Mess",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "d1d87e18-04b7-40bf-a280-6feb81421834",
+"name": "Matt Mingus",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "bf74f886-ad4e-4e2c-ba72-795c9a5ed61e",
+"name": "Will Swan",
+"spans": [
+[
+"2011",
+null
+],
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "f63efc46-0527-4463-8204-a07034416bac",
+"name": "Martin Bianchini",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "a81d29da-5118-4a02-8c00-3c0ad57bc792",
+"name": "Jordan McCoy",
+"spans": [
+[
+"2013",
 null
 ]
 ]
@@ -162041,6 +169335,128 @@ null
 ]
 }
 ],
+"sex-gang-children": [
+{
+"mbid": "8afa2c39-0404-46f5-a853-51fe2f1ac07b",
+"name": "Ray Mondo",
+"spans": [
+[
+"1983",
+"1984"
+]
+]
+},
+{
+"mbid": "3b570a80-9c4a-4c0b-bf7b-86bd68eb619b",
+"name": "Simon Boswell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c3d71fb1-922f-403d-ba9d-13bf76ca8fea",
+"name": "Cam Campbell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "669c1651-34b4-4e3c-b888-30819d2e152e",
+"name": "Andy Cousin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a0fc15f4-4ab9-404e-81a9-d1e471fc0757",
+"name": "William Faith",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1f79a0e1-3f3a-4dc5-8066-d4fbf3e593ab",
+"name": "Terry MacLeay",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "20175f91-3f44-4edd-b12d-00747aa5e523",
+"name": "Kevin Matthews",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f31ae14d-b6a3-41cf-ae98-d46da77f1939",
+"name": "Nigel Preston",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cdb30023-64c1-4d91-85a8-9b600371a565",
+"name": "Dave Roberts",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "96795f60-0b1b-40ba-9b6e-969bcd6a9f85",
+"name": "Matthew Saw",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ed0a899e-8eea-47be-94f5-472cf3aca67f",
+"name": "Andi Sex Gang",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "39d2604b-e190-4b29-8deb-77af0d6b32ee",
+"name": "Rob Stroud",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "sex-pistols": [
 {
 "mbid": "804088ed-13ef-45c5-994f-a811371b3f4a",
@@ -162307,6 +169723,162 @@ null
 {
 "mbid": "2997ee92-d6f6-4979-8329-8452c5f17ee3",
 "name": "Paul Romanko",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"shai-hulud": [
+{
+"mbid": "1ec5efd2-929a-48f8-855c-fc6256694730",
+"name": "Jason Lederman",
+"spans": [
+[
+"1995",
+"1995"
+]
+]
+},
+{
+"mbid": "b655a47c-28f5-466d-aba1-4d607e4f598a",
+"name": "Damien Moyal",
+"spans": [
+[
+"1995",
+"1996"
+]
+]
+},
+{
+"mbid": "35360476-e8bc-411a-bee5-be9cbbeb0707",
+"name": "Oliver Chapoy",
+"spans": [
+[
+"1995",
+"1999"
+]
+]
+},
+{
+"mbid": "faf2720a-5006-412f-8fb6-abef4bb696eb",
+"name": "Steve Kleisath",
+"spans": [
+[
+"1995",
+"1999"
+]
+]
+},
+{
+"mbid": "7c9a653c-3511-433e-a639-b176ffb3bbbf",
+"name": "Matt Fox",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "4ed8c877-0036-44c7-bf6f-4c9c8e8ccedb",
+"name": "Chad Gilbert",
+"spans": [
+[
+"1996",
+"1999"
+]
+]
+},
+{
+"mbid": "43c22eda-8673-4347-a431-fa954ecc41ee",
+"name": "Chris Hornbrook",
+"spans": [
+[
+"1999",
+"1999"
+]
+]
+},
+{
+"mbid": "cb3ef944-b63c-47e7-87c0-4c72e7b5fc98",
+"name": "Matt Mentley",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "0b059231-2886-4338-9b60-c43d7bda2213",
+"name": "Geert van der Velde",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "9bd38b10-148f-4d5c-844d-bc2322a9599e",
+"name": "Mike Shaw",
+"spans": [
+[
+"2000",
+"2000"
+]
+]
+},
+{
+"mbid": "159a5af3-f8de-4509-b082-f6a66155d8fe",
+"name": "Greg Thomas",
+"spans": [
+[
+"2007",
+"2008"
+]
+]
+},
+{
+"mbid": "bc21c667-3ace-4a25-84db-09c3de31277f",
+"name": "Matt Fletcher",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e457e576-5ce9-4ad5-bc3c-8bb8b90ac5d3",
+"name": "Spikey Goldbach",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "65d382d0-c28d-4c01-b02a-0f4f5aedc794",
+"name": "Chad Kishick",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b3664851-03b3-4c94-817b-bc56fffbed97",
+"name": "Tony Tintari",
 "spans": [
 [
 "",
@@ -163651,6 +171223,68 @@ null
 ]
 }
 ],
+"sianvar": [
+{
+"mbid": "b7431c93-d11e-43cf-984d-0ff1646ca2b6",
+"name": "Michael Littlefield",
+"spans": [
+[
+"2013",
+"2015"
+]
+]
+},
+{
+"mbid": "f957fda8-4442-4da1-8f21-337486b54b25",
+"name": "Joseph Arrington",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "b78020b6-4001-48f3-b2bf-29c02363c85e",
+"name": "Sergio Medina",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "4c05ca76-a6be-49f4-be6e-49f7d19e713f",
+"name": "Donovan Melero",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "bf74f886-ad4e-4e2c-ba72-795c9a5ed61e",
+"name": "Will Swan",
+"spans": [
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "b2afe8b5-8b2f-4da0-bd27-f511bc777811",
+"name": "Michael Franzino",
+"spans": [
+[
+"2015",
+"2018"
+]
+]
+}
+],
 "sick-of-it-all": [
 {
 "mbid": "f1549cac-a48c-4741-8edd-09c1016ada64",
@@ -164795,6 +172429,58 @@ null
 ]
 }
 ],
+"simple-plan": [
+{
+"mbid": "ce4a1937-31a1-4d2b-a18c-e2ac3780a062",
+"name": "David Desrosiers",
+"spans": [
+[
+"",
+"2020"
+]
+]
+},
+{
+"mbid": "7fbb08c5-61d1-42bb-8b16-5e989c8cccd1",
+"name": "Pierre Bouvier",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7bb22321-dfb0-48d8-a26e-e2613abca469",
+"name": "Chuck Comeau",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e0b6e704-e41a-41e0-b5ab-6242f9c9b910",
+"name": "Sebastien Lefebvre",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4c466fbc-e20e-4e1e-944d-30de953e9b6b",
+"name": "Jean-François Stinco",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "simply-red": [
 {
 "mbid": "4ed9caff-eba3-4176-9cc5-66a8c550ab4a",
@@ -165663,6 +173349,68 @@ null
 ]
 }
 ],
+"ska-p": [
+{
+"mbid": "95f87dd0-00a1-4345-b3dd-60a36b0aa7d7",
+"name": "Pako",
+"spans": [
+[
+"1994",
+"1998"
+]
+]
+},
+{
+"mbid": "850789c4-2bf7-43a4-85df-25c4a6ae8afe",
+"name": "Julio",
+"spans": [
+[
+"1994",
+null
+]
+]
+},
+{
+"mbid": "14b40ff0-b201-4e83-9a5a-b4b683279f8d",
+"name": "Kogote",
+"spans": [
+[
+"1994",
+null
+]
+]
+},
+{
+"mbid": "392a0ba0-2514-4185-9a97-d7548e395e80",
+"name": "Pulpul",
+"spans": [
+[
+"1994",
+null
+]
+]
+},
+{
+"mbid": "dbf70ec6-b572-4be0-91cb-ff79a172c1a9",
+"name": "Pipi",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "4d5e2578-4a15-479e-90d7-b12baf2709b6",
+"name": "Joxemi",
+"spans": [
+[
+"1996",
+"2005"
+]
+]
+}
+],
 "skaldowie": [
 {
 "mbid": "ca4c935c-c98d-4566-980e-0d39eb876423",
@@ -165727,6 +173475,38 @@ null
 {
 "mbid": "b2825493-bea8-4d77-b40e-3af85448af1d",
 "name": "Grzegorz Górkiewicz",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"skankin-pickle": [
+{
+"mbid": "83503857-8032-4500-b61f-3c02512e224a",
+"name": "Lars Nylander",
+"spans": [
+[
+"1993",
+"1996"
+]
+]
+},
+{
+"mbid": "e2f08b83-d18f-4755-8257-2a91d2ecdb73",
+"name": "Jay Vance",
+"spans": [
+[
+"1996",
+"1996"
+]
+]
+},
+{
+"mbid": "dc9e478d-9078-4653-a539-8a993221f66b",
+"name": "Mike Park",
 "spans": [
 [
 "",
@@ -167267,6 +175047,122 @@ null
 ]
 }
 ],
+"sleeping-with-sirens": [
+{
+"mbid": "593a728b-90a1-4e59-b401-34b77f78f8cc",
+"name": "Brian Calzini",
+"spans": [
+[
+"2009",
+"2009"
+]
+]
+},
+{
+"mbid": "33612c04-32b2-4267-a7ce-5e1bd197e777",
+"name": "Brandon McMaster",
+"spans": [
+[
+"2009",
+"2010"
+],
+[
+"2009",
+"2010"
+]
+]
+},
+{
+"mbid": "0e087b77-9c49-4df6-8d88-b4e191f3c785",
+"name": "Nick Trombino",
+"spans": [
+[
+"2009",
+"2010"
+],
+[
+"2009",
+"2010"
+]
+]
+},
+{
+"mbid": "5d0a44ee-c0f3-4c6e-a9a0-ae015a39a7de",
+"name": "Gabe Barham",
+"spans": [
+[
+"2009",
+"2019"
+],
+[
+"2009",
+"2019"
+]
+]
+},
+{
+"mbid": "fc6fb9f4-643d-476b-b09a-a691e351d5cf",
+"name": "Justin Hills",
+"spans": [
+[
+"2009",
+null
+],
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "08b24fae-6114-4af4-a10f-054e09ffc5b9",
+"name": "Kellin Quinn",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "58bf9c60-a21c-4885-951e-447653ed21bc",
+"name": "Jack Fowler",
+"spans": [
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "adadeb6b-622d-4f29-a00f-6c331a3258d0",
+"name": "Nick Martin",
+"spans": [
+[
+"2014",
+null
+],
+[
+"2014",
+null
+]
+]
+},
+{
+"mbid": "71a102b1-8c9b-44e8-a0fe-4b7be4bd859f",
+"name": "Tony Pizzuti",
+"spans": [
+[
+"2022",
+null
+],
+[
+"2022",
+null
+]
+]
+}
+],
 "sleepytime-gorilla-museum": [
 {
 "mbid": "9be52e57-bb7c-4af8-8c67-2eac0f537739",
@@ -167478,6 +175374,68 @@ null
 "spans": [
 [
 "2008",
+null
+]
+]
+}
+],
+"slime": [
+{
+"mbid": "1fa2fec9-abf7-4654-aeab-b32f781a28a0",
+"name": "Sven Räther",
+"spans": [
+[
+"1979",
+"1994"
+]
+]
+},
+{
+"mbid": "0246e222-b26d-4d74-b969-ab98e40e6387",
+"name": "Diggen",
+"spans": [
+[
+"1979",
+"2020"
+]
+]
+},
+{
+"mbid": "8ad2fa35-dfff-43e4-95e4-1e593f3ba8cf",
+"name": "Michael Mayer-Poes",
+"spans": [
+[
+"1979",
+null
+]
+]
+},
+{
+"mbid": "605e4e57-f943-4334-9518-2052b6ca28b6",
+"name": "Christian Mevs",
+"spans": [
+[
+"1980",
+null
+]
+]
+},
+{
+"mbid": "a92e0ed4-022f-45da-a599-b9189899c124",
+"name": "Stephan Mahler",
+"spans": [
+[
+"1981",
+"1994"
+]
+]
+},
+{
+"mbid": "ecb07ed9-22fa-4b7a-a73a-1873f66ca609",
+"name": "Alex Schwers",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -168383,6 +176341,78 @@ null
 {
 "mbid": "fe244e6d-1c11-4d34-b6c5-51f36f2fbac0",
 "name": "Turbo B.",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"snapcase": [
+{
+"mbid": "5479e597-3f14-4a80-b5da-fe3f56f85776",
+"name": "Joe Smith",
+"spans": [
+[
+"1991",
+"1992"
+]
+]
+},
+{
+"mbid": "a3ecd402-960c-4feb-9aa9-3f3e8aadadca",
+"name": "Scott Dressler",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ca9bfd9a-a698-4cc7-afaa-1da9814e5b8b",
+"name": "Dustin Perry",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9dc2d996-8a29-435b-926a-30beccc3ac51",
+"name": "Tim Redmond",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b0f05049-0632-4a27-ba60-776770321bca",
+"name": "Jon Salemi",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0640cd6f-5f30-4998-b644-7f1947b6a36a",
+"name": "Daryl Taberski",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8097578b-7027-4121-a834-29e454a0793c",
+"name": "Frank Vicario",
 "spans": [
 [
 "",
@@ -170061,6 +178091,88 @@ null
 ]
 }
 ],
+"some-girls": [
+{
+"mbid": "2f5fa6c8-459d-42a7-b3e2-042bd1fa2864",
+"name": "Christopher Sprague",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "0ce60eac-fa6f-4552-b4e8-e68c6ea34e80",
+"name": "Robert Moran",
+"spans": [
+[
+"2002",
+"2005"
+]
+]
+},
+{
+"mbid": "a9f1497a-1cc4-4e22-8ca5-9e3eb8ab437b",
+"name": "Sal Gallegos",
+"spans": [
+[
+"2002",
+"2007"
+]
+]
+},
+{
+"mbid": "b42337c1-0c07-40bb-a972-1d61dfa67f97",
+"name": "Justin Pearson",
+"spans": [
+[
+"2002",
+"2007"
+]
+]
+},
+{
+"mbid": "869442fe-d770-4809-aebd-2275b6890891",
+"name": "Wesley Eisold",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "380eeb70-0fbe-4e3f-a8d3-6405ebc77cd7",
+"name": "Charles Rowell",
+"spans": [
+[
+"2004",
+""
+]
+]
+},
+{
+"mbid": "1f2ba050-6c11-4d94-82e0-0ccef20aa62d",
+"name": "Nathan Joyner",
+"spans": [
+[
+"2005",
+""
+]
+]
+},
+{
+"mbid": "9d84672b-cd29-47e7-b8c8-0c36b8963946",
+"name": "Rockey Crane",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "son-kite": [
 {
 "mbid": "a91d9714-e6c4-4e44-8c6e-9b51f5bd5df2",
@@ -171681,6 +179793,78 @@ null
 ]
 }
 ],
+"specimen": [
+{
+"mbid": "c7136eca-afef-4cdd-b3df-5090aed5cede",
+"name": "Chris Bell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "af5dd7e9-f677-41fe-8529-9aed6a5921cc",
+"name": "Kimba Anderson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3fcd633e-0ed5-42ef-8068-b441e47f9367",
+"name": "Jon Klein",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "668e644d-440b-4a47-b247-35efb2087260",
+"name": "Kev Mills",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "646aa473-aee1-41fa-b6fc-7648343d4e1d",
+"name": "Jonny Slut",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b47c247c-0b63-4c95-9866-49116e2550bb",
+"name": "Jonathan Trevisick",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cd641cd2-a416-4872-a45b-4b8b83181e6c",
+"name": "Olli Wisdom",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "spice-girls": [
 {
 "mbid": "25b509ef-48ad-461b-a0bc-94cdddb8c919",
@@ -172615,6 +180799,18 @@ null
 {
 "mbid": "4d69e272-bc7d-4680-9d54-2520b61d8e8d",
 "name": "Anton Pearson",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"squire": [
+{
+"mbid": "995c945e-3dd2-475c-a1b6-7f8ff8df478b",
+"name": "Anthony Meynell",
 "spans": [
 [
 "",
@@ -173975,6 +182171,90 @@ null
 ]
 }
 ],
+"stolas": [
+{
+"mbid": "cc95b5d0-53fc-4e1f-99ce-1e249602de0c",
+"name": "Jason Weiche",
+"spans": [
+[
+"2011",
+"2015"
+],
+[
+"2011",
+"2015"
+],
+[
+"2018",
+"2018"
+],
+[
+"2018",
+"2018"
+]
+]
+},
+{
+"mbid": "df887052-14e7-4bcb-be9b-9e3e2c61526a",
+"name": "RJ Reynolds",
+"spans": [
+[
+"2011",
+"2017"
+],
+[
+"2018",
+"2018"
+]
+]
+},
+{
+"mbid": "e767e572-c09f-470c-be5d-902c8b8a18d1",
+"name": "Carlo Marquez",
+"spans": [
+[
+"2011",
+"2018"
+],
+[
+"2011",
+"2018"
+],
+[
+"2017",
+"2017"
+]
+]
+},
+{
+"mbid": "b78020b6-4001-48f3-b2bf-29c02363c85e",
+"name": "Sergio Medina",
+"spans": [
+[
+"2011",
+"2018"
+],
+[
+"2011",
+"2018"
+],
+[
+"2015",
+"2018"
+]
+]
+},
+{
+"mbid": "a9f20509-7cf0-4f8f-a978-b005d46eb319",
+"name": "Robert Lyons",
+"spans": [
+[
+"2017",
+"2018"
+]
+]
+}
+],
 "stolen-babies": [
 {
 "mbid": "1c9dc039-b6a4-4225-bc72-9cc4ac0a4111",
@@ -174375,6 +182655,28 @@ null
 ]
 }
 ],
+"strawberry-girls": [
+{
+"mbid": "59d43da7-7e4e-4a0b-ab23-662f6d9452c3",
+"name": "Zachary Garren",
+"spans": [
+[
+"2011",
+null
+]
+]
+},
+{
+"mbid": "6d6c3e80-36a5-43ed-8a84-70ea5485f877",
+"name": "Ben Rosett",
+"spans": [
+[
+"2011",
+null
+]
+]
+}
+],
 "stray-cats": [
 {
 "mbid": "9091e458-bace-43d9-97bd-9d281e18e995",
@@ -174587,6 +182889,58 @@ null
 [
 "2010",
 null
+]
+]
+}
+],
+"strife": [
+{
+"mbid": "e47911a6-1197-4b29-8ff1-5d7a3a21dc2c",
+"name": "Andrew Kline",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "33fddaf1-1cfb-4ccb-aedd-d405dd901882",
+"name": "Chad Peterson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ebad3806-e3f0-41c5-b32d-20988b31acbd",
+"name": "Rick Rodney",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d88dbf57-f818-4ac3-a42f-b24b40148124",
+"name": "Todd Turnham",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c117e211-c0f0-4062-a86b-7fa7df4bd460",
+"name": "Aaron Rossi",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -176123,6 +184477,96 @@ null
 ]
 }
 ],
+"sum-41": [
+{
+"mbid": "defcf2de-be9d-45f7-b6c9-ff6c46148786",
+"name": "Mark Spicoluk",
+"spans": [
+[
+"1996",
+"1999"
+]
+]
+},
+{
+"mbid": "78109727-f460-4779-9ecb-e284038b463a",
+"name": "Dave Baksh",
+"spans": [
+[
+"1996",
+"2006"
+],
+[
+"2015",
+"2025"
+]
+]
+},
+{
+"mbid": "073dad58-50e7-4c64-857a-18912332d68b",
+"name": "Steve Jocz",
+"spans": [
+[
+"1996",
+"2013"
+],
+[
+"1996",
+"2013"
+]
+]
+},
+{
+"mbid": "9a458130-4e20-4f29-aaee-99784f29c7f5",
+"name": "Deryck Whibley",
+"spans": [
+[
+"1996",
+"2025"
+]
+]
+},
+{
+"mbid": "40db9a7d-fb4e-4292-8dc3-37facc72e094",
+"name": "John Nicosia",
+"spans": [
+[
+"1997",
+"1998"
+]
+]
+},
+{
+"mbid": "f185972d-d28b-482b-8f10-305c30dfa85b",
+"name": "Jason McCaslin",
+"spans": [
+[
+"1999",
+"2025"
+]
+]
+},
+{
+"mbid": "9d38f711-6197-4bda-be5f-5af619811cf9",
+"name": "Tom Thacker",
+"spans": [
+[
+"2009",
+"2025"
+]
+]
+},
+{
+"mbid": "2831a6fb-851e-4ee7-97f5-aaa46a4f6e2f",
+"name": "Frank Zummo",
+"spans": [
+[
+"2015",
+"2025"
+]
+]
+}
+],
 "summoning": [
 {
 "mbid": "47b1cb10-9192-4aae-9f6d-cdaa731192b2",
@@ -176552,6 +184996,28 @@ null
 "spans": [
 [
 "1994",
+null
+]
+]
+}
+],
+"super-heroines": [
+{
+"mbid": "8e073534-bc65-461b-9931-b91c58badfce",
+"name": "Steve Darrow",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "48718492-5992-4840-be5e-b4c69918a035",
+"name": "Jill Emery",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -179067,6 +187533,152 @@ null
 ]
 }
 ],
+"t-s-o-l": [
+{
+"mbid": "ec77435e-f694-442c-b84b-0068990f9c40",
+"name": "Mitch Dean",
+"spans": [
+[
+"1983",
+"1998"
+]
+]
+},
+{
+"mbid": "e86672b1-bef7-4903-9a1c-d20e17fff82e",
+"name": "Joe Wood",
+"spans": [
+[
+"1983",
+"1999"
+],
+[
+"1983",
+"1999"
+]
+]
+},
+{
+"mbid": "e632aa58-4ea0-421b-839c-6fbd4a72e39f",
+"name": "Marshall Rohner",
+"spans": [
+[
+"1988",
+"1996"
+]
+]
+},
+{
+"mbid": "426f035e-2bc1-443a-a347-21721caa5b2e",
+"name": "Anthony “Tiny” Biuso",
+"spans": [
+[
+"2003",
+"2014"
+]
+]
+},
+{
+"mbid": "b9e14489-5ff8-4e89-a348-ceb228ed2ead",
+"name": "Chip Hanna",
+"spans": [
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "def0905f-8a13-450b-956e-d80799779820",
+"name": "Frank Agnew",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "34866e44-4148-4d35-acec-efef860fa2ca",
+"name": "Todd Barnes",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e257806d-aa49-4e31-b053-038bc5f603b6",
+"name": "Ron Emory",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8fd0e362-7491-4a6d-9a50-cc85b26b458a",
+"name": "Jack Grisham",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a964ab6f-2129-4b88-903d-8fd16e9e460c",
+"name": "Murphy Karges",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0b6d490c-69a8-4013-9517-7effadce943f",
+"name": "Greg Kuehn",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b6698116-28e9-4273-aa37-a233af5545bb",
+"name": "Jay O'Brien",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5546dd91-4f25-4a70-916a-9c2cb3d6c892",
+"name": "Mike Roche",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "bfc17322-c184-43e4-97f0-2326a0ded905",
+"name": "Scott Phillips",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "t-square": [
 {
 "mbid": "f5149723-6bc4-4309-a413-635573fdf71c",
@@ -179485,6 +188097,162 @@ null
 [
 "",
 "1995"
+]
+]
+}
+],
+"taking-back-sunday": [
+{
+"mbid": "7e635a1d-1f57-459d-8af9-1d31066e788c",
+"name": "Jesse Lacey",
+"spans": [
+[
+"1999",
+"1999"
+],
+[
+"1999",
+"2000"
+],
+[
+"1999",
+"2000"
+]
+]
+},
+{
+"mbid": "906bf563-38b6-44d0-bb8e-e81f83159ce8",
+"name": "Eddie Reyes",
+"spans": [
+[
+"1999",
+"2018"
+]
+]
+},
+{
+"mbid": "8b50f3a6-dda6-4f9b-889f-ec0a3ca95e59",
+"name": "Steven DeJoseph",
+"spans": [
+[
+"1999",
+"2001"
+],
+[
+"1999",
+"2001"
+]
+]
+},
+{
+"mbid": "f1ca344d-b6a3-49d3-8636-ca1afc2e4f74",
+"name": "Antonio Longo",
+"spans": [
+[
+"1999",
+"2001"
+]
+]
+},
+{
+"mbid": "882b6e43-d1dc-46df-9602-073d9919a550",
+"name": "John Nolan",
+"spans": [
+[
+"1999",
+"2003"
+],
+[
+"2010",
+null
+],
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "c59452df-897a-4841-8b3f-6dc84040e2d9",
+"name": "Adam Lazzara",
+"spans": [
+[
+"2000",
+"2001"
+],
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "5545151e-dc9c-4f42-aacf-535251fa486d",
+"name": "Shaun Cooper",
+"spans": [
+[
+"2001",
+"2003"
+],
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "11eb9054-4b81-4284-8e36-e7192f9f06d9",
+"name": "Mark O’Connell",
+"spans": [
+[
+"2001",
+null
+],
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "a0faf3c5-6e5c-4743-aefe-eab8a6639ae0",
+"name": "Fred Mascherino",
+"spans": [
+[
+"2003",
+"2007"
+]
+]
+},
+{
+"mbid": "93d9fdd7-0255-4458-a0fc-58581f01985c",
+"name": "Matthew Rubano",
+"spans": [
+[
+"2003",
+"2010"
+],
+[
+"2003",
+"2010"
+]
+]
+},
+{
+"mbid": "b1922dcb-68af-4654-9bc5-0626a83cfb35",
+"name": "Matthew Fazzi",
+"spans": [
+[
+"2008",
+"2010"
+],
+[
+"2008",
+"2010"
+],
+[
+"2008",
+"2010"
 ]
 ]
 }
@@ -180652,6 +189420,98 @@ null
 "",
 null
 ],
+[
+"",
+null
+]
+]
+}
+],
+"tav-falco-s-panther-burns": [
+{
+"mbid": "18b2f43a-fc98-4aab-b69c-eaaba41fecbc",
+"name": "Alex Chilton",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e0106f4e-4935-4941-9f2a-99f27c191e80",
+"name": "Jim Dickinson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f66c3f52-fe6c-44b5-844a-fff43cb729f3",
+"name": "Tav Falco",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a22937cc-a00a-4b32-a612-a33d29196d82",
+"name": "Grégoire Garrigues",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5d37eb05-3b4b-4dcf-a91f-0c7b89184d6e",
+"name": "Ross Johnson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8aa757f0-3329-412a-8351-c2061552e678",
+"name": "Tammo Lüers",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1d85f87a-845c-4909-b40d-50aef412a8da",
+"name": "Peter Mavrogeorgis",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4b02f2da-f3fc-482d-ac9e-03b337230894",
+"name": "Lorette Velvette",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "29ef0732-8028-40a2-a7ae-9590d4932bd6",
+"name": "Jack Yarber",
+"spans": [
 [
 "",
 null
@@ -181991,6 +190851,136 @@ null
 ]
 }
 ],
+"terror": [
+{
+"mbid": "b065c6e4-bb56-498f-9241-832e7e9d9d80",
+"name": "Matt Smith",
+"spans": [
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "3674e6ca-e504-4ffc-b08a-def263d5b59f",
+"name": "Todd Jones",
+"spans": [
+[
+"2002",
+"2004"
+]
+]
+},
+{
+"mbid": "9e089839-0550-4e8c-b7b4-ba150bdee462",
+"name": "Nick Jett",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "4ab1b4fb-f2fe-458c-a496-0de55c7bf3cb",
+"name": "Scott Vogel",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "081fa31f-3f52-4620-9652-6e9dd05d262d",
+"name": "Richard Thurston",
+"spans": [
+[
+"2002",
+"2003"
+]
+]
+},
+{
+"mbid": "85593d32-339e-4ac0-ab12-470c683083a4",
+"name": "Doug Weber",
+"spans": [
+[
+"2002",
+"2009"
+]
+]
+},
+{
+"mbid": "e2ef3978-97bd-4684-af86-12a5a29b6088",
+"name": "Erick Pressman",
+"spans": [
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "9b08a1c1-755c-4743-8821-06cdbd6f6d20",
+"name": "Carl Schwartz",
+"spans": [
+[
+"2003",
+"2005"
+],
+[
+"2003",
+"2005"
+]
+]
+},
+{
+"mbid": "b7befdca-a6f9-4440-8d24-95611017537a",
+"name": "Frank Novinec",
+"spans": [
+[
+"2004",
+"2006"
+]
+]
+},
+{
+"mbid": "a7687305-ef6f-483b-bfef-a778b18ef2a3",
+"name": "Jonathan Buske",
+"spans": [
+[
+"2005",
+"2008"
+],
+[
+"2005",
+"2008"
+]
+]
+},
+{
+"mbid": "5727804d-fd3a-4f6e-83ea-b97a7f5fcb5f",
+"name": "Jordan Posner",
+"spans": [
+[
+"2009",
+null
+]
+]
+},
+{
+"mbid": "5436a6f2-aa0b-4866-bf79-4305f8979954",
+"name": "Martin Stewart",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "terrorfakt": [
 {
 "mbid": "02026f1a-f019-4047-b453-4715666a5bc2",
@@ -182345,6 +191335,38 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"test-icicles": [
+{
+"mbid": "7a3c88c5-9a85-4bb7-ae09-08b563c09b72",
+"name": "Rory Attwell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "68eb8831-4d0b-4a2b-9209-3ccade5117f0",
+"name": "Devonté Hynes",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3e429ad6-3600-4d75-b5b4-03640da5b1c4",
+"name": "Sam Mehran",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -183309,6 +192331,72 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"the-all-american-rejects": [
+{
+"mbid": "fc61ac29-d1fc-4e4d-85aa-dcbba9e485c4",
+"name": "Tyson Ritter",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "6f3d3d5c-e93d-44f9-aac1-a179925bf367",
+"name": "Sebastian Tenorio-Vallejo",
+"spans": [
+[
+"2025",
+null
+],
+[
+"2025",
+null
+]
+]
+},
+{
+"mbid": "fdfd8d1e-7f27-4a0a-b2f5-3519cd647311",
+"name": "Chris Gaylor",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5bd3289f-8b19-4d02-b220-d3da78d61634",
+"name": "Mike Kennerty",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0550b219-ef22-4234-904a-b7d3eaf3624e",
+"name": "Nick Wheeler",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7ea49226-0f3d-471b-8d14-82ca4d09f743",
+"name": "Nickolas Wheeler",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -184745,6 +193833,108 @@ null
 ]
 }
 ],
+"the-birthday-party": [
+{
+"mbid": "ef5b3c69-4856-4caa-a8cc-e34663983a90",
+"name": "Phillip Calvert",
+"spans": [
+[
+"1980",
+"1982"
+]
+]
+},
+{
+"mbid": "633ec771-1192-4a63-9e19-2ee6a29d1d22",
+"name": "Mick Harvey",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+},
+{
+"mbid": "ae5077a5-bbcc-4195-b2a4-bd7cd4712f5a",
+"name": "Rowland S. Howard",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+},
+{
+"mbid": "9f1d70cc-f426-430a-97b1-04b23d006f86",
+"name": "Tracy Pew",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+},
+{
+"mbid": "4aae17a7-9f0c-487b-b60e-f8eafb410b1d",
+"name": "Nick Cave",
+"spans": [
+[
+"1980",
+"1983"
+]
+]
+},
+{
+"mbid": "83f4517b-db90-4069-ad28-83d804546a30",
+"name": "Chris Walsh",
+"spans": [
+[
+"1982",
+"1982"
+]
+]
+},
+{
+"mbid": "a50a1afa-23eb-4ba6-9faf-5dec260898ca",
+"name": "Barry Adamson",
+"spans": [
+[
+"1982",
+"1982"
+]
+]
+},
+{
+"mbid": "ccd0cba7-e7f2-43d7-a95b-c9605ea9fd12",
+"name": "Harry Howard",
+"spans": [
+[
+"1982",
+"1982"
+]
+]
+},
+{
+"mbid": "1de7d215-64a2-4726-863f-70487863cc62",
+"name": "Jeffrey Wegener",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+},
+{
+"mbid": "ecd1a124-62d1-460b-a544-31fd78e8d1bb",
+"name": "Des Heffner",
+"spans": [
+[
+"1983",
+"1983"
+]
+]
+}
+],
 "the-black-dahlia-murder": [
 {
 "mbid": "43e07812-b5ae-47d7-8eb2-e73062c12c00",
@@ -184955,6 +194145,68 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"the-blood-brothers": [
+{
+"mbid": "a2ce7a83-6c7c-47df-bf22-4bfdf6cd5b59",
+"name": "Devin Welch",
+"spans": [
+[
+"1997",
+"1999"
+]
+]
+},
+{
+"mbid": "82179150-326a-4367-81ae-d4433ff59eab",
+"name": "Jordan Blilie",
+"spans": [
+[
+"1997",
+"2007"
+]
+]
+},
+{
+"mbid": "a0b99dad-c6dd-4867-ade9-226352438808",
+"name": "Mark Gajadhar",
+"spans": [
+[
+"1997",
+"2007"
+]
+]
+},
+{
+"mbid": "88c00856-a10e-489c-9d4b-098400765b9b",
+"name": "Morgan Henderson",
+"spans": [
+[
+"1997",
+"2007"
+]
+]
+},
+{
+"mbid": "8516678f-de43-4150-b2bb-16f06e9744af",
+"name": "Johnny Whitney",
+"spans": [
+[
+"1997",
+"2007"
+]
+]
+},
+{
+"mbid": "5b7d2c3f-7961-414b-b26d-742766f6a657",
+"name": "Cody Votolato",
+"spans": [
+[
+"1999",
+"2007"
 ]
 ]
 }
@@ -185673,6 +194925,72 @@ null
 {
 "mbid": "724d3dbf-d75d-4528-870f-332641c3e1ac",
 "name": "Val Young",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"the-browning": [
+{
+"mbid": "b3ab9d3d-9037-4bed-b303-c44c6c52c265",
+"name": "Jonny McBee",
+"spans": [
+[
+"2005",
+null
+],
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "dd890e30-8a6d-4c90-ad64-5fb901f3c6f7",
+"name": "Brian Cravey",
+"spans": [
+[
+"2010",
+"2011"
+]
+]
+},
+{
+"mbid": "3ca7f568-e0fa-48d6-baa6-45dfa88242bd",
+"name": "Jesse Glidewell",
+"spans": [
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "089bfbf1-cf38-45ad-a72b-acf29e01c3d6",
+"name": "Noah “Shark” Robertson",
+"spans": [
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "821009da-40ce-4910-80a3-282208ef792a",
+"name": "Cody Stewart",
+"spans": [
+[
+"2012",
+null
+]
+]
+},
+{
+"mbid": "060b938b-9b39-4f4d-ab3c-2a16e8642aa6",
+"name": "Hardcore Keem",
 "spans": [
 [
 "",
@@ -186835,6 +196153,48 @@ null
 ]
 }
 ],
+"the-chords": [
+{
+"mbid": "603ac9ef-2963-42e3-b267-ab08336a0e7f",
+"name": "Billy Hassett",
+"spans": [
+[
+"1978",
+null
+]
+]
+},
+{
+"mbid": "2a3117e2-f095-4046-837e-4d011f4c53c2",
+"name": "Martin Mason",
+"spans": [
+[
+"1978",
+null
+]
+]
+},
+{
+"mbid": "23de40f9-2bc5-4986-872a-7d63cdd57f22",
+"name": "Chris Pope",
+"spans": [
+[
+"1978",
+null
+]
+]
+},
+{
+"mbid": "057f6a9d-a029-4c00-a149-35224be3ac92",
+"name": "Brett “Buddy” Ascott",
+"spans": [
+[
+"1979",
+null
+]
+]
+}
+],
 "the-cinematic-orchestra": [
 {
 "mbid": "6b70cec9-d58a-4adb-82b4-f6782a0ed1f7",
@@ -187396,6 +196756,22 @@ null
 "mbid": "5b0f26cc-1203-49d8-abe2-90bec87a2e71",
 "name": "Shabaka Hutchings",
 "spans": [
+[
+"",
+null
+]
+]
+}
+],
+"the-coneheads": [
+{
+"mbid": "5bde81b0-8f12-4f7c-9d2f-1036c4b6eb8e",
+"name": "Mark Winter",
+"spans": [
+[
+"",
+null
+],
 [
 "",
 null
@@ -189351,6 +198727,100 @@ null
 [
 "1965",
 "1973"
+]
+]
+}
+],
+"the-dreadnoughts": [
+{
+"mbid": "f7ab0920-8f33-4f53-bd89-2d5e3977befd",
+"name": "Kyle Taylor",
+"spans": [
+[
+"2007",
+""
+],
+[
+"2017",
+null
+]
+]
+},
+{
+"mbid": "5e96d33f-678e-4832-b72c-73e23592b1a5",
+"name": "Tegan Ceschi-Smith",
+"spans": [
+[
+"2017",
+null
+]
+]
+},
+{
+"mbid": "800911c1-5108-474c-bf68-61fb269c47b5",
+"name": "Marco Bieri",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7be6b834-eaff-4b50-9fb4-ddd9404d8b60",
+"name": "Andrew Hay",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0a004caf-cf8c-4b53-8487-ecdb476baae4",
+"name": "Drew Sexsmith",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1c7d5ab9-c525-4384-aca8-cef8c05bde45",
+"name": "Nicholas Smyth",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d7ec1e35-7347-4b5e-a213-17ccdb0ccd93",
+"name": "Katie Nordgren",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "3a6f30da-d8b7-4d2b-a8d3-2f4017e6164f",
+"name": "William Shand",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -191481,6 +200951,98 @@ null
 ]
 }
 ],
+"the-fall-of-troy": [
+{
+"mbid": "aa6f839e-f497-4d02-b0e4-b0054115564f",
+"name": "Tim Ward",
+"spans": [
+[
+"2002",
+"2007"
+],
+[
+"2002",
+"2007"
+],
+[
+"2013",
+""
+],
+[
+"2013",
+""
+]
+]
+},
+{
+"mbid": "ee06d27b-a6e8-47be-aa65-071952cc38e4",
+"name": "Thomas Erak",
+"spans": [
+[
+"2002",
+"2010"
+],
+[
+"2013",
+null
+],
+[
+"2013",
+null
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "1d676189-556c-4f45-9dbf-6ad0b9b57087",
+"name": "Andrew Forsman",
+"spans": [
+[
+"2002",
+"2010"
+],
+[
+"2002",
+"2010"
+],
+[
+"2013",
+null
+],
+[
+"2013",
+null
+]
+]
+},
+{
+"mbid": "5e015e88-85c0-48a8-98bd-cbf3d897769b",
+"name": "Frank Ene",
+"spans": [
+[
+"2007",
+"2010"
+],
+[
+"2007",
+"2010"
+]
+]
+},
+{
+"mbid": "38f76e4c-aa5d-4c60-9999-16c2b703fe88",
+"name": "Jon-Henry Batts",
+"spans": [
+[
+"2019",
+null
+]
+]
+}
+],
 "the-feelies": [
 {
 "mbid": "bc61da8c-a95c-44f8-acbf-9a80caaad5b8",
@@ -191949,6 +201511,208 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"the-flesh-eaters": [
+{
+"mbid": "70c9ff9c-0e33-429a-a402-ad96589fa4cc",
+"name": "Chris D.",
+"spans": [
+[
+"1977",
+null
+]
+]
+},
+{
+"mbid": "306ebc54-d11c-4bf4-9f37-27adc37d00b4",
+"name": "Dave Alvin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d0b76963-76d7-4008-b331-0f142274d860",
+"name": "Robert Arce",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fc631c3b-ca6b-4c5b-874b-971bcb22cf27",
+"name": "Karla Barrett",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "bd6d6bae-524b-4e5d-9645-ffcf2ffd5c73",
+"name": "Bill Bateman",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5fb6eb5f-e142-4c91-a5ae-b18d7cd8cea6",
+"name": "Steve Berlin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "900166b6-bdb9-434d-8b93-63688314b9a7",
+"name": "DJ Bonebrake",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e2e8072b-5f22-47a7-aa22-78599b6a8561",
+"name": "Bobby Bones",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6af6b647-957c-45fe-900d-912f72d0b426",
+"name": "John Curry",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "804adff4-9f7b-49d9-9585-6c73fb33e5aa",
+"name": "John Doe",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e7498eff-4218-4e85-b07f-d9173130c9c8",
+"name": "Robyn Jameson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7fb8fab3-d695-4603-a562-c600deda9aa2",
+"name": "Don Kirk",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c28f60fe-b55d-4420-aa6b-f7bad6190601",
+"name": "Scott Lasken",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "edaea870-6f8e-4bd7-9b02-3cec28460f84",
+"name": "Joe Nanini",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1a6acdd8-f0d3-421c-b6f8-ff6efca62865",
+"name": "Joe Ramirez",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9ceec449-4a5b-42cc-babe-a0078b83194a",
+"name": "John Richey",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f19c1e32-6f28-43c7-ab46-8561438c92d0",
+"name": "Larry Schemel",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "40fb341c-16f0-4b48-b00e-96cc746025d8",
+"name": "Don Thomas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6e7c4018-25c2-4cd4-a068-1a0397d55fb2",
+"name": "Chris Wahl",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9b294654-be9f-436d-bb85-238d006b3197",
+"name": "Dennis Walsh",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -195167,6 +204931,68 @@ null
 ]
 }
 ],
+"the-jim-jones-revue": [
+{
+"mbid": "78c99ab4-007f-4364-98ad-5704f3742fc5",
+"name": "Henri Herbert",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "13f747c6-34bc-4b68-9c35-5accc9a9d315",
+"name": "Gavin Jay",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a235e47-2014-4421-b7f3-df734dc9186f",
+"name": "Jim Jones",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c7ac1837-2e1d-4b6c-a15e-d25c1471dcf2",
+"name": "Nick Jones",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4606881d-bafe-4111-98e3-aaf144200f47",
+"name": "Elliot Mortimer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ec70e9d0-42e0-48a9-a2e6-4781acd0d1ae",
+"name": "Rupert Orton",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-jimi-hendrix-experience": [
 {
 "mbid": "06fb1c8b-566e-4cb2-985b-b467c90781d4",
@@ -195253,6 +205079,38 @@ null
 {
 "mbid": "ac50f907-9e49-4c82-aa5e-66f53c9b9a6d",
 "name": "Allan Swymmer",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"the-jon-spencer-blues-explosion": [
+{
+"mbid": "19c21a31-c2f6-446d-b989-f714715a836c",
+"name": "Judah Bauer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f20a46bf-6f35-4bce-9fbb-b19de6fc3c0b",
+"name": "Russell Simins",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "33fc0741-8594-48a1-8846-584d8502ac80",
+"name": "Jon Spencer",
 "spans": [
 [
 "",
@@ -195853,6 +205711,50 @@ null
 ]
 }
 ],
+"the-lambrettas": [
+{
+"mbid": "384bbb63-d344-4ef6-8d48-82f68b302b10",
+"name": "Jez Bird",
+"spans": [
+[
+"1979",
+"1982"
+],
+[
+"1979",
+"1982"
+]
+]
+},
+{
+"mbid": "d5ffc2a7-c634-46f2-a1fd-3601d8129778",
+"name": "Mark Ellis",
+"spans": [
+[
+"1979",
+"1982"
+]
+]
+},
+{
+"mbid": "33cd2452-7c0d-488d-8fd6-84b59c3f32a6",
+"name": "Doug Sanders",
+"spans": [
+[
+"1979",
+"1982"
+],
+[
+"2009",
+null
+],
+[
+"2009",
+null
+]
+]
+}
+],
 "the-las": [
 {
 "mbid": "2f338a80-cae4-40e8-a0f7-9b5468479e3a",
@@ -196071,6 +205973,102 @@ null
 [
 "2011",
 null
+]
+]
+}
+],
+"the-locust": [
+{
+"mbid": "70497bde-fd2b-491b-b15e-56fb12776853",
+"name": "Dylan Scharf",
+"spans": [
+[
+"1994",
+"1996"
+]
+]
+},
+{
+"mbid": "75c774e8-e25a-4aa3-a7e2-b6bfb5bccde3",
+"name": "Dave Warshaw",
+"spans": [
+[
+"1994",
+"1996"
+]
+]
+},
+{
+"mbid": "06f7885a-7548-412d-823b-890eab26b7d9",
+"name": "Dave Astor",
+"spans": [
+[
+"1994",
+"2001"
+]
+]
+},
+{
+"mbid": "3ee38733-1450-49af-b216-b462f4f127e6",
+"name": "Bobby Bray",
+"spans": [
+[
+"1994",
+"2022"
+]
+]
+},
+{
+"mbid": "b42337c1-0c07-40bb-a972-1d61dfa67f97",
+"name": "Justin Pearson",
+"spans": [
+[
+"1994",
+"2022"
+]
+]
+},
+{
+"mbid": "73a97e9d-e945-4b50-9fd4-e7205eeb77a7",
+"name": "Jimmy LaValle",
+"spans": [
+[
+"1996",
+"1998"
+]
+]
+},
+{
+"mbid": "a2c149c1-ec4e-4e1d-b888-43fe7368a17b",
+"name": "Joseph Karam",
+"spans": [
+[
+"1997",
+"2022"
+]
+]
+},
+{
+"mbid": "ac16054e-0915-48ee-89d9-296c8e439b51",
+"name": "Gabe Serbian",
+"spans": [
+[
+"1998",
+"2001"
+],
+[
+"2001",
+"2022"
+]
+]
+},
+{
+"mbid": "1f29e2cf-e2b7-46c8-9f88-bd5dbd6c6fb7",
+"name": "Alex Yusimov",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -196389,6 +206387,38 @@ null
 ]
 }
 ],
+"the-mahones": [
+{
+"mbid": "a5a26cb9-5fb3-447f-bd0c-59e9aef65de0",
+"name": "Finny McConnell",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "249e557b-fc8d-42b2-a5e6-f2c753f14ba3",
+"name": "Ger O'Sullivan",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "30fba274-2f45-4258-bf07-70ec74d17938",
+"name": "Owen Warnica",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "the-mamas-the-papas": [
 {
 "mbid": "7354663d-c75a-4692-9bfb-860580798bda",
@@ -196651,6 +206681,114 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"the-men-they-couldn-t-hang": [
+{
+"mbid": "6cf02f78-6db5-443a-b1b7-520fefa84db9",
+"name": "Shanne Bradley",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "68ea3874-07d0-4aa7-967c-e4e76219b781",
+"name": "Stefan Cush",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "be792974-2c91-4a1c-96d8-6842db91e589",
+"name": "Ricky McGuire",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "045fbd36-aa4d-40cc-b313-0ab7d28dc212",
+"name": "Jon Odgers",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "90fc9bbb-9144-4d16-94d5-8a3208e3f498",
+"name": "Phil Odgers",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1e3634a0-f2ed-4f61-97c5-fadc4b3c886b",
+"name": "Paul Simmonds",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c55a3f23-f24c-4452-8b19-ee8ad934855e",
+"name": "Paul Simmonds",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5e21c900-86f9-48ea-9515-0de28ececcaf",
+"name": "Kenny Harris",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
+"the-merton-parkas": [
+{
+"mbid": "c6f66e0b-b39a-450c-8e4f-eac3134eadce",
+"name": "Simon Smith",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3f2370fc-280a-4951-824f-7bf4f02ce2d3",
+"name": "Mick Talbot",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -198403,6 +208541,116 @@ null
 ]
 }
 ],
+"the-number-twelve-looks-like-you": [
+{
+"mbid": "dfc9f8a2-cdf5-4eec-9c86-e56a99fb1e09",
+"name": "Christopher Conger",
+"spans": [
+[
+"2002",
+"2006"
+]
+]
+},
+{
+"mbid": "341226bd-5ed7-4984-9e25-111046829e19",
+"name": "Mike Smagula",
+"spans": [
+[
+"2002",
+"2006"
+]
+]
+},
+{
+"mbid": "e4825f39-604b-46be-b5f6-09834d812f9e",
+"name": "Jamie McIlroy",
+"spans": [
+[
+"2002",
+"2008"
+]
+]
+},
+{
+"mbid": "9970a3f5-2c2d-4c00-945c-f3650fa656f4",
+"name": "Justin Pedrick",
+"spans": [
+[
+"2002",
+"2009"
+]
+]
+},
+{
+"mbid": "7ccc02fc-58b6-4636-bef1-a28478aabc67",
+"name": "Jesse Korman",
+"spans": [
+[
+"2002",
+"2010"
+],
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "0b344b22-36ed-40ae-8ffc-7ac85fa3ebb3",
+"name": "Alexis Pareja",
+"spans": [
+[
+"2002",
+"2010"
+],
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "a62bc5a7-2ff8-4c90-973a-0ab645ec7ec3",
+"name": "Jon Karel",
+"spans": [
+[
+"2006",
+"2010"
+]
+]
+},
+{
+"mbid": "4bfb642a-32b7-4f73-b45a-a92a2989f6aa",
+"name": "Chris Russell",
+"spans": [
+[
+"2006",
+"2010"
+]
+]
+},
+{
+"mbid": "a9f44a76-47ba-444c-ae85-652f1905086f",
+"name": "Michael Kadnar",
+"spans": [
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "7e5d96af-007c-417c-8efe-a8b383a7d1a8",
+"name": "DJ Scully",
+"spans": [
+[
+"2016",
+null
+]
+]
+}
+],
 "the-o-jays": [
 {
 "mbid": "c34c790c-08ce-40f1-bc27-ef7e3e644d0a",
@@ -199709,6 +209957,38 @@ null
 ]
 }
 ],
+"the-plot-to-blow-up-the-eiffel-tower": [
+{
+"mbid": "380eeb70-0fbe-4e3f-a8d3-6405ebc77cd7",
+"name": "Charles Rowell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "eda8b1bc-a2e3-4243-b3d9-ab075e0c1376",
+"name": "Brandon Welchez",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "828abf40-1c6b-4036-8b74-b343d14d1a5e",
+"name": "Dan Maier",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "the-pogues": [
 {
 "mbid": "29bec046-e58b-4b9e-9853-c0bdeb84a5c7",
@@ -200107,6 +210387,38 @@ null
 ]
 }
 ],
+"the-prisoners": [
+{
+"mbid": "921c94de-d5d1-4be8-be19-25c083e6ce73",
+"name": "Allan Crockford",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c29576d4-f894-4e77-b2dd-47ed7956ba7e",
+"name": "Graham Day",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6928a49a-327e-4461-b6d0-86507ddb7e97",
+"name": "James Taylor",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-prodigy": [
 {
 "mbid": "4699f1e2-32f7-4457-ad02-603415b74bb2",
@@ -200193,6 +210505,78 @@ null
 {
 "mbid": "543060a0-6d13-41ca-9c9c-b1bed30a4b61",
 "name": "Scott Beschta",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
+"the-queers": [
+{
+"mbid": "d3b3bee8-8da4-45a3-834f-0e9df6c75c44",
+"name": "Wimpy Rutherford",
+"spans": [
+[
+"1981",
+"1984"
+]
+]
+},
+{
+"mbid": "fbf82210-6119-420c-9a05-152a7e0283c1",
+"name": "Tulu",
+"spans": [
+[
+"1981",
+"1984"
+]
+]
+},
+{
+"mbid": "cdf28f62-7bc8-4aa2-9e88-276edcedca91",
+"name": "Joe Queer",
+"spans": [
+[
+"1981",
+null
+]
+]
+},
+{
+"mbid": "40d52186-c2b5-488d-88dc-f024c483008f",
+"name": "Hugh O'Neill",
+"spans": [
+[
+"1986",
+"1998"
+]
+]
+},
+{
+"mbid": "aeddaa32-ee99-41ab-8d72-a5c25f7c2cb8",
+"name": "B-Face",
+"spans": [
+[
+"1990",
+"1998"
+]
+]
+},
+{
+"mbid": "2aab7926-93db-45ba-bbf7-eea0fe8af3d4",
+"name": "Dan Panic",
+"spans": [
+[
+"1994",
+"1994"
+]
+]
+},
+{
+"mbid": "cf99c0ca-6b29-4dbe-8969-5aace0a2de35",
+"name": "Danny Vapid",
 "spans": [
 [
 "",
@@ -200577,6 +210961,128 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"the-real-mckenzies": [
+{
+"mbid": "145c302d-6481-4bb5-a4e7-dcdcb3875d72",
+"name": "Paul McKenzie",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "82052258-9175-4299-aa7d-4d5cc51b689f",
+"name": "Gord Taylor",
+"spans": [
+[
+"2009",
+"2012"
+]
+]
+},
+{
+"mbid": "23e2f6eb-6e4d-4b39-93e1-14d89c65b78a",
+"name": "Mark \"The Bone\" Boland",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "50a79c3c-80a7-4ec0-a664-d15f49702338",
+"name": "Rich Priske",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e163b26c-d028-456a-896f-12e02b7b8f5c",
+"name": "Dirty Kurt Robertson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5afb97d2-480c-42bd-9871-e5b3ffef3faf",
+"name": "Jamie Fawkes",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "a4f99865-083a-4422-bc25-27d4a7dfd92c",
+"name": "Matthew Hawley",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "7a76f9ea-be10-4ce5-8180-df35f0089cac",
+"name": "Glenn Kruger",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "79aa4d27-b8e8-418c-a7b6-834752a6673d",
+"name": "Bradford Lambert",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "84c5da83-2b33-446f-ab5f-94e650e47c4a",
+"name": "Matt MacNasty",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "54eed948-7b8a-4df3-97a8-6d020c0a94c6",
+"name": "Sean Sellers",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "074f5647-0144-4acd-9555-87388d32cb7b",
+"name": "Antony Walker",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -201241,6 +211747,22 @@ null
 ]
 }
 ],
+"the-rumjacks": [
+{
+"mbid": "b96c6abc-1aa6-4afc-a617-77b5e8af0780",
+"name": "Mike Rivkees",
+"spans": [
+[
+"2020",
+null
+],
+[
+"2020",
+null
+]
+]
+}
+],
 "the-runaways": [
 {
 "mbid": "9edfc312-9934-4860-8c6f-46549844a142",
@@ -201467,6 +211989,92 @@ null
 [
 "2017",
 null
+]
+]
+}
+],
+"the-scientists": [
+{
+"mbid": "30168897-0cc9-40ec-9b40-3457f24c6c78",
+"name": "Boris Sujdovic",
+"spans": [
+[
+"1978",
+"1978"
+],
+[
+"1981",
+"1986"
+]
+]
+},
+{
+"mbid": "b05a978f-ae72-445d-a24b-9d4b0bbff33f",
+"name": "Nick Combe",
+"spans": [
+[
+"1986",
+"1987"
+]
+]
+},
+{
+"mbid": "7cfcecb0-a454-4372-aed6-33a7ba7bd874",
+"name": "Brett Rixon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a421719-c4f9-4d6e-943a-b9ccc3021044",
+"name": "Kim Salmon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "51e7b3ad-bddb-4766-91ce-df00180c3a49",
+"name": "Ian Sharples",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1f8523fe-21b2-4f6c-ba99-b1a7c9fbd7d0",
+"name": "Tony Thewlis",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2f9e83f9-5b1a-4c42-af4c-0da1500a2639",
+"name": "James Baker",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "316f6994-4294-4a8b-9f8f-98ddaf294092",
+"name": "Leanne Cowie",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -202993,6 +213601,18 @@ null
 ]
 }
 ],
+"the-spits": [
+{
+"mbid": "fa99d623-d0af-4460-8317-25ca4623d5ed",
+"name": "Spider",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-stalin": [
 {
 "mbid": "16f1a01c-7e2d-45a7-9ae6-82e1efc8a3b7",
@@ -203294,6 +213914,96 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"the-story-so-far": [
+{
+"mbid": "59d44edc-86ae-400f-83fc-73b6cd115bc3",
+"name": "Kevin Ambrose",
+"spans": [
+[
+"2007",
+"2010"
+]
+]
+},
+{
+"mbid": "bfb1be2b-7bdb-4d96-a8e7-36f19ba30208",
+"name": "Kelen Capener",
+"spans": [
+[
+"2007",
+"2022"
+]
+]
+},
+{
+"mbid": "a52b0d1a-6f4d-42e4-b903-dfe51bf11998",
+"name": "Ryan Torf",
+"spans": [
+[
+"2007",
+"2022"
+],
+[
+"2007",
+"2022"
+],
+[
+"2015",
+null
+],
+[
+"2022",
+null
+]
+]
+},
+{
+"mbid": "3d3ad770-6a38-44e0-a660-b2add7b0330d",
+"name": "Parker Cannon",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "a0ca4398-d7db-4b51-b716-5cbf94bbfef6",
+"name": "Kevin Geyer",
+"spans": [
+[
+"2007",
+null
+],
+[
+"2007",
+null
+],
+[
+"2007",
+null
+],
+[
+"2018",
+null
+]
+]
+},
+{
+"mbid": "6e484956-f0cf-4fe7-b949-d9c6f4256f12",
+"name": "William Levy",
+"spans": [
+[
+"2010",
+null
+],
+[
+"2010",
 null
 ]
 ]
@@ -203616,6 +214326,128 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"the-suicide-machines": [
+{
+"mbid": "e45cc2b4-b464-4003-942c-16df378d1a0a",
+"name": "Dan Lukacinsky",
+"spans": [
+[
+"1991",
+"2006"
+]
+]
+},
+{
+"mbid": "68848b3f-9822-40ff-82b3-bc12fe2de2ff",
+"name": "Jason Navarro",
+"spans": [
+[
+"1991",
+null
+]
+]
+},
+{
+"mbid": "8aaa7052-9be7-4d23-8cdc-00752631cad8",
+"name": "Stefan Rairigh",
+"spans": [
+[
+"1991",
+"1992"
+]
+]
+},
+{
+"mbid": "6d69e42a-73db-425d-86dc-381db69b2a91",
+"name": "Jason Brake",
+"spans": [
+[
+"1991",
+"1994"
+]
+]
+},
+{
+"mbid": "ff346aa3-81e8-4753-96c9-9467042813d3",
+"name": "Bill Jennings",
+"spans": [
+[
+"1992",
+"1992"
+]
+]
+},
+{
+"mbid": "10382fc1-9458-4d72-895f-5886d08c1a33",
+"name": "Derek Grant",
+"spans": [
+[
+"1992",
+"1998"
+]
+]
+},
+{
+"mbid": "d7b0399b-fba3-4393-b96e-934f1e20401c",
+"name": "Dave Smith",
+"spans": [
+[
+"1994",
+"1994"
+]
+]
+},
+{
+"mbid": "f13abb36-c2f8-4f1e-91ff-793bc86cd67e",
+"name": "Royce Nunley",
+"spans": [
+[
+"1994",
+"2002"
+]
+]
+},
+{
+"mbid": "378ad652-d9fe-48ca-8a2f-fe16750bc2fc",
+"name": "Erin Pitman",
+"spans": [
+[
+"1998",
+"1998"
+]
+]
+},
+{
+"mbid": "5cc2d5b1-a2cf-4826-911c-3456866e2f3f",
+"name": "Ryan Vandeberghe",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "05c2089e-0f9d-4774-8de4-436b852d56c1",
+"name": "Rich Tschirhart",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "a064e8b6-4543-4673-bf47-a9a29a311e91",
+"name": "Justin Malek",
+"spans": [
+[
+"2009",
 null
 ]
 ]
@@ -204321,6 +215153,18 @@ null
 ]
 }
 ],
+"the-times": [
+{
+"mbid": "4ac83f57-c662-451c-94a5-f30d23e31d1b",
+"name": "Edward Ball",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-tony-williams-lifetime": [
 {
 "mbid": "fcbc2086-5863-4659-b03d-44be704697d2",
@@ -204359,6 +215203,88 @@ null
 [
 "1970",
 "1970"
+]
+]
+}
+],
+"the-tossers": [
+{
+"mbid": "33aee7cd-5a95-47a8-b7db-ba792324d223",
+"name": "Bones",
+"spans": [
+[
+"1993",
+null
+]
+]
+},
+{
+"mbid": "8a016d63-1f7f-4612-88a5-827ab496a501",
+"name": "Dan Shaw",
+"spans": [
+[
+"1993",
+null
+]
+]
+},
+{
+"mbid": "fc9a6c4e-cf67-452b-8117-9dfa86caa3eb",
+"name": "Aaron Duggins",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "ff47ca0e-ddbb-4c7e-8313-f97a05d7e091",
+"name": "Tony Duggins",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "e73118a5-f10a-4db8-9493-c424492d613a",
+"name": "Clay Hansen",
+"spans": [
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "6e2f7527-9fec-49ce-8154-3bfd87c1fdb3",
+"name": "Mike Pawula",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "9d20d097-8927-4145-b1a8-f82c889ecbb4",
+"name": "Rebecca Manthe",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "fe155bb2-65f2-4af3-b180-2a685e81d96f",
+"name": "Brian Dwyer",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -204671,6 +215597,254 @@ null
 ]
 }
 ],
+"the-ukrainians": [
+{
+"mbid": "36b8a916-2879-4ba4-9973-b2d7cc5be4c1",
+"name": "Roman Remeynes",
+"spans": [
+[
+"1990",
+"2014"
+]
+]
+},
+{
+"mbid": "0addaab8-5d66-4f94-8fca-0cbf5846d126",
+"name": "The Legendary Len Liggins",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "fad50d98-3c6e-4008-94b4-8c5b411ed0da",
+"name": "Peter Solowka",
+"spans": [
+[
+"1990",
+null
+]
+]
+},
+{
+"mbid": "a620e275-a978-488c-89e4-e55d6a108e3e",
+"name": "Michael Linden West",
+"spans": [
+[
+"1994",
+"2013"
+]
+]
+},
+{
+"mbid": "7bd54237-e91e-499e-96ef-ed7f8c67e74a",
+"name": "James Booth-Howe",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d3221e46-950c-497d-9081-661bc4320478",
+"name": "Paul 'Dino' Briggs",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f31d0fc5-253a-46a4-92b7-93cdd4b36518",
+"name": "Steve \"Mr Steff\" Tymruk",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "228ed37f-f400-41fd-9af0-6be1ac259975",
+"name": "Paul Weatherhead",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a551ff3c-300b-4fbb-8efe-359b5e0cfd8b",
+"name": "Woody",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d3d02d4d-b15a-42f8-b4ef-af7343bc4c55",
+"name": "Dave Lee",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "686647ca-7af1-4dd5-adb9-0f982d373c03",
+"name": "Stepan Pasicznyk",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "94150eb9-c118-427c-aa87-1c1e6d91d94f",
+"name": "Oleksa Semenchenko",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
+"the-undead": [
+{
+"mbid": "c66b5895-a62c-4d76-8dd1-fdfed878a665",
+"name": "Bobby Steele",
+"spans": [
+[
+"1980",
+null
+],
+[
+"1980",
+null
+]
+]
+},
+{
+"mbid": "1d662814-0a91-4197-aaba-f5cf3d1c364d",
+"name": "Bryce Bernius",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9f36010f-c767-4b59-8b7b-2466b2580cc5",
+"name": "Patrick Blanck",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9f631997-c812-4f52-b2c0-09c15404f8e3",
+"name": "Brian Payne",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "45128e52-dbcc-4b0d-ac99-87100d39c4ec",
+"name": "Tristan D’Graves",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6d481bcd-f2d2-457c-8396-e2cce4292d6e",
+"name": "Joe Darone",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1319e369-6ac7-44d1-8cd7-f7045430fa63",
+"name": "Olga de Volga",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "df8d2335-599b-4616-a43c-aff96694ef16",
+"name": "Joey Image",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f44f151b-5218-45c1-84c8-c8c6c10fec58",
+"name": "Jack Natz",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5d02290c-73ee-45de-8aa0-494e79abaae6",
+"name": "Steve Sloppy",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "332c70a1-1736-4b84-8ac0-a7878f113d27",
+"name": "Julio Valverde",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1cdf413d-d3dc-4d7b-94c8-f1bdf4a7c3e8",
+"name": "Steve Zing",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-united-states-of-america": [
 {
 "mbid": "1c4a09a5-2cf0-4574-ad4f-fd420a653e72",
@@ -204871,6 +216045,82 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"the-used": [
+{
+"mbid": "c6d5c798-dd16-49bf-a085-d9030d85763d",
+"name": "Branden Steineckert",
+"spans": [
+[
+"2001",
+"2006"
+]
+]
+},
+{
+"mbid": "f4e48104-a321-4cbc-81a3-a5d087415eb7",
+"name": "Quinn Allman",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "28c1f8d4-bc17-4c62-b8c3-8cbfe82c8d12",
+"name": "Jeph Howard",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "10a048d2-9afd-42d9-912e-0eb36c724f70",
+"name": "Bert McCracken",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "9e1ca8d1-d69b-4061-a082-176af506c358",
+"name": "Dan Whitesides",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "de39e6fd-7dec-4697-af65-f45823987755",
+"name": "Justin Shekoski",
+"spans": [
+[
+"2015",
+"2018"
+],
+[
+"2015",
+"2018"
+]
+]
+},
+{
+"mbid": "fb09b7a5-7491-4e29-89ea-56b895307031",
+"name": "Joey Bradford",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -206365,6 +217615,206 @@ null
 ]
 }
 ],
+"the-wonder-years": [
+{
+"mbid": "950c5f33-78a5-4c9c-9d82-8cd24a673f15",
+"name": "Matt Brasch",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "7bb0bcbf-059e-4f71-9ae3-dde8c4b71a84",
+"name": "Dan Campbell",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "a8d1947c-f1d6-4633-8d42-d7ba7272261c",
+"name": "Casey Cavaliere",
+"spans": [
+[
+"2005",
+null
+],
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "7e487e80-8fa1-491e-8dd9-1eb95b2ad004",
+"name": "Mike Kennedy",
+"spans": [
+[
+"2005",
+null
+],
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "3369d4ea-7ffb-4c48-aac5-bb30f9c5ecff",
+"name": "Josh Martin",
+"spans": [
+[
+"2005",
+null
+],
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "b7346734-3934-4546-bdd8-08c9f20eea24",
+"name": "Nick Steinborn",
+"spans": [
+[
+"2009",
+null
+]
+]
+}
+],
+"the-world-inferno-friendship-society": [
+{
+"mbid": "c22e02b3-14b9-46f0-b6ec-3d75cfbedbaf",
+"name": "Semra Erçin",
+"spans": [
+[
+"1996",
+"2008"
+],
+[
+"1996",
+"2008"
+],
+[
+"2019",
+"2019"
+],
+[
+"2019",
+"2019"
+]
+]
+},
+{
+"mbid": "8bcfffaa-50dc-4611-88c0-f46a5af9df56",
+"name": "Lucky Strano",
+"spans": [
+[
+"1996",
+"2010"
+]
+]
+},
+{
+"mbid": "35c98728-f92f-4d19-bcf4-7e101f450e4c",
+"name": "Jack Terricloth",
+"spans": [
+[
+"1996",
+"2021"
+]
+]
+},
+{
+"mbid": "1a0e8787-d37c-41c9-95b1-2e843e08e741",
+"name": "Ben Kotch",
+"spans": [
+[
+"1997",
+"2007"
+]
+]
+},
+{
+"mbid": "ad9fdb01-32c2-4e89-9f08-fff7c8dfdaec",
+"name": "Maura Corrigan",
+"spans": [
+[
+"1998",
+"2010"
+]
+]
+},
+{
+"mbid": "e425761d-5db5-4e44-ac92-d8ffd64b047d",
+"name": "Peter Hess",
+"spans": [
+[
+"1998",
+"2011"
+],
+[
+"2013",
+"2014"
+]
+]
+},
+{
+"mbid": "e21446e3-a114-4aa8-ba73-b2fa0e2e6cfb",
+"name": "Yula Beeri",
+"spans": [
+[
+"1999",
+"2006"
+],
+[
+"2019",
+"2019"
+]
+]
+},
+{
+"mbid": "596ca3ac-53f8-45a7-b236-649d3fa28a65",
+"name": "Franz Nicolay",
+"spans": [
+[
+"2001",
+"2008"
+],
+[
+"2010",
+"2011"
+]
+]
+},
+{
+"mbid": "15eecfa5-d68f-4bca-b49a-d3a283b1743e",
+"name": "Aaron Hammes",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0584a0bf-e3c9-46d2-9691-c5eca428e5f2",
+"name": "Dan Bailey",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "the-wrens": [
 {
 "mbid": "204541a9-c3e3-4da7-8072-83a32056566b",
@@ -206770,6 +218220,22 @@ null
 "mbid": "3671b364-766f-488f-8fe5-b5f3026baa31",
 "name": "佐藤タイジ",
 "spans": [
+[
+"",
+null
+]
+]
+}
+],
+"theatre-of-ice": [
+{
+"mbid": "3cf5a2e1-eeac-4ef7-8352-808addee60fc",
+"name": "Brent Johnson",
+"spans": [
+[
+"",
+null
+],
 [
 "",
 null
@@ -207685,6 +219151,18 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"this-bike-is-a-pipe-bomb": [
+{
+"mbid": "1f9e6f2a-a810-4115-b56f-7a287557eb49",
+"name": "Rymodee",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -211113,6 +222591,18 @@ null
 ]
 }
 ],
+"toxoplasma": [
+{
+"mbid": "bd0d99e2-798c-4fc1-82ec-a6a64f78b9ed",
+"name": "Wally Walldorf",
+"spans": [
+[
+"1980",
+null
+]
+]
+}
+],
 "trad-gras-och-stenar": [
 {
 "mbid": "9d753d10-ccc6-41b4-b244-eb0fe02137ff",
@@ -212718,6 +224208,58 @@ null
 "spans": [
 [
 "",
+null
+]
+]
+}
+],
+"turbostaat": [
+{
+"mbid": "3b70667f-5600-4fb2-bb8d-82313c65688d",
+"name": "Peter Carstens",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "b72d2f3c-d51c-4159-8ce4-9fb70afcc70f",
+"name": "Marten Ebsen",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "6ae0b547-2232-487b-af5e-0112a0699944",
+"name": "Tobert Knopp",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "e8f742a8-c128-4732-a627-2a364870f068",
+"name": "Rotze Santos",
+"spans": [
+[
+"1999",
+null
+]
+]
+},
+{
+"mbid": "61669f6d-d6c3-4957-b244-f03e1f75c880",
+"name": "Jan Windmeier",
+"spans": [
+[
+"1999",
 null
 ]
 ]
@@ -219263,6 +230805,148 @@ null
 ]
 }
 ],
+"voodoo-glow-skulls": [
+{
+"mbid": "7506efb6-d5f0-4e8d-ad85-122a789ffda3",
+"name": "Dan Albert",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "76c38f40-8ecd-40ed-ac1a-e41f36ef571e",
+"name": "Mark Bush",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "755df2ef-ec15-4a93-8f8b-74e9497c2aa6",
+"name": "Eddie Casillas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "15e04798-5bdd-431b-8eb1-88ea18623e5c",
+"name": "Frank Casillas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0ec8c5b3-a88d-4133-bc70-6b768454d0f9",
+"name": "Jorge Casillas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "68120c57-e88d-4a48-b321-242a6440674e",
+"name": "A.J. Condosta",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "257cb76a-207c-4a5b-8cf9-8b5d2cd3bd9c",
+"name": "Chris Dalley",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e47fbe2d-59f7-4310-a67a-30de9e634e04",
+"name": "Gabriel Dunn",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "18055641-c2d0-4ed1-ba1c-a954785cf0c6",
+"name": "Ruben Durazo",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a7353fa-b530-449b-b5ec-df9ca2a4bfb4",
+"name": "Eric Fazzini",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2c18a413-2dc4-488c-8130-2ffa96c7fa6b",
+"name": "James Hernandez",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "dcb4eadc-d7a6-479f-b7bc-0190c24323a6",
+"name": "Brodie Johnson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "87586747-84e4-407b-b2dd-1b159467e7a5",
+"name": "Jerry O'Neill",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4b73af57-f87f-4c89-8ba7-0f3b317aaf2e",
+"name": "Anthony Raya",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "vopli-vidopliassova": [
 {
 "mbid": "378189ed-432d-46a1-ac5c-7cd8c2bf7a23",
@@ -220223,6 +231907,98 @@ null
 ]
 }
 ],
+"we-butter-the-bread-with-butter": [
+{
+"mbid": "eb408441-c5ce-47d1-a1a1-a47fa3c6776e",
+"name": "Kenneth Iain Duncan",
+"spans": [
+[
+"2010",
+"2012"
+]
+]
+},
+{
+"mbid": "d63a947d-e7e3-4136-8d55-dbe8ff0362e7",
+"name": "Maximilian Pauly Saux",
+"spans": [
+[
+"2010",
+"2015"
+],
+[
+"2010",
+"2015"
+]
+]
+},
+{
+"mbid": "d9037ca8-06f8-414e-bc76-dbd0c19709f4",
+"name": "Paul Bartsch",
+"spans": [
+[
+"2010",
+"2019"
+]
+]
+},
+{
+"mbid": "df800b3d-fe7b-452b-9013-f2e526e19749",
+"name": "Can Özgünsür",
+"spans": [
+[
+"2010",
+"2019"
+]
+]
+},
+{
+"mbid": "841d804b-dde8-427a-960d-0de91a5108a6",
+"name": "Axel Goldmann",
+"spans": [
+[
+"2015",
+"2019"
+]
+]
+},
+{
+"mbid": "19472601-5ecf-4c24-9e49-71d4ae1a20eb",
+"name": "Marcel Neumann",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "cd2ce14f-32a6-473b-92ef-536f3fa8196f",
+"name": "Tobias Schultka",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+}
+],
 "weakling": [
 {
 "mbid": "7ba113bc-4cb9-4a84-928b-bca4c38a9789",
@@ -220534,6 +232310,38 @@ null
 "spans": [
 [
 "2023",
+null
+]
+]
+}
+],
+"wednesday-13": [
+{
+"mbid": "b42e3698-ff90-49ac-be50-5548eaaee597",
+"name": "Kyle Castronovo",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8c83bc08-0833-4337-aed1-84908fd9cbb9",
+"name": "Eric Griffin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "239a6be5-3018-4bc9-9385-bbaf2c688b24",
+"name": "Wednesday 13",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -222765,6 +234573,48 @@ null
 ]
 }
 ],
+"wizo": [
+{
+"mbid": "c4390baa-624f-4f82-b59e-08450b8783d3",
+"name": "Jörn Genserowski",
+"spans": [
+[
+"1985",
+"2005"
+]
+]
+},
+{
+"mbid": "6af818a8-8e7d-450f-b6af-8d3f4c2811f3",
+"name": "Karlheinz \"Charly\" Zaske",
+"spans": [
+[
+"1990",
+"1996"
+]
+]
+},
+{
+"mbid": "db1e4e1f-4337-409d-93ab-f995b005cd6b",
+"name": "Ralf Dietel",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c5604329-be9f-4d0b-9c80-2e43306cafcd",
+"name": "Axel Kurth",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "wolf-eyes": [
 {
 "mbid": "b59534bd-7b2e-4167-8b3b-8db3f527180b",
@@ -223761,6 +235611,38 @@ null
 [
 "2018",
 "2021"
+]
+]
+}
+],
+"xbxrx": [
+{
+"mbid": "ef0fba17-eb37-4417-a0ff-4f4ab46b9618",
+"name": "Paul Costuros",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b88667bb-99ae-4635-a2a3-d311d59e2b8b",
+"name": "Ed Rodriguez",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fb81800c-4270-45e8-ba4f-75747f5de736",
+"name": "Weasel Walter",
+"spans": [
+[
+"",
+""
 ]
 ]
 }

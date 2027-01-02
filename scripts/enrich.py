@@ -280,7 +280,7 @@ indian-classical-qawwali drone-experimental-ambient noise-power-electronics rebe
 greek-rock nordic-folk-joik klezmer french-regional-music 80s-soviet-rock russian-rock-since-1990
 russian-bards-chanson movida-spanish-song belgian-rap quebec-rap french-speaking-african-rap german-rap
 italian-rap japanese-korean-rap spanish-latin-rap uk-hip-hop-road-rap horrorcore bay-area-mob-music-hyphy
-anarcho-punk crust-dbeat horror-punk-deathrock no-wave garage-punk powerviolence japanese-punk psychobilly
+anarcho-punk crust-dbeat horror-punk deathrock no-wave garage-punk powerviolence japanese-punk psychobilly
 symphonic-black-metal hellenic-black-metal goregrind brutal-death-metal-slam dissonant-death-metal stenchcore
 technical-thrash-metal epic-doom-metal us-power-metal celtic-metal mittelalter-metal christian-metal djent
 brazilian-metal dungeon-synth witch-house lo-fi-house-outsider-house

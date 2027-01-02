@@ -469,9 +469,17 @@
    "Punk rock",
    "Tres acordes, dos minutos, rabia: la explosión de 1977."
   ],
+  "mod-revival": [
+   "Revival mod",
+   "Parkas, scooters y guitarras nerviosas: la juventud punk inglesa redescubre a los Who y los Small Faces."
+  ],
   "garage-punk": [
    "Garage punk",
    "El garage de los 60 tocado más fuerte, más rápido y más sucio, orgullosamente lo-fi."
+  ],
+  "punk-blues": [
+   "Punk blues",
+   "El blues del Delta a golpe de acople: riffs primitivos, gritos y batería seca."
   ],
   "oi-street-punk": [
    "Oi! y street punk",
@@ -481,6 +489,10 @@
    "Anarcopunk",
    "El punk como movimiento político: pacifismo, DIY, portadas en collage y sellos independientes."
   ],
+  "deutschpunk": [
+   "Deutschpunk",
+   "Rápido, fuerte y en alemán: okupas de Hamburgo, consignas antifascistas y estribillos de estadio."
+  ],
   "2-tone-ska-revival": [
    "2 Tone y revival ska",
    "Ska jamaicano con energía punk, antirracismo, Coventry y Birmingham."
@@ -489,6 +501,10 @@
    "Ska punk",
    "La tercera ola del ska, metales y guitarras punk."
   ],
+  "skacore": [
+   "Ska-core",
+   "Vientos y contratiempos a la velocidad del hardcore, de las okupas de Nueva York a Madrid."
+  ],
   "hardcore-punk": [
    "Hardcore punk",
    "Punk acelerado, DIY, la escena estadounidense de SST y Dischord."
@@ -496,6 +512,10 @@
   "new-york-hardcore-youth-crew": [
    "Hardcore neoyorquino y youth crew",
    "El hardcore de Nueva York: beatdowns, coros de banda, straight edge y positividad."
+  ],
+  "beatdown-hardcore": [
+   "Hardcore metálico y beatdown",
+   "Riffs de metal, medios tiempos aplastantes y breakdowns para el pogo: el hardcore más pesado."
   ],
   "crust-dbeat": [
    "Crust y d-beat",
@@ -521,13 +541,25 @@
    "Hardcore melódico",
    "La velocidad del hardcore con melodías y estribillos para cantar a coro."
   ],
-  "pop-punk-emo-pop": [
-   "Pop punk y emo pop",
+  "pop-punk": [
+   "Pop punk",
    "Punk con estribillos, angustia adolescente, MTV."
   ],
-  "folk-punk-celtic-punk": [
-   "Folk punk y punk celta",
-   "Guitarras acústicas, acordeones, banjos y gaitas tocados con energía punk."
+  "emo-pop": [
+   "Emo-pop",
+   "El emo con grandes estribillos: diarios íntimos, flequillos negros y Warped Tour."
+  ],
+  "folk-punk": [
+   "Folk punk",
+   "Guitarras acústicas, banjos y violines tocados con energía punk, de las okupas a los trenes de mercancías."
+  ],
+  "celtic-punk": [
+   "Punk celta",
+   "Gaitas, banjo y estribillos de pub a toda velocidad, de Londres a Boston."
+  ],
+  "gypsy-punk": [
+   "Gypsy punk",
+   "Violín, acordeón y vientos balcánicos en el pogo: el punk de los migrantes y las fiestas sin fin."
   ],
   "cowpunk": [
    "Cowpunk",
@@ -537,9 +569,13 @@
    "Psychobilly",
    "Rockabilly y punk bajo la luna: contrabajo slap, tupés, cine de terror y velocidad."
   ],
-  "horror-punk-deathrock": [
-   "Horror punk y deathrock",
-   "Punk y rock gótico de serie B: maquillaje, cementerios, estribillos pegadizos y bajo cavernoso."
+  "horror-punk": [
+   "Horror punk",
+   "Punk de serie B: zombis, maquillaje de esqueleto y coros con el puño en alto."
+  ],
+  "deathrock": [
+   "Deathrock",
+   "Punk de Los Ángeles con colores de cementerio: bajos tensos, voces embrujadas y maquillaje teatral."
   ],
   "queercore": [
    "Queercore",
@@ -577,6 +613,10 @@
    "Synth punk",
    "La energía punk tocada con sintetizadores: cajas de ritmos, teclados estridentes y rabia."
   ],
+  "egg-punk": [
+   "Egg punk",
+   "Casetes lo-fi, teclados de juguete y voces nasales: los nietos bromistas de Devo."
+  ],
   "gothic-rock": [
    "Rock gótico",
    "Post-punk oscuro: reverberación, bajo pesado, imaginario romántico y fúnebre."
@@ -592,6 +632,18 @@
   "post-hardcore": [
    "Post-hardcore",
    "Hardcore deconstruido: dinámicas, disonancias, compromiso."
+  ],
+  "sass": [
+   "Sass",
+   "Hardcore histérico y amanerado: falsetes, teclados estridentes y baile espasmódico."
+  ],
+  "swancore": [
+   "Swancore",
+   "Guitarras en cascada y voces agudísimas: el post-hardcore virtuoso de Sacramento."
+  ],
+  "electronicore": [
+   "Electronicore",
+   "Breakdowns y sintetizadores de club: el metalcore enchufado al trance y la EDM."
   ],
   "midwest-emo": [
    "Emo (Midwest y años 90)",

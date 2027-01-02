@@ -469,9 +469,17 @@
    "Punk rock",
    "Three chords, two minutes, anger: the explosion of 1977."
   ],
+  "mod-revival": [
+   "Mod revival",
+   "Parkas, scooters and nervy guitars: England's punk youth rediscovers the Who and the Small Faces."
+  ],
   "garage-punk": [
    "Garage punk",
    "60s garage played louder, faster and dirtier, proudly lo-fi."
+  ],
+  "punk-blues": [
+   "Punk blues",
+   "Delta blues played through feedback: primitive riffs, screams and dry drums."
   ],
   "oi-street-punk": [
    "Oi! & street punk",
@@ -481,6 +489,10 @@
    "Anarcho-punk",
    "Punk as a political movement: pacifism, DIY, collage sleeves and independent labels."
   ],
+  "deutschpunk": [
+   "Deutschpunk",
+   "Fast, loud and in German: Hamburg squats, antifascist slogans and stadium choruses."
+  ],
   "2-tone-ska-revival": [
    "2 Tone & ska revival",
    "Jamaican ska plus punk energy, anti-racism, Coventry and Birmingham."
@@ -489,6 +501,10 @@
    "Ska punk",
    "Third-wave ska, horns and punk guitars."
   ],
+  "skacore": [
+   "Ska-core",
+   "Horns and offbeats at hardcore speed, from New York squats to Madrid."
+  ],
   "hardcore-punk": [
    "Hardcore punk",
    "Sped-up punk, DIY, the American scene of SST and Dischord."
@@ -496,6 +512,10 @@
   "new-york-hardcore-youth-crew": [
    "New York hardcore & youth crew",
    "New York hardcore: beatdowns, gang vocals, straight edge and positivity."
+  ],
+  "beatdown-hardcore": [
+   "Metallic hardcore & beatdown",
+   "Metal riffs, crushing mid-tempos and breakdowns for the pit: hardcore at its heaviest."
   ],
   "crust-dbeat": [
    "Crust & d-beat",
@@ -521,13 +541,25 @@
    "Melodic hardcore",
    "Hardcore speed with melodies and sing-along choruses."
   ],
-  "pop-punk-emo-pop": [
-   "Pop punk & emo pop",
+  "pop-punk": [
+   "Pop punk",
    "Punk with choruses, teenage angst, MTV."
   ],
-  "folk-punk-celtic-punk": [
-   "Folk punk & Celtic punk",
-   "Acoustic guitars, accordions, banjos and bagpipes played with punk energy."
+  "emo-pop": [
+   "Emo-pop",
+   "Emo with big choruses: diaries, black fringes and the Warped Tour."
+  ],
+  "folk-punk": [
+   "Folk punk",
+   "Acoustic guitars, banjos and fiddles played with punk energy, from squats to freight trains."
+  ],
+  "celtic-punk": [
+   "Celtic punk",
+   "Bagpipes, banjo and pub choruses at full speed, from London to Boston."
+  ],
+  "gypsy-punk": [
+   "Gypsy punk",
+   "Balkan violin, accordion and brass in the mosh pit: the punk of migrants and endless parties."
   ],
   "cowpunk": [
    "Cowpunk",
@@ -537,9 +569,13 @@
    "Psychobilly",
    "Rockabilly and punk under the moon: slapped double bass, quiffs, horror films and speed."
   ],
-  "horror-punk-deathrock": [
-   "Horror punk & deathrock",
-   "B-movie punk and goth rock: make-up, graveyards, catchy choruses and cavernous bass."
+  "horror-punk": [
+   "Horror punk",
+   "B-movie punk: zombies, skeleton make-up and fist-in-the-air choruses."
+  ],
+  "deathrock": [
+   "Deathrock",
+   "Los Angeles punk in graveyard colours: taut basslines, haunted voices and stage make-up."
   ],
   "queercore": [
    "Queercore",
@@ -577,6 +613,10 @@
    "Synth punk",
    "Punk energy played on synths: drum machines, shrill keyboards and rage."
   ],
+  "egg-punk": [
+   "Egg punk",
+   "Lo-fi tapes, toy keyboards and nasal voices: Devo's prankster grandchildren."
+  ],
   "gothic-rock": [
    "Gothic rock",
    "Dark post-punk: reverb, heavy bass, romantic and funereal imagery."
@@ -592,6 +632,18 @@
   "post-hardcore": [
    "Post-hardcore",
    "Deconstructed hardcore: dynamics, dissonance, commitment."
+  ],
+  "sass": [
+   "Sass",
+   "Hysterical, mannered hardcore: falsetto shrieks, shrill keyboards and spasmodic dancing."
+  ],
+  "swancore": [
+   "Swancore",
+   "Cascading guitars and very high-pitched vocals: Sacramento's virtuoso post-hardcore."
+  ],
+  "electronicore": [
+   "Electronicore",
+   "Breakdowns and club synths: metalcore plugged into trance and EDM."
   ],
   "midwest-emo": [
    "Emo (Midwest & 90s)",

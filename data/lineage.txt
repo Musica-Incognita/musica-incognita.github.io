@@ -154,24 +154,33 @@ christian-metal < heavy-metal-nwobhm, gospel
 # Punk
 proto-punk < 60s-garage-rock, experimental-rock-avant-rock
 punk-rock < proto-punk, pub-rock
+mod-revival < punk-rock, british-invasion
 garage-punk < punk-rock, 60s-garage-rock
+punk-blues < punk-rock, delta-blues, garage-punk
 oi-street-punk < punk-rock
 anarcho-punk < punk-rock
+deutschpunk < punk-rock, hardcore-punk
 2-tone-ska-revival < ska-rocksteady, punk-rock
 ska-punk < 2-tone-ska-revival, hardcore-punk
+skacore < ska-punk, hardcore-punk
 hardcore-punk < punk-rock
 new-york-hardcore-youth-crew < hardcore-punk
+beatdown-hardcore < new-york-hardcore-youth-crew, crossover-thrash
 crust-dbeat < anarcho-punk, hardcore-punk
 stenchcore < crust-dbeat, thrash-metal
 powerviolence < hardcore-punk, grindcore
 japanese-punk < punk-rock, hardcore-punk
 californian-punk-skate-punk < hardcore-punk, punk-rock
 melodic-hardcore < hardcore-punk, californian-punk-skate-punk
-pop-punk-emo-pop < californian-punk-skate-punk, midwest-emo
-folk-punk-celtic-punk < punk-rock, irish-celtic-folk
+pop-punk < californian-punk-skate-punk
+emo-pop < midwest-emo, pop-punk
+folk-punk < punk-rock, american-folk-revival
+celtic-punk < punk-rock, irish-celtic-folk
+gypsy-punk < folk-punk, balkan-brass-romani-music, klezmer
 cowpunk < punk-rock, classic-country-honky-tonk
 psychobilly < rockabilly, punk-rock
-horror-punk-deathrock < punk-rock, gothic-rock
+horror-punk < punk-rock
+deathrock < punk-rock, gothic-rock
 queercore < punk-rock, riot-grrrl
 riot-grrrl < punk-rock, hardcore-punk
 post-punk < punk-rock, krautrock, dub-jamaica
@@ -181,10 +190,14 @@ contemporary-post-punk < post-punk, post-punk-revival
 no-wave < punk-rock, free-jazz
 noise-rock < no-wave, hardcore-punk
 synth-punk < punk-rock, electronic-pioneers
+egg-punk < synth-punk, garage-punk, new-wave
 gothic-rock < post-punk
 coldwave-darkwave < post-punk, minimal-synth
 dance-punk-disco-punk < post-punk, disco
 post-hardcore < hardcore-punk, post-punk
+sass < post-hardcore, screamo-skramz, no-wave
+swancore < post-hardcore, math-rock
+electronicore < metalcore, post-hardcore, trance
 midwest-emo < post-hardcore
 screamo-skramz < midwest-emo, post-hardcore
 
@@ -303,7 +316,7 @@ mainstream-hip-hop < 90s-east-coast-boom-bap, southern-hip-hop, pop-rap
 trap < crunk-snap, memphis-rap
 drill < trap
 detroit-trap-street-rap < trap
-cloud-rap-emo-rap < trap, pop-punk-emo-pop
+cloud-rap-emo-rap < trap, emo-pop
 trap-metal < trap, nu-metal-rap-metal
 rage-plugg < trap, cloud-rap-emo-rap
 2010s-hip-hop < mainstream-hip-hop, trap
