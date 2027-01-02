@@ -1889,9 +1889,17 @@
    "Left Bank chanson & great songwriters",
    "The poet-singers: Brel, Brassens, Ferré, Barbara, Gainsbourg."
   ],
+  "70s-french-folk-protest": [
+   "French folk & protest song 70s",
+   "Acoustic guitars, long hair and revolt: American folk put into French, then the song of the streets."
+  ],
   "ye-ye": [
    "Yé-yé",
    "French pop of the sixties: teen idols, Salut les copains."
+  ],
+  "60s-70s-french-variete": [
+   "French variété 60s-70s",
+   "Great performers, orchestras and sequins: the voices of Saturday night television."
   ],
   "french-variete": [
    "French pop & variété 70s-90s",
@@ -1901,13 +1909,25 @@
    "French rock",
    "Rock sung in French, from Téléphone and Trust to Noir Désir, Bashung and Louise Attaque."
   ],
+  "jeunes-gens-modernes": [
+   "Jeunes gens modernes & French new wave",
+   "Cold synths, narrow suits and laconic lyrics: from Rennes to Lyon, the elegant youth of after-punk."
+  ],
   "80s-90s-french-alternative-rock": [
    "80s-90s French alternative rock",
    "The “alterno” scene and its independent labels: punk, accordion, raucous party rock and Paris squats."
   ],
+  "neo-realist-chanson": [
+   "Neo-realist & festive chanson",
+   "Accordion, brass and cheek: the children of alternative rock rediscover the java and the dance hall."
+  ],
   "new-chanson": [
    "French new chanson",
    "The songwriters who renewed chanson, from Dominique A and Camille to Feu! Chatterton and Zaho de Sagazan."
+  ],
+  "french-indie": [
+   "French indie pop & rock",
+   "English guitars, French sentences: thirty years of independent labels, from Diabologum to La Femme."
   ],
   "french-language-pop-since-2010": [
    "French-language pop since 2010",
@@ -1916,6 +1936,10 @@
   "quebec-chanson": [
    "Quebec chanson",
    "Félix Leclerc, Charlebois, Beau Dommage… and today's Quebec pop."
+  ],
+  "new-quebec-scene": [
+   "New Quebec scene",
+   "Montreal indie, auteur songs and North American accents: Quebec after the great chansonniers."
   ],
   "mento": [
    "Mento",

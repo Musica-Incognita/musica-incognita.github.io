@@ -366,10 +366,18 @@ class Rankings(unittest.TestCase):
         subs = [{"name": "Juste", "artists": ["x"] * 5}, {"name": "Trop peu", "artists": ["x"] * 4}]
         self.assertEqual(build.sparse(subs), ["Trop peu (4)"])
 
-    def test_families_under_50_subgenres(self):
-        # 49 subgenres at most per family: 50 does not pass
-        fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 49), ("Trop", 50))]
-        self.assertEqual(build.crowded_families(fams), ["Trop (50)"])
+    def test_family_too_big(self):
+        # rule since 4.3.8: 48 subgenres at most per family (check.py fails otherwise)
+        fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 48), ("Trop", 49))]
+        self.assertEqual(build.crowded_families(fams), ["Trop (49)"])
+
+    def test_family_too_small(self):
+        # rule since 4.3.8: at least 10 subgenres and 100 artists per family, an artist of two subgenres counting once
+        fams, subs = [], []
+        for name, n_subs, n_arts in (("Juste", 10, 100), ("Peu de genres", 9, 100), ("Peu de monde", 10, 99)):
+            fams.append({"id": name, "name": name, "subs": ["x"] * n_subs})
+            subs += [{"family": name, "artists": [f"a{i}" for i in range(n_arts)]}, {"family": name, "artists": ["a0", "a1"]}]
+        self.assertEqual(build.sparse_families(fams, subs), ["Peu de genres (9, 100)", "Peu de monde (10, 99)"])
 
     def test_light_albums_last_cut_at_the_hundred(self):
         e = self.e

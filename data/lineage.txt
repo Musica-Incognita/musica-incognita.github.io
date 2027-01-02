@@ -12,6 +12,7 @@ latin-america:trad <
 middle-east-maghreb-asia:trad <
 eastern-europe-balkans:trad <
 western-northern-europe:trad <
+french-chanson-pop:trad <
 reggae-caribbean:trad <
 country-folk:trad <
 experimental-soundtracks < classical
@@ -30,7 +31,7 @@ metal < hard-rock-heavy-metal-grunge, punk
 pop < rock, soul-funk, jazz
 drum-bass < house-techno-dance, reggae-caribbean, hip-hop-rap-rnb
 asian-pop < middle-east-maghreb-asia:trad, pop, rock
-french-chanson-pop < pop, rock
+french-chanson-pop < french-chanson-pop:trad, pop, rock
 latin-america < latin-america:trad, africa:trad, rock
 africa < africa:trad, latin-america:trad, soul-funk
 middle-east-maghreb-asia < middle-east-maghreb-asia:trad, rock
@@ -532,13 +533,19 @@ vietnamese-rock-indie < vietnamese-song-tan-nhac, 90s-alternative-rock
 # Chanson et pop francophone
 chanson-realiste-music-hall < musicals-cabaret
 left-bank-chanson < chanson-realiste-music-hall
+70s-french-folk-protest < left-bank-chanson, american-folk-revival
 ye-ye < rock-n-roll, girl-groups
+60s-70s-french-variete < ye-ye, chanson-realiste-music-hall
 french-variete < ye-ye, left-bank-chanson
 french-rock < punk-rock, ye-ye
+jeunes-gens-modernes < new-wave, ye-ye
 80s-90s-french-alternative-rock < french-rock, post-punk
+neo-realist-chanson < 80s-90s-french-alternative-rock, chanson-realiste-music-hall
 new-chanson < left-bank-chanson, 80s-90s-french-alternative-rock
+french-indie < 80s-alternative-rock, jeunes-gens-modernes, new-chanson
 french-language-pop-since-2010 < french-variete, new-chanson
 quebec-chanson < left-bank-chanson
+new-quebec-scene < quebec-chanson, 90s-alternative-rock
 
 # Reggae et Caraïbes
 *mento <

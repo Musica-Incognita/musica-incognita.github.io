@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 658,
-"artists": 7209,
-"albums": 11327,
+"subgenres": 664,
+"artists": 7327,
+"albums": 11543,
 "countries": 191
 },
 "families": {
@@ -544,15 +544,22 @@
 "subs": [
 "chanson-realiste-music-hall",
 "left-bank-chanson",
+"70s-french-folk-protest",
 "ye-ye",
+"60s-70s-french-variete",
 "french-variete",
 "french-rock",
+"jeunes-gens-modernes",
 "80s-90s-french-alternative-rock",
+"neo-realist-chanson",
 "new-chanson",
+"french-indie",
 "french-language-pop-since-2010",
-"quebec-chanson"
+"quebec-chanson",
+"new-quebec-scene",
+"french-regional-music"
 ],
-"artists": 116
+"artists": 243
 },
 "reggae-caribbean": {
 "subs": [
@@ -679,7 +686,6 @@
 },
 "western-northern-europe": {
 "subs": [
-"french-regional-music",
 "fado",
 "movida-spanish-song",
 "60s-90s-spanish-rock",
@@ -714,7 +720,7 @@
 "70s-80s-danish-rock",
 "danish-indie-pop"
 ],
-"artists": 323
+"artists": 316
 },
 "eastern-europe-balkans": {
 "subs": [

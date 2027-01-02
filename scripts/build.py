@@ -548,12 +548,25 @@ def sparse(subgenres):
     return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) < SUB_MIN]
 
 
-FAM_LIMIT = 50  # 49 subgenres at most per family (rule since 3.5.0, checked by check.py)
+FAM_LIMIT = 49  # 48 subgenres at most per family (rule since 4.3.8, 49 since 3.5.0; checked by check.py)
 
 
 def crowded_families(families):
     """Families that are too big (FAM_LIMIT subgenres or more): move subgenres to a neighbouring family, or split it."""
     return [f"{f['name']} ({len(f['subs'])})" for f in families if len(f["subs"]) >= FAM_LIMIT]
+
+
+FAM_MIN = 10  # at least 10 subgenres per family (rule since 4.3.8, checked by check.py)
+FAM_MIN_ARTISTS = 100  # at least 100 artists per family, each counted once (same rule)
+
+
+def sparse_families(families, subgenres):
+    """Families that are too small (fewer than FAM_MIN subgenres or FAM_MIN_ARTISTS artists): fill them out, or merge them."""
+    artists = {}
+    for s in subgenres:
+        artists.setdefault(s["family"], set()).update(s["artists"])
+    sizes = [(f["name"], len(f["subs"]), len(artists.get(f["id"], ()))) for f in families]
+    return [f"{name} ({subs}, {arts})" for name, subs, arts in sizes if subs < FAM_MIN or arts < FAM_MIN_ARTISTS]
 
 
 MAX_ALBUMS = 5  # albums shown per artist at most (case of the artists with several ranked albums)

@@ -1106,42 +1106,6 @@
 "albums": {},
 "queried": false
 },
-"the-marshall-tucker-band": {
-"mbid": "568045b3-c3cb-4100-9bc5-ef9cdcebe643",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1972,
-"albums": {},
-"queried": false
-},
-"the-charlie-daniels-band": {
-"mbid": "35885131-9d16-40cb-9289-e18997a8b77c",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1972,
-"albums": {},
-"queried": false
-},
-"outlaws": {
-"mbid": "e1a01561-204f-49aa-8e9d-12d5d39564e1",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1972,
-"albums": {},
-"queried": false
-},
-"molly-hatchet": {
-"mbid": "b69d82f9-ade6-4f45-88e5-953353aad2b3",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1971,
-"albums": {},
-"queried": false
-},
 "david-bowie": {
 "mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
 "country": null,
@@ -4180,300 +4144,6 @@
 "gender": null,
 "type": "Group",
 "begin": 1987,
-"albums": {},
-"queried": false
-},
-"kansas": {
-"mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1973,
-"albums": {
-"Leftoverture": {
-"y": 1976,
-"id": "bfdf9b55-597b-3270-81c2-3e0f18606d0e",
-"title": "Leftoverture"
-},
-"Point of Know Return": {
-"y": 1977,
-"id": "c71e6754-dbc9-3882-82ce-7d41457d1fb5",
-"title": "Point of Know Return"
-}
-},
-"queried": true
-},
-"styx": {
-"mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1970,
-"albums": {
-"The Grand Illusion": {
-"y": 1977,
-"id": "1b3c2b8a-a81f-3ad7-b6d3-85a946f15623",
-"title": "The Grand Illusion"
-},
-"Pieces of Eight": {
-"y": 1978,
-"id": "f56fa445-b860-385f-ba4e-72ea214fc2c0",
-"title": "Pieces of Eight"
-},
-"Paradise Theatre": {
-"y": 1981,
-"id": "7f7bae53-22ac-30af-bdcc-2ad7b1c6dabd",
-"title": "Paradise Theatre"
-}
-},
-"queried": true
-},
-"foreigner": {
-"mbid": "160629ab-ec18-4931-8c95-02cb92d06186",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1976,
-"albums": {
-"Foreigner": {
-"y": 1977,
-"id": "edb7bc18-e4f1-33c0-ad9e-ef748664dfde",
-"title": "Foreigner"
-},
-"4": {
-"y": 1981,
-"id": "b29a37cd-e84f-435e-a671-fd7541f65c53",
-"title": "4"
-}
-},
-"queried": true
-},
-"reo-speedwagon": {
-"mbid": "bdc70372-7e8a-4cb9-8d33-f036b3b7cdc1",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1967,
-"albums": {
-"Hi Infidelity": {
-"y": 1980,
-"id": "89a69718-85a9-3ac6-b935-8e02ad89638b",
-"title": "Hi Infidelity"
-},
-"You Can Tune a Piano, but You Can't Tuna Fish": {
-"y": 1978,
-"id": "d8eb8a0f-69d7-33b1-a582-9bbb8d2d1a6d",
-"title": "You Can Tune a Piano, but You Can’t Tuna Fish"
-}
-},
-"queried": true
-},
-"triumph": {
-"mbid": "5ba43ff1-f124-4b94-aed8-6428bd90bdd4",
-"country": "CA",
-"gender": null,
-"type": "Group",
-"begin": 1975,
-"albums": {
-"Allied Forces": {
-"y": 1981,
-"id": "27b97061-eb8d-3700-8a65-b034373b6825",
-"title": "Allied Forces"
-},
-"Just a Game": {
-"y": 1979,
-"id": "92c9f7b4-2717-384d-a881-70de99df2362",
-"title": "Just a Game"
-}
-},
-"queried": true
-},
-"saga": {
-"mbid": "cc5b8e90-07fd-416d-bd90-8a524b29d1f7",
-"country": "CA",
-"gender": null,
-"type": "Group",
-"begin": 1977,
-"albums": {
-"Worlds Apart": {
-"y": 1981,
-"id": "439401cf-0bef-365d-b190-29eedba923e6",
-"title": "Worlds Apart"
-},
-"Silent Knight": {
-"y": 1980,
-"id": "dd29ce85-114b-3cf2-9973-bde33993c147",
-"title": "Silent Knight"
-}
-},
-"queried": true
-},
-"survivor": {
-"mbid": "55ef024a-6cc0-49ed-8ce2-2e12193c0f46",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1977,
-"albums": {
-"Eye of the Tiger": {
-"y": 1982,
-"id": "9554c59d-afff-3ea2-b732-19a459ea0d1b",
-"title": "Eye of the Tiger"
-},
-"Vital Signs": {
-"y": 1984,
-"id": "f8ec5119-635a-3d1e-b741-a879861a4e0e",
-"title": "Vital Signs"
-}
-},
-"queried": true
-},
-"loverboy": {
-"mbid": "c11ba128-03b1-404d-ae88-452524b7ecc3",
-"country": "CA",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {
-"Get Lucky": {
-"y": 1981,
-"id": "9acb1c85-dbd7-3e82-8838-dbd858f01c53",
-"title": "Get Lucky"
-},
-"Loverboy": {
-"y": 1980,
-"id": "7ca7e3b9-5db7-364e-9fec-d2b0838bd9f1",
-"title": "Loverboy"
-}
-},
-"queried": true
-},
-"night-ranger": {
-"mbid": "2eabf78f-61fd-43d5-a4b4-0e9b376d9849",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {
-"Midnight Madness": {
-"y": 1983,
-"id": "0c7566b1-c288-3118-bdd0-8687526b56cf",
-"title": "Midnight Madness"
-},
-"Dawn Patrol": {
-"y": 1982,
-"id": "99556d0a-f2f6-35f1-89e6-c63cb5e9a81b",
-"title": "Dawn Patrol"
-}
-},
-"queried": true
-},
-"magnum": {
-"mbid": "658ace70-7f4e-4464-bcb0-9a784c94a4a6",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1972,
-"albums": {
-"On a Storyteller's Night": {
-"y": 1985,
-"id": "dbccff05-8d73-31d0-8fcf-e50e983be561",
-"title": "On a Storyteller’s Night"
-},
-"Chase the Dragon": {
-"y": 1982,
-"id": "394f5c89-da96-343c-831a-fc9364f483f2",
-"title": "Chase the Dragon"
-}
-},
-"queried": true
-},
-"europe": {
-"mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
-"country": "SE",
-"gender": null,
-"type": "Group",
-"begin": 1982,
-"albums": {
-"The Final Countdown": {
-"y": 1986,
-"id": "da4f2d37-3eb9-3d62-800d-88d345551ec9",
-"title": "The Final Countdown"
-},
-"Out of This World": {
-"y": 1988,
-"id": "8a2ac0cf-ff97-3894-bb42-8f1f57d9c791",
-"title": "Out of This World"
-}
-},
-"queried": true
-},
-"fm": {
-"mbid": "669bb68b-c55d-44f5-8da2-6eb1e27def62",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1984,
-"albums": {
-"Indiscreet": {
-"y": 1986,
-"id": "49185729-94d8-3835-850e-b9b68040fbe6",
-"title": "Indiscreet"
-},
-"Tough It Out": {
-"y": 1989,
-"id": "1b2003bb-8b68-38f1-b3cf-b58bc5c5d6d9",
-"title": "Tough It Out"
-}
-},
-"queried": true
-},
-"giant": {
-"mbid": "b88b94b6-a904-4457-914b-53b2b8c22ce2",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1987,
-"albums": {
-"Last of the Runaways": {
-"y": 1989,
-"id": "a5fc4799-e632-38fe-8e92-04667b414d5e",
-"title": "Last of the Runaways"
-},
-"Time to Burn": {
-"y": 1992,
-"id": "0e16428e-dd3c-3343-8553-ce368353939b",
-"title": "Time to Burn"
-}
-},
-"queried": true
-},
-"work-of-art": {
-"mbid": "71cbade4-aa0c-4f0e-9142-04483748dd0b",
-"country": "SE",
-"gender": null,
-"type": "Group",
-"begin": 1992,
-"albums": {
-"Artwork": {
-"y": 2008,
-"id": "56d57462-5ae6-4da1-a7b4-5cb2ebe3033e",
-"title": "Artwork"
-},
-"In Progress": {
-"y": 2011,
-"id": "ed6aa992-5eca-4bff-886e-399847486b10",
-"title": "In Progress"
-}
-},
-"queried": true
-},
-"steve-lukather": {
-"mbid": "bd268536-b428-4e8f-b358-77b0622b62ff",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1957,
 "albums": {},
 "queried": false
 },
@@ -7935,6 +7605,42 @@
 },
 "queried": true
 },
+"the-marshall-tucker-band": {
+"mbid": "568045b3-c3cb-4100-9bc5-ef9cdcebe643",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"the-charlie-daniels-band": {
+"mbid": "35885131-9d16-40cb-9289-e18997a8b77c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"outlaws": {
+"mbid": "e1a01561-204f-49aa-8e9d-12d5d39564e1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"molly-hatchet": {
+"mbid": "b69d82f9-ade6-4f45-88e5-953353aad2b3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
 "black-sabbath": {
 "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
 "country": "GB",
@@ -8336,6 +8042,300 @@
 "gender": null,
 "type": "Group",
 "begin": 1981,
+"albums": {},
+"queried": false
+},
+"kansas": {
+"mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1973,
+"albums": {
+"Leftoverture": {
+"y": 1976,
+"id": "bfdf9b55-597b-3270-81c2-3e0f18606d0e",
+"title": "Leftoverture"
+},
+"Point of Know Return": {
+"y": 1977,
+"id": "c71e6754-dbc9-3882-82ce-7d41457d1fb5",
+"title": "Point of Know Return"
+}
+},
+"queried": true
+},
+"styx": {
+"mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1970,
+"albums": {
+"The Grand Illusion": {
+"y": 1977,
+"id": "1b3c2b8a-a81f-3ad7-b6d3-85a946f15623",
+"title": "The Grand Illusion"
+},
+"Pieces of Eight": {
+"y": 1978,
+"id": "f56fa445-b860-385f-ba4e-72ea214fc2c0",
+"title": "Pieces of Eight"
+},
+"Paradise Theatre": {
+"y": 1981,
+"id": "7f7bae53-22ac-30af-bdcc-2ad7b1c6dabd",
+"title": "Paradise Theatre"
+}
+},
+"queried": true
+},
+"foreigner": {
+"mbid": "160629ab-ec18-4931-8c95-02cb92d06186",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {
+"Foreigner": {
+"y": 1977,
+"id": "edb7bc18-e4f1-33c0-ad9e-ef748664dfde",
+"title": "Foreigner"
+},
+"4": {
+"y": 1981,
+"id": "b29a37cd-e84f-435e-a671-fd7541f65c53",
+"title": "4"
+}
+},
+"queried": true
+},
+"reo-speedwagon": {
+"mbid": "bdc70372-7e8a-4cb9-8d33-f036b3b7cdc1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {
+"Hi Infidelity": {
+"y": 1980,
+"id": "89a69718-85a9-3ac6-b935-8e02ad89638b",
+"title": "Hi Infidelity"
+},
+"You Can Tune a Piano, but You Can't Tuna Fish": {
+"y": 1978,
+"id": "d8eb8a0f-69d7-33b1-a582-9bbb8d2d1a6d",
+"title": "You Can Tune a Piano, but You Can’t Tuna Fish"
+}
+},
+"queried": true
+},
+"triumph": {
+"mbid": "5ba43ff1-f124-4b94-aed8-6428bd90bdd4",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1975,
+"albums": {
+"Allied Forces": {
+"y": 1981,
+"id": "27b97061-eb8d-3700-8a65-b034373b6825",
+"title": "Allied Forces"
+},
+"Just a Game": {
+"y": 1979,
+"id": "92c9f7b4-2717-384d-a881-70de99df2362",
+"title": "Just a Game"
+}
+},
+"queried": true
+},
+"saga": {
+"mbid": "cc5b8e90-07fd-416d-bd90-8a524b29d1f7",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {
+"Worlds Apart": {
+"y": 1981,
+"id": "439401cf-0bef-365d-b190-29eedba923e6",
+"title": "Worlds Apart"
+},
+"Silent Knight": {
+"y": 1980,
+"id": "dd29ce85-114b-3cf2-9973-bde33993c147",
+"title": "Silent Knight"
+}
+},
+"queried": true
+},
+"survivor": {
+"mbid": "55ef024a-6cc0-49ed-8ce2-2e12193c0f46",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {
+"Eye of the Tiger": {
+"y": 1982,
+"id": "9554c59d-afff-3ea2-b732-19a459ea0d1b",
+"title": "Eye of the Tiger"
+},
+"Vital Signs": {
+"y": 1984,
+"id": "f8ec5119-635a-3d1e-b741-a879861a4e0e",
+"title": "Vital Signs"
+}
+},
+"queried": true
+},
+"loverboy": {
+"mbid": "c11ba128-03b1-404d-ae88-452524b7ecc3",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Get Lucky": {
+"y": 1981,
+"id": "9acb1c85-dbd7-3e82-8838-dbd858f01c53",
+"title": "Get Lucky"
+},
+"Loverboy": {
+"y": 1980,
+"id": "7ca7e3b9-5db7-364e-9fec-d2b0838bd9f1",
+"title": "Loverboy"
+}
+},
+"queried": true
+},
+"night-ranger": {
+"mbid": "2eabf78f-61fd-43d5-a4b4-0e9b376d9849",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Midnight Madness": {
+"y": 1983,
+"id": "0c7566b1-c288-3118-bdd0-8687526b56cf",
+"title": "Midnight Madness"
+},
+"Dawn Patrol": {
+"y": 1982,
+"id": "99556d0a-f2f6-35f1-89e6-c63cb5e9a81b",
+"title": "Dawn Patrol"
+}
+},
+"queried": true
+},
+"magnum": {
+"mbid": "658ace70-7f4e-4464-bcb0-9a784c94a4a6",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {
+"On a Storyteller's Night": {
+"y": 1985,
+"id": "dbccff05-8d73-31d0-8fcf-e50e983be561",
+"title": "On a Storyteller’s Night"
+},
+"Chase the Dragon": {
+"y": 1982,
+"id": "394f5c89-da96-343c-831a-fc9364f483f2",
+"title": "Chase the Dragon"
+}
+},
+"queried": true
+},
+"europe": {
+"mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"The Final Countdown": {
+"y": 1986,
+"id": "da4f2d37-3eb9-3d62-800d-88d345551ec9",
+"title": "The Final Countdown"
+},
+"Out of This World": {
+"y": 1988,
+"id": "8a2ac0cf-ff97-3894-bb42-8f1f57d9c791",
+"title": "Out of This World"
+}
+},
+"queried": true
+},
+"fm": {
+"mbid": "669bb68b-c55d-44f5-8da2-6eb1e27def62",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Indiscreet": {
+"y": 1986,
+"id": "49185729-94d8-3835-850e-b9b68040fbe6",
+"title": "Indiscreet"
+},
+"Tough It Out": {
+"y": 1989,
+"id": "1b2003bb-8b68-38f1-b3cf-b58bc5c5d6d9",
+"title": "Tough It Out"
+}
+},
+"queried": true
+},
+"giant": {
+"mbid": "b88b94b6-a904-4457-914b-53b2b8c22ce2",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Last of the Runaways": {
+"y": 1989,
+"id": "a5fc4799-e632-38fe-8e92-04667b414d5e",
+"title": "Last of the Runaways"
+},
+"Time to Burn": {
+"y": 1992,
+"id": "0e16428e-dd3c-3343-8553-ce368353939b",
+"title": "Time to Burn"
+}
+},
+"queried": true
+},
+"work-of-art": {
+"mbid": "71cbade4-aa0c-4f0e-9142-04483748dd0b",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Artwork": {
+"y": 2008,
+"id": "56d57462-5ae6-4da1-a7b4-5cb2ebe3033e",
+"title": "Artwork"
+},
+"In Progress": {
+"y": 2011,
+"id": "ed6aa992-5eca-4bff-886e-399847486b10",
+"title": "In Progress"
+}
+},
+"queried": true
+},
+"steve-lukather": {
+"mbid": "bd268536-b428-4e8f-b358-77b0622b62ff",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1957,
 "albums": {},
 "queried": false
 },
@@ -9932,6 +9932,485 @@
 "gender": null,
 "type": "Group",
 "begin": 2005,
+"albums": {},
+"queried": false
+},
+"extreme": {
+"mbid": "0e6cc5e5-4f03-4993-a481-d70d0e354d9f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Extreme II: Pornograffitti": {
+"y": 1990,
+"id": "aa3a0897-0c54-37b1-8b21-c2e98e045eaf",
+"title": "Extreme II: Pornograffitti (A Funked Up Fairy Tale)"
+},
+"III Sides to Every Story": {
+"y": 1992,
+"id": "2f7495c0-db22-38bd-be93-d7e3d9a00194",
+"title": "III Sides to Every Story"
+}
+},
+"queried": true
+},
+"incubus": {
+"mbid": "e3e0abcd-7671-4482-a9d8-462f5acc9be5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"S.C.I.E.N.C.E.": {
+"y": 1997,
+"id": "f3fae816-c675-3a4d-9240-b4cf364b25c1",
+"title": "S.C.I.E.N.C.E."
+},
+"Make Yourself": {
+"y": 1999,
+"id": "387aca0c-d34a-3d0c-b7e4-c1b0f73e2dae",
+"title": "Make Yourself"
+},
+"Morning View": {
+"y": 2001,
+"id": "21387993-64d6-3d59-bd7f-d93cbdcb0f48",
+"title": "Morning View"
+}
+},
+"queried": true
+},
+"mordred": {
+"mbid": "4c918d86-b099-411a-b6a0-83a03cf6acff",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"In This Life": {
+"y": 1991,
+"id": "87f1be98-fe1b-367a-8209-b0dc3e470362",
+"title": "In This Life"
+},
+"Fool's Game": {
+"y": 1989,
+"id": "4e15ef0e-4716-38c9-9f30-60d6b31a8bb0",
+"title": "Fool's Game"
+}
+},
+"queried": true
+},
+"24-7-spyz": {
+"mbid": "d30381e1-27bd-4596-a9c8-d28d6fdceb83",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"Harder Than You": {
+"y": 1989,
+"id": "367837e2-7d14-32a2-8167-be26255bc791",
+"title": "Harder Than You"
+},
+"Gumbo Millennium": {
+"y": 1990,
+"id": "73b87090-dc73-3b48-af0f-b02031d26fad",
+"title": "Gumbo Millennium"
+}
+},
+"queried": true
+},
+"mind-funk": {
+"mbid": "653f2e2e-ed6b-4844-9d27-2009559d9822",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Mind Funk": {
+"y": 1991,
+"id": "db168c25-80af-36c3-a231-6a03df0c2b62",
+"title": "Mind Funk"
+},
+"Dropped": {
+"y": 1993,
+"id": "f089bbf9-9b30-3055-81a0-c51812e1e41c",
+"title": "Dropped"
+}
+},
+"queried": true
+},
+"scatterbrain": {
+"mbid": "5688265a-9559-4d78-9cd2-089695d73840",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Here Comes Trouble": {
+"y": 1990,
+"id": "5e042c70-dc58-397b-b82b-40ce56753892",
+"title": "Here Comes Trouble"
+}
+},
+"queried": true
+},
+"electric-boys": {
+"mbid": "49cfde3d-2824-457e-997b-6955bae2db88",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"Funk-O-Metal Carpet Ride": {
+"y": 1989,
+"id": "e3a932ef-285c-3901-a356-e3ac6cb3cd86",
+"title": "Funk-O-Metal Carpet Ride"
+},
+"Groovus Maximus": {
+"y": 1992,
+"id": "966deee3-9580-36f7-8da9-00f1df1267e8",
+"title": "Groovus Maximus"
+}
+},
+"queried": true
+},
+"fff": {
+"mbid": "758becd5-577e-4164-acaa-79d0ba5f07db",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Blast Culture": {
+"y": 1991,
+"id": "055fe6b0-85a7-363b-a9e0-f02803043636",
+"title": "Blast Culture"
+},
+"Free for Fever": {
+"y": 1993,
+"id": "22ed4c06-eb17-3c5f-bfa2-44257a36f443",
+"title": "Free for Fever"
+}
+},
+"queried": true
+},
+"serj-tankian": {
+"mbid": "e471b63c-c3b5-4f62-a971-cd0b2273838f",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1967,
+"albums": {},
+"queried": false
+},
+"tom-morello": {
+"mbid": "42a636a0-dbe4-4d0c-abe2-1590fad9531b",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1964,
+"albums": {},
+"queried": false
+},
+"primus": {
+"mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {},
+"queried": false
+},
+"a-perfect-circle": {
+"mbid": "078a9376-3c04-4280-b7d7-b20e158f345d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"volbeat": {
+"mbid": "4753fcb7-9270-493a-974d-8daca4e49125",
+"country": "DK",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {},
+"queried": false
+},
+"scars-on-broadway": {
+"mbid": "66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"queried": false
+},
+"tomahawk": {
+"mbid": "947911f8-60bc-44ab-9782-f97020f15b43",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
+"flyleaf": {
+"mbid": "9011971a-df29-4b57-8889-2e5e9a645cbe",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
+"korn": {
+"mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"deftones": {
+"mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"linkin-park": {
+"mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"system-of-a-down": {
+"mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"slipknot": {
+"mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"rage-against-the-machine": {
+"mbid": "3798b104-01cb-484c-a3b0-56adc6399b80",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"evanescence": {
+"mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"limp-bizkit": {
+"mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"mike-shinoda": {
+"mbid": "c262b6bf-be56-4b26-bceb-42d7a27342f3",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {},
+"queried": false
+},
+"spiritbox": {
+"mbid": "9c935736-7530-41e4-b776-1dbcf534c061",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {},
+"queried": false
+},
+"body-count": {
+"mbid": "8b12db5d-54a9-4014-9fa8-d646ac291361",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"disturbed": {
+"mbid": "4bb4e4e4-5f66-4509-98af-62dbb90c45c5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"faith-no-more": {
+"mbid": "b15ebd71-a252-417d-9e1c-3e6863da68f8",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1983,
+"albums": {},
+"queried": false
+},
+"five-finger-death-punch": {
+"mbid": "7e8571b1-7c5a-4739-bc51-73d422ee9d74",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {},
+"queried": false
+},
+"papa-roach": {
+"mbid": "c5eb9407-caeb-4303-b383-6929aa94021c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"mudvayne": {
+"mbid": "f1c8da15-b408-4149-b863-f1cbe9971f19",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"L.D. 50": {
+"y": 2000,
+"id": "a7fc1d25-7b86-3c76-bcbb-64ab29287a70",
+"title": "L.D. 50"
+},
+"The End of All Things to Come": {
+"y": 2002,
+"id": "04044784-0918-379e-8ab8-9f9b343b1b2b",
+"title": "The End of All Things to Come"
+}
+},
+"queried": true
+},
+"coal-chamber": {
+"mbid": "f3430779-bbec-437b-944d-1fbf45d2e786",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Coal Chamber": {
+"y": 1997,
+"id": "4b9083d3-28b4-32b8-8b64-d69dd746c192",
+"title": "Coal Chamber"
+},
+"Chamber Music": {
+"y": 1999,
+"id": "4e43e288-08a6-3d96-a2ea-baf44f49ec3f",
+"title": "Chamber Music"
+}
+},
+"queried": true
+},
+"brian-welch": {
+"mbid": "c6f9dc60-8313-4a95-9edc-0b6913bf4159",
+"country": "US",
+"gender": "Male",
+"type": "Person",
+"begin": 1970,
+"albums": {},
+"queried": false
+},
+"kittie": {
+"mbid": "7677be48-16e9-4c84-9365-a69dd6f2df55",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"otep": {
+"mbid": "83766a73-9c8a-481e-82ca-11853015cd2d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
+"eths": {
+"mbid": "5e45d432-32e5-49ec-a2d0-690501811a92",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"infected-rain": {
+"mbid": "901c5926-43be-4f16-9fdf-87953ae8d1ac",
+"country": "MD",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"maximum-the-hormone": {
+"mbid": "fb01635c-51fc-4cad-b71f-62e18bb3433b",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": true
+},
+"one-day-as-a-lion": {
+"mbid": "4ab20a44-3df1-48bc-9cc1-d130ef2179d4",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"prophets-of-rage": {
+"mbid": "ef217163-645d-43e6-a487-985ffe9b14ca",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2016,
 "albums": {},
 "queried": false
 },
@@ -14955,485 +15434,6 @@
 "pupil-slicer": {
 "mbid": "0d1e5908-4032-4b18-a791-c5e65c751abd",
 "country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 2016,
-"albums": {},
-"queried": false
-},
-"serj-tankian": {
-"mbid": "e471b63c-c3b5-4f62-a971-cd0b2273838f",
-"country": null,
-"gender": "male",
-"type": "Person",
-"begin": 1967,
-"albums": {},
-"queried": false
-},
-"tom-morello": {
-"mbid": "42a636a0-dbe4-4d0c-abe2-1590fad9531b",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1964,
-"albums": {},
-"queried": false
-},
-"primus": {
-"mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1984,
-"albums": {},
-"queried": false
-},
-"a-perfect-circle": {
-"mbid": "078a9376-3c04-4280-b7d7-b20e158f345d",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1999,
-"albums": {},
-"queried": false
-},
-"volbeat": {
-"mbid": "4753fcb7-9270-493a-974d-8daca4e49125",
-"country": "DK",
-"gender": null,
-"type": "Group",
-"begin": 2001,
-"albums": {},
-"queried": false
-},
-"scars-on-broadway": {
-"mbid": "66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 2006,
-"albums": {},
-"queried": false
-},
-"tomahawk": {
-"mbid": "947911f8-60bc-44ab-9782-f97020f15b43",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2000,
-"albums": {},
-"queried": false
-},
-"flyleaf": {
-"mbid": "9011971a-df29-4b57-8889-2e5e9a645cbe",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2002,
-"albums": {},
-"queried": false
-},
-"extreme": {
-"mbid": "0e6cc5e5-4f03-4993-a481-d70d0e354d9f",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1985,
-"albums": {
-"Extreme II: Pornograffitti": {
-"y": 1990,
-"id": "aa3a0897-0c54-37b1-8b21-c2e98e045eaf",
-"title": "Extreme II: Pornograffitti (A Funked Up Fairy Tale)"
-},
-"III Sides to Every Story": {
-"y": 1992,
-"id": "2f7495c0-db22-38bd-be93-d7e3d9a00194",
-"title": "III Sides to Every Story"
-}
-},
-"queried": true
-},
-"incubus": {
-"mbid": "e3e0abcd-7671-4482-a9d8-462f5acc9be5",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1991,
-"albums": {
-"S.C.I.E.N.C.E.": {
-"y": 1997,
-"id": "f3fae816-c675-3a4d-9240-b4cf364b25c1",
-"title": "S.C.I.E.N.C.E."
-},
-"Make Yourself": {
-"y": 1999,
-"id": "387aca0c-d34a-3d0c-b7e4-c1b0f73e2dae",
-"title": "Make Yourself"
-},
-"Morning View": {
-"y": 2001,
-"id": "21387993-64d6-3d59-bd7f-d93cbdcb0f48",
-"title": "Morning View"
-}
-},
-"queried": true
-},
-"mordred": {
-"mbid": "4c918d86-b099-411a-b6a0-83a03cf6acff",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1986,
-"albums": {
-"In This Life": {
-"y": 1991,
-"id": "87f1be98-fe1b-367a-8209-b0dc3e470362",
-"title": "In This Life"
-},
-"Fool's Game": {
-"y": 1989,
-"id": "4e15ef0e-4716-38c9-9f30-60d6b31a8bb0",
-"title": "Fool's Game"
-}
-},
-"queried": true
-},
-"24-7-spyz": {
-"mbid": "d30381e1-27bd-4596-a9c8-d28d6fdceb83",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1986,
-"albums": {
-"Harder Than You": {
-"y": 1989,
-"id": "367837e2-7d14-32a2-8167-be26255bc791",
-"title": "Harder Than You"
-},
-"Gumbo Millennium": {
-"y": 1990,
-"id": "73b87090-dc73-3b48-af0f-b02031d26fad",
-"title": "Gumbo Millennium"
-}
-},
-"queried": true
-},
-"mind-funk": {
-"mbid": "653f2e2e-ed6b-4844-9d27-2009559d9822",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1989,
-"albums": {
-"Mind Funk": {
-"y": 1991,
-"id": "db168c25-80af-36c3-a231-6a03df0c2b62",
-"title": "Mind Funk"
-},
-"Dropped": {
-"y": 1993,
-"id": "f089bbf9-9b30-3055-81a0-c51812e1e41c",
-"title": "Dropped"
-}
-},
-"queried": true
-},
-"scatterbrain": {
-"mbid": "5688265a-9559-4d78-9cd2-089695d73840",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1989,
-"albums": {
-"Here Comes Trouble": {
-"y": 1990,
-"id": "5e042c70-dc58-397b-b82b-40ce56753892",
-"title": "Here Comes Trouble"
-}
-},
-"queried": true
-},
-"electric-boys": {
-"mbid": "49cfde3d-2824-457e-997b-6955bae2db88",
-"country": "SE",
-"gender": null,
-"type": "Group",
-"begin": 1988,
-"albums": {
-"Funk-O-Metal Carpet Ride": {
-"y": 1989,
-"id": "e3a932ef-285c-3901-a356-e3ac6cb3cd86",
-"title": "Funk-O-Metal Carpet Ride"
-},
-"Groovus Maximus": {
-"y": 1992,
-"id": "966deee3-9580-36f7-8da9-00f1df1267e8",
-"title": "Groovus Maximus"
-}
-},
-"queried": true
-},
-"fff": {
-"mbid": "758becd5-577e-4164-acaa-79d0ba5f07db",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1987,
-"albums": {
-"Blast Culture": {
-"y": 1991,
-"id": "055fe6b0-85a7-363b-a9e0-f02803043636",
-"title": "Blast Culture"
-},
-"Free for Fever": {
-"y": 1993,
-"id": "22ed4c06-eb17-3c5f-bfa2-44257a36f443",
-"title": "Free for Fever"
-}
-},
-"queried": true
-},
-"korn": {
-"mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1993,
-"albums": {},
-"queried": false
-},
-"deftones": {
-"mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1988,
-"albums": {},
-"queried": false
-},
-"linkin-park": {
-"mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1996,
-"albums": {},
-"queried": false
-},
-"system-of-a-down": {
-"mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1995,
-"albums": {},
-"queried": false
-},
-"slipknot": {
-"mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1995,
-"albums": {},
-"queried": false
-},
-"rage-against-the-machine": {
-"mbid": "3798b104-01cb-484c-a3b0-56adc6399b80",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1991,
-"albums": {},
-"queried": false
-},
-"evanescence": {
-"mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1995,
-"albums": {},
-"queried": false
-},
-"limp-bizkit": {
-"mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1994,
-"albums": {},
-"queried": false
-},
-"mike-shinoda": {
-"mbid": "c262b6bf-be56-4b26-bceb-42d7a27342f3",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1977,
-"albums": {},
-"queried": false
-},
-"spiritbox": {
-"mbid": "9c935736-7530-41e4-b776-1dbcf534c061",
-"country": "CA",
-"gender": null,
-"type": "Group",
-"begin": 2016,
-"albums": {},
-"queried": false
-},
-"body-count": {
-"mbid": "8b12db5d-54a9-4014-9fa8-d646ac291361",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1989,
-"albums": {},
-"queried": false
-},
-"disturbed": {
-"mbid": "4bb4e4e4-5f66-4509-98af-62dbb90c45c5",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1996,
-"albums": {},
-"queried": false
-},
-"faith-no-more": {
-"mbid": "b15ebd71-a252-417d-9e1c-3e6863da68f8",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1983,
-"albums": {},
-"queried": false
-},
-"five-finger-death-punch": {
-"mbid": "7e8571b1-7c5a-4739-bc51-73d422ee9d74",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2005,
-"albums": {},
-"queried": false
-},
-"papa-roach": {
-"mbid": "c5eb9407-caeb-4303-b383-6929aa94021c",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1993,
-"albums": {},
-"queried": false
-},
-"mudvayne": {
-"mbid": "f1c8da15-b408-4149-b863-f1cbe9971f19",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1996,
-"albums": {
-"L.D. 50": {
-"y": 2000,
-"id": "a7fc1d25-7b86-3c76-bcbb-64ab29287a70",
-"title": "L.D. 50"
-},
-"The End of All Things to Come": {
-"y": 2002,
-"id": "04044784-0918-379e-8ab8-9f9b343b1b2b",
-"title": "The End of All Things to Come"
-}
-},
-"queried": true
-},
-"coal-chamber": {
-"mbid": "f3430779-bbec-437b-944d-1fbf45d2e786",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1993,
-"albums": {
-"Coal Chamber": {
-"y": 1997,
-"id": "4b9083d3-28b4-32b8-8b64-d69dd746c192",
-"title": "Coal Chamber"
-},
-"Chamber Music": {
-"y": 1999,
-"id": "4e43e288-08a6-3d96-a2ea-baf44f49ec3f",
-"title": "Chamber Music"
-}
-},
-"queried": true
-},
-"brian-welch": {
-"mbid": "c6f9dc60-8313-4a95-9edc-0b6913bf4159",
-"country": "US",
-"gender": "Male",
-"type": "Person",
-"begin": 1970,
-"albums": {},
-"queried": false
-},
-"kittie": {
-"mbid": "7677be48-16e9-4c84-9365-a69dd6f2df55",
-"country": "CA",
-"gender": null,
-"type": "Group",
-"begin": 1996,
-"albums": {},
-"queried": false
-},
-"otep": {
-"mbid": "83766a73-9c8a-481e-82ca-11853015cd2d",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2000,
-"albums": {},
-"queried": false
-},
-"eths": {
-"mbid": "5e45d432-32e5-49ec-a2d0-690501811a92",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1999,
-"albums": {},
-"queried": false
-},
-"infected-rain": {
-"mbid": "901c5926-43be-4f16-9fdf-87953ae8d1ac",
-"country": "MD",
-"gender": null,
-"type": "Group",
-"begin": 2008,
-"albums": {},
-"queried": false
-},
-"maximum-the-hormone": {
-"mbid": "fb01635c-51fc-4cad-b71f-62e18bb3433b",
-"country": "JP",
-"gender": null,
-"type": "Group",
-"begin": 1998,
-"albums": {},
-"queried": true
-},
-"one-day-as-a-lion": {
-"mbid": "4ab20a44-3df1-48bc-9cc1-d130ef2179d4",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2008,
-"albums": {},
-"queried": false
-},
-"prophets-of-rage": {
-"mbid": "ef217163-645d-43e6-a487-985ffe9b14ca",
-"country": "US",
 "gender": null,
 "type": "Group",
 "begin": 2016,
@@ -56260,42 +56260,6 @@
 "albums": {},
 "queried": false
 },
-"zola-jesus": {
-"mbid": "c35bd778-efb5-424b-ba7b-dae56d01a206",
-"country": "US",
-"gender": "female",
-"type": "Person",
-"begin": 1989,
-"albums": {},
-"queried": false
-},
-"tune-yards": {
-"mbid": "fac3ff34-6ba4-425a-8f01-b181ef4a908a",
-"country": "US",
-"gender": "female",
-"type": "Person",
-"begin": 1979,
-"albums": {},
-"queried": false
-},
-"planningtorock": {
-"mbid": "1ab8e978-9e8e-42e3-83cf-67149ecdd419",
-"country": "GB",
-"gender": "non-binary",
-"type": "Person",
-"begin": 1972,
-"albums": {},
-"queried": false
-},
-"anna-calvi": {
-"mbid": "462a9ce0-e1f3-4cbc-a21e-0998003d9386",
-"country": "GB",
-"gender": "female",
-"type": "Person",
-"begin": 1980,
-"albums": {},
-"queried": false
-},
 "grimes": {
 "mbid": "7e5a2a59-6d9f-4a17-b7c2-e1eedb7bd222",
 "country": "CA",
@@ -56311,6 +56275,87 @@
 "gender": "female",
 "type": "Person",
 "begin": 1984,
+"albums": {},
+"queried": false
+},
+"caroline-polachek": {
+"mbid": "d8f43dc5-4613-48ac-8c23-a62b82f8c67a",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"anohni": {
+"mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
+"country": "GB",
+"gender": "female",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"perfume-genius": {
+"mbid": "c4ff10e0-ae5a-467d-a409-6e0b4bf241eb",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1981,
+"albums": {},
+"queried": false
+},
+"tune-yards": {
+"mbid": "fac3ff34-6ba4-425a-8f01-b181ef4a908a",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1979,
+"albums": {},
+"queried": false
+},
+"jenny-hval": {
+"mbid": "25dc9640-7ee2-47e0-8c00-fa8e0fc28086",
+"country": "NO",
+"gender": "female",
+"type": "Person",
+"begin": 1980,
+"albums": {},
+"queried": false
+},
+"anna-calvi": {
+"mbid": "462a9ce0-e1f3-4cbc-a21e-0998003d9386",
+"country": "GB",
+"gender": "female",
+"type": "Person",
+"begin": 1980,
+"albums": {},
+"queried": false
+},
+"planningtorock": {
+"mbid": "1ab8e978-9e8e-42e3-83cf-67149ecdd419",
+"country": "GB",
+"gender": "non-binary",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"zola-jesus": {
+"mbid": "c35bd778-efb5-424b-ba7b-dae56d01a206",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"u-s-girls": {
+"mbid": "036912f5-c717-498d-8958-6058de17bb70",
+"country": "CA",
+"gender": "female",
+"type": "Person",
+"begin": 1985,
 "albums": {},
 "queried": false
 },
@@ -56334,30 +56379,12 @@
 },
 "queried": true
 },
-"u-s-girls": {
-"mbid": "036912f5-c717-498d-8958-6058de17bb70",
-"country": "CA",
+"kate-nv": {
+"mbid": "04ac4914-e6f3-4851-90e7-1d7c4e5b78cf",
+"country": null,
 "gender": "female",
 "type": "Person",
-"begin": 1985,
-"albums": {},
-"queried": false
-},
-"jenny-hval": {
-"mbid": "25dc9640-7ee2-47e0-8c00-fa8e0fc28086",
-"country": "NO",
-"gender": "female",
-"type": "Person",
-"begin": 1980,
-"albums": {},
-"queried": false
-},
-"anohni": {
-"mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
-"country": "GB",
-"gender": "female",
-"type": "Person",
-"begin": 1971,
+"begin": 1988,
 "albums": {},
 "queried": false
 },
@@ -56367,33 +56394,6 @@
 "gender": "male",
 "type": "Person",
 "begin": 1994,
-"albums": {},
-"queried": false
-},
-"perfume-genius": {
-"mbid": "c4ff10e0-ae5a-467d-a409-6e0b4bf241eb",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1981,
-"albums": {},
-"queried": false
-},
-"caroline-polachek": {
-"mbid": "d8f43dc5-4613-48ac-8c23-a62b82f8c67a",
-"country": "US",
-"gender": "female",
-"type": "Person",
-"begin": 1985,
-"albums": {},
-"queried": false
-},
-"kate-nv": {
-"mbid": "04ac4914-e6f3-4851-90e7-1d7c4e5b78cf",
-"country": null,
-"gender": "female",
-"type": "Person",
-"begin": 1988,
 "albums": {},
 "queried": false
 },
@@ -64038,6 +64038,26 @@
 "albums": {},
 "queried": false
 },
+"henri-salvador": {
+"mbid": "05812a7d-deff-4cd1-9087-08de9ff77581",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1917,
+"albums": {
+"Dans mon île": {
+"y": 1958,
+"id": "5af72440-ab5f-44a3-b332-273260332ad4",
+"title": "Dans mon île"
+},
+"Zorro est arrivé": {
+"y": 1964,
+"id": "38d289f1-d1c5-4b3e-ac97-41eef28ddee0",
+"title": "Zorro est arrivé"
+}
+},
+"queried": true
+},
 "jacques-brel": {
 "mbid": "91eda19b-1437-42cd-b7af-69df24b7f275",
 "country": "BE",
@@ -64173,6 +64193,371 @@
 "albums": {},
 "queried": false
 },
+"claude-nougaro": {
+"mbid": "729d5d04-a4d7-4540-905e-0afec8e9f004",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1929,
+"albums": {
+"Petit Taureau": {
+"y": 1967,
+"id": "6b409ee8-f0fa-4d7b-a8ac-d2957f6a4335",
+"title": "Petit Taureau"
+},
+"Tu verras": {
+"y": 1978,
+"id": "ecc06962-fba0-4671-a057-bba768b1c209",
+"title": "Tu verras"
+},
+"Locomotive d'or": {
+"y": 1973,
+"id": "10d9e3c0-ff7d-4e82-8c80-83413512c912",
+"title": "Locomotive d’or"
+}
+},
+"queried": true
+},
+"georges-moustaki": {
+"mbid": "6e6dc19f-cfa9-45e8-aaad-ab1d92c60a80",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1934,
+"albums": {
+"Le Métèque": {
+"y": 1969,
+"id": "dc9d16a5-1775-34e7-b7f7-2f073a0ed987",
+"title": "Le Métèque"
+},
+"Il y avait un jardin": {
+"y": 1971,
+"id": "7039c4c8-3e80-4f2e-b44f-b748a14dbf34",
+"title": "Il y avait un jardin"
+}
+},
+"queried": true
+},
+"serge-reggiani": {
+"mbid": "9153b056-330e-4368-ae78-a30df88417f8",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {
+"Album Nº2": {
+"y": 1967,
+"id": "2f189f85-3667-3915-9742-c7f7b6ad67dd",
+"title": "Album Nº2"
+},
+"Serge Reggiani chante Boris Vian": {
+"y": 1965,
+"id": "77baabd0-1b88-35bd-95ef-182f795a38cd",
+"title": "Serge Reggiani chante Boris Vian"
+}
+},
+"queried": true
+},
+"guy-beart": {
+"mbid": "0a27cae4-8978-4efb-8f05-bfdbae69e544",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1930,
+"albums": {
+"Guy Béart": {
+"y": 1965,
+"id": "3da898b8-c21f-4e64-8ced-3c9e41cab170",
+"title": "Guy Béart"
+}
+},
+"queried": true
+},
+"boby-lapointe": {
+"mbid": "948b6eb9-576a-4460-9a67-3aaebf33bd8e",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {
+"Comprend qui peut": {
+"y": 1970,
+"id": "51ffb91d-5b7a-45aa-8c7d-7c9fdd4d24cb",
+"title": "Comprend qui peut"
+},
+"Sacré Boby Lapointe": {
+"y": 1961,
+"id": "b3e9914e-a7b6-4359-8924-368fce038c0e",
+"title": "Sacré Boby Lapointe"
+}
+},
+"queried": true
+},
+"catherine-sauvage": {
+"mbid": "9abbc45a-48c6-4738-baff-00bfdfb0c626",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1929,
+"albums": {
+"Catherine Sauvage chante Léo Ferré": {
+"y": 1954,
+"id": "a05cdeb5-9bfc-440f-8beb-19e6ade8a529",
+"title": "Catherine Sauvage chante Léo Ferré"
+},
+"Catherine Sauvage chante Kurt Weill": {
+"y": 1964,
+"id": "cd52e298-dff8-3b53-a8e0-63a336c2909f",
+"title": "Catherine Sauvage chante Kurt Weill"
+}
+},
+"queried": true
+},
+"mouloudji": {
+"mbid": "b5d8303f-849a-4a14-8e69-30264767aae2",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {
+"Mouloudji chante Prévert": {
+"y": 1970,
+"id": "29a60c9e-6441-39c2-ae1b-b1d31292aab8",
+"title": "Mouloudji chante Prévert"
+}
+},
+"queried": true
+},
+"renaud": {
+"mbid": "de1edf40-2b3d-4ddd-873c-e4f59585ba92",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1952,
+"albums": {
+"Laisse béton": {
+"y": 1977,
+"id": "374fd86d-838c-3d40-a2c8-680b800290e7",
+"title": "Laisse béton"
+},
+"Marche à l'ombre": {
+"y": 1980,
+"id": "d940501f-f503-3221-876c-a0b661debbf0",
+"title": "Marche à l'ombre"
+},
+"Mistral gagnant": {
+"y": 1985,
+"id": "d3cdffee-979b-351a-b9a6-1f778cd6e534",
+"title": "Mistral gagnant"
+}
+},
+"queried": true
+},
+"maxime-le-forestier": {
+"mbid": "2927facc-d327-4bd4-a7d6-4a4363ddd904",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1949,
+"albums": {
+"Maxime Le Forestier": {
+"y": 1972,
+"id": "13e19a01-ec68-3445-8737-a19d32d65298",
+"title": "Maxime Le Forestier"
+},
+"Le Steak": {
+"y": 1973,
+"id": "4d188ef1-0b52-30fd-ad09-eeefcc033355",
+"title": "Le Steak"
+},
+"Saltimbanque": {
+"y": 1975,
+"id": "ba352f80-5e85-3bd1-bf54-89c3fe82cad7",
+"title": "Saltimbanque"
+}
+},
+"queried": true
+},
+"bernard-lavilliers": {
+"mbid": "8bef9bae-a250-4c4e-8e5e-b2f81607db2a",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1946,
+"albums": {
+"Les Barbares": {
+"y": 1976,
+"id": "a480a338-8beb-32bc-aa21-b395c2ceff1f",
+"title": "Les Barbares"
+},
+"O Gringo": {
+"y": 1980,
+"id": "7530b9a4-428a-3e40-8b7c-90e4d64e08c7",
+"title": "O Gringo"
+}
+},
+"queried": true
+},
+"hugues-aufray": {
+"mbid": "9ec13aa9-43e9-4a86-95be-d2b5c188dd20",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1929,
+"albums": {
+"Dès que le printemps revient": {
+"y": 1964,
+"id": "091069f5-12b2-45ff-864f-07fc0627109f",
+"title": "Dès que le printemps revient"
+},
+"Horizon": {
+"y": 1966,
+"id": "429b83e5-c713-4ada-a7e7-9611e961bf8f",
+"title": "Horizon"
+}
+},
+"queried": true
+},
+"graeme-allwright": {
+"mbid": "1d614b26-145a-4c57-a1c0-752dfe87e39d",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1926,
+"albums": {
+"Le Jour de clarté": {
+"y": 1968,
+"id": "187c44a2-2b99-3ba4-9706-e9b5c9c33e32",
+"title": "Le Jour de clarté"
+},
+"Graeme Allwright": {
+"y": 1964,
+"id": "ac783478-3765-4160-8a0b-ae3828b32f05",
+"title": "Graeme Allwright"
+}
+},
+"queried": true
+},
+"gerard-manset": {
+"mbid": "4afbc78d-97f7-4f6c-ba1a-ffd896757b18",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1945,
+"albums": {
+"La Mort d'Orion": {
+"y": 1970,
+"id": "8e544d74-4ea5-309a-9050-5aa3532c124a",
+"title": "La Mort d’Orion"
+},
+"Royaume de Siam": {
+"y": 1979,
+"id": "b75dcd16-d73b-4731-9569-a616a2ccbd1a",
+"title": "Royaume de Siam"
+},
+"Lumières": {
+"y": 1984,
+"id": "4dad1223-3692-3475-b2f3-6cec81e7e3ef",
+"title": "Lumières"
+}
+},
+"queried": true
+},
+"francois-beranger": {
+"mbid": "2a49c001-8bc5-47c1-adf3-1cbc32de2a53",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1937,
+"albums": {
+"Tranche de vie": {
+"y": 1969,
+"id": "83308299-dd3e-3e8e-afc6-956b586b79b8",
+"title": "Tranche de vie"
+},
+"L'Alternative": {
+"y": 1975,
+"id": "00446bb9-db9f-3c29-b85b-e8592d379d39",
+"title": "L’Alternative"
+}
+},
+"queried": true
+},
+"yves-simon": {
+"mbid": "bea7a7ab-781e-459b-9272-7095505310e6",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1944,
+"albums": {
+"Au pays des merveilles de Juliet": {
+"y": 1973,
+"id": "6c4d3f49-ae38-370f-8b0c-3e03919ef507",
+"title": "Au pays des merveilles de Juliet"
+},
+"Macadam": {
+"y": 1976,
+"id": "341b10fc-2b89-4ab0-a6af-6deb59f87e24",
+"title": "Macadam"
+}
+},
+"queried": true
+},
+"pierre-perret": {
+"mbid": "da447efe-b2d7-4c62-8743-1d969a108200",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1934,
+"albums": {
+"Lily": {
+"y": 1977,
+"id": "f10880dd-9693-45b0-b809-8166d48a418c",
+"title": "Lily"
+},
+"Le Zizi": {
+"y": 1975,
+"id": "c93fc302-100b-4418-8c8f-5b5e3b38b2fe",
+"title": "Le Zizi"
+}
+},
+"queried": true
+},
+"dick-annegarn": {
+"mbid": "ebfa022f-26e5-4a5b-9c1b-e39226a5d7c5",
+"country": "NL",
+"gender": "male",
+"type": "Person",
+"begin": 1952,
+"albums": {
+"Dick Annegarn": {
+"y": 1974,
+"id": "eef24202-8d77-34fb-91d2-520ac06c1dab",
+"title": "Dick Annegarn"
+},
+"Anticyclone": {
+"y": 1976,
+"id": "da85512e-5a2a-4cab-817a-a0bcf2ab20d8",
+"title": "Anticyclone"
+}
+},
+"queried": true
+},
+"anne-vanderlove": {
+"mbid": "d7460edd-4a62-45c1-a92e-9c940dfa610f",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1943,
+"albums": {
+"Ballades en novembre": {
+"y": 1967,
+"id": "17ea50d7-6966-428f-b4e1-22a631f526d0",
+"title": "Ballades en novembre"
+}
+},
+"queried": true
+},
 "francoise-hardy": {
 "mbid": "d2a79d20-1304-47fd-a998-b4fe1ec78373",
 "country": "FR",
@@ -64253,6 +64638,301 @@
 "begin": 1950,
 "albums": {},
 "queried": false
+},
+"dalida": {
+"mbid": "1598ccda-b164-4bff-9821-f9ff5a8587a8",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1933,
+"albums": {
+"Son nom est Dalida": {
+"y": 1957,
+"id": "68632ec4-eecb-45da-b518-ed0cca6da63b",
+"title": "Son nom est Dalida"
+},
+"Gondolier": {
+"y": 1958,
+"id": "eeb30503-9734-4074-ae3f-ad497c8ad323",
+"title": "Gondolier"
+}
+},
+"queried": true
+},
+"claude-francois": {
+"mbid": "1cfbf85c-dc74-42d6-915e-77033afd0204",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1939,
+"albums": {
+"Comme d'habitude": {
+"y": 1967,
+"id": "ba3eaf74-11b3-4cd9-b734-7ae17c91d51b",
+"title": "Comme d’habitude"
+},
+"Le monde extraordinaire de Claude François": {
+"y": 1970,
+"id": "512294e8-9bd9-41fa-9efa-c942626994c9",
+"title": "Le monde extraordinaire de Claude François"
+}
+},
+"queried": true
+},
+"joe-dassin": {
+"mbid": "475b7312-4fcb-49a4-8bcc-cf3a679b255a",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1938,
+"albums": {
+"Les Champs-Élysées": {
+"y": 1969,
+"id": "4fdb15ee-1446-3359-a4df-e9d05652f94f",
+"title": "Les Champs-Élysées"
+},
+"13 chansons nouvelles": {
+"y": 1973,
+"id": "678d514f-10f2-3dd3-95b3-c6a38d8ddc81",
+"title": "13 chansons nouvelles"
+}
+},
+"queried": true
+},
+"michel-sardou": {
+"mbid": "dee1a19a-1145-4a47-b009-4bef3c1f445d",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1947,
+"albums": {
+"La Maladie d'amour": {
+"y": 1973,
+"id": "e6722856-970a-317f-8dd6-9e9af951c251",
+"title": "La Maladie d’amour"
+},
+"Les Lacs du Connemara": {
+"y": 1981,
+"id": "963f3f89-9546-39c7-8aa5-3ea26e251e4b",
+"title": "Les Lacs du Connemara"
+}
+},
+"queried": true
+},
+"julien-clerc": {
+"mbid": "8b74c6be-1f8d-4893-8526-1be4a3686f7a",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1947,
+"albums": {
+"Ce n'est rien": {
+"y": 1971,
+"id": "1fec077a-b060-3ca1-985d-1e37e1d74dd0",
+"title": "Ce n’est rien"
+},
+"N°7": {
+"y": 1975,
+"id": "98eb32c9-239c-377b-9cff-36680957296b",
+"title": "N°7"
+}
+},
+"queried": true
+},
+"michel-delpech": {
+"mbid": "4668e0cf-80c3-4e9e-a937-e3c5f1e9efb4",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1946,
+"albums": {
+"Quand j'étais chanteur": {
+"y": 1975,
+"id": "f61eeb4e-0823-48d9-8429-b994dd93e76d",
+"title": "Quand j’étais chanteur"
+},
+"Album Delpech": {
+"y": 1970,
+"id": "f97f682c-c03a-4556-8fdc-d4162b484a6f",
+"title": "Album Delpech"
+}
+},
+"queried": true
+},
+"mireille-mathieu": {
+"mbid": "0c321fba-7d1d-4d48-b99a-1e4811970d26",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1946,
+"albums": {
+"En direct de l'Olympia": {
+"y": 1966,
+"id": "b303ffc6-d4f9-458a-85d8-2f139c2ed6b2",
+"title": "En direct de l’Olympia"
+},
+"La Première Étoile": {
+"y": 1969,
+"id": "f763e7f1-2429-4ac7-b812-6938769c3ad3",
+"title": "La Première Étoile"
+}
+},
+"queried": true
+},
+"serge-lama": {
+"mbid": "1b44ad31-811f-4c6f-b821-f96133fab1ca",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1943,
+"albums": {
+"Je suis malade": {
+"y": 1973,
+"id": "acd71640-d150-43f2-9192-f092674fa6e7",
+"title": "Je suis malade"
+},
+"D'aventures en aventures": {
+"y": 1968,
+"id": "49fa6d2e-f965-3d23-8f2d-36da83389ec1",
+"title": "D’aventures en aventures"
+}
+},
+"queried": true
+},
+"michel-fugain": {
+"mbid": "622a275f-659f-4dc6-9964-0d33c34a786e",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1942,
+"albums": {
+"Fugain & Le Big Bazar": {
+"y": 1972,
+"id": "ee37d4b7-845c-3d58-ae10-b73f2512d0f2",
+"title": "Fugain & Le Big Bazar"
+},
+"Un enfant dans la ville": {
+"y": 1971,
+"id": "7f4b27a6-4a9b-42a9-8408-bd5aecb76154",
+"title": "Un enfant dans la ville"
+}
+},
+"queried": true
+},
+"salvatore-adamo": {
+"mbid": "d3132eab-36d1-476e-a736-cb6dbb08a4a2",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": 1943,
+"albums": {
+"Vous permettez, monsieur ?": {
+"y": 1964,
+"id": "707630e1-4b5b-4b50-8e9d-9b1b4b9fca51",
+"title": "Vous permettez, monsieur ?"
+},
+"Chansons non commerciales": {
+"y": 1963,
+"id": "32141a72-38af-4d69-a166-1f6d07f7c882",
+"title": "Chansons non commerciales"
+}
+},
+"queried": true
+},
+"nicoletta": {
+"mbid": "9ad21242-91bb-402b-a9a2-4a67011b8aef",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1944,
+"albums": {
+"Nicoletta": {
+"y": 1967,
+"id": "32d66804-e384-43a5-ab7e-cdbdf4d29204",
+"title": "Nicoletta"
+},
+"Ma vie c'est un manège": {
+"y": 1970,
+"id": "b3625be3-d24a-4640-b266-1907c8bca754",
+"title": "Ma vie c'est un manège"
+}
+},
+"queried": true
+},
+"nicole-croisille": {
+"mbid": "9e6176a3-c2a3-46cf-91d2-813ce5037128",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1936,
+"albums": {
+"Parlez-moi de lui": {
+"y": 1974,
+"id": "d94d2f9f-9d10-4932-b360-ff497b0f4ad3",
+"title": "Parlez‐moi de lui"
+},
+"Femme…": {
+"y": 1975,
+"id": "45f98a3b-3d8f-4293-8e37-59cc49ef3f3c",
+"title": "Femme…"
+}
+},
+"queried": true
+},
+"enrico-macias": {
+"mbid": "4d2f9f61-5164-4038-8585-6e0c8aa2948c",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1938,
+"albums": {
+"Enrico Macias": {
+"y": 1963,
+"id": "d712542f-9c9e-3b9b-8b8c-28a36994a52e",
+"title": "Enrico Macias"
+},
+"Enfants de tous pays": {
+"y": 1967,
+"id": "420abf47-d96c-40b3-8fdf-ba1ea3802cee",
+"title": "Enfants de tous pays"
+}
+},
+"queried": true
+},
+"gerard-lenorman": {
+"mbid": "3ea63f3f-c9fc-4a10-bc71-7aa4c77cfa13",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1945,
+"albums": {
+"Les Matins d'hiver": {
+"y": 1972,
+"id": "c04f13ce-0fc3-4e25-aeee-ffe450651b62",
+"title": "Les Matins d'hiver"
+},
+"Drôles de chansons": {
+"y": 1976,
+"id": "0209eb52-5e09-4dd0-a26f-d9354a92c1fc",
+"title": "Drôles de chansons"
+}
+},
+"queried": true
+},
+"herve-vilard": {
+"mbid": "c790ba4b-31ef-4669-a367-ba8794697e12",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1946,
+"albums": {
+"Capri, c'est fini": {
+"y": 1966,
+"id": "31256606-863f-32e0-aba8-2eb1133204df",
+"title": "Capri, c’est fini"
+}
+},
+"queried": true
 },
 "etienne-daho": {
 "mbid": "1e0de31c-4957-4649-9aa3-7b0f1d9d2c84",
@@ -64362,15 +65042,6 @@
 "albums": {},
 "queried": false
 },
-"elli-et-jacno": {
-"mbid": "093cbc73-e868-4de5-8cce-20658e3a7af9",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {},
-"queried": false
-},
 "lio": {
 "mbid": "2793d3b1-9210-44b7-93fe-4c4005064e76",
 "country": "BE",
@@ -64406,6 +65077,141 @@
 "begin": 1966,
 "albums": {},
 "queried": false
+},
+"francis-cabrel": {
+"mbid": "9476ee3c-ede2-46e8-ae24-ce2db54b5df3",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1953,
+"albums": {
+"Sarbacane": {
+"y": 1989,
+"id": "5d509fe3-e11b-3c8f-b081-da0f78e501c6",
+"title": "Sarbacane"
+},
+"Samedi soir sur la Terre": {
+"y": 1994,
+"id": "e160e361-6b87-3009-98d1-d2b957f4b7c8",
+"title": "Samedi soir sur la Terre"
+}
+},
+"queried": true
+},
+"daniel-balavoine": {
+"mbid": "2caf1462-9be7-4603-8090-3c511e846fa5",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1952,
+"albums": {
+"Le Chanteur": {
+"y": 1978,
+"id": "301e72c7-a26b-3cc1-837d-d456d12b30d0",
+"title": "Le Chanteur"
+},
+"Sauver l'amour": {
+"y": 1985,
+"id": "8d97d1d4-63d0-3088-aa24-eaacd42a4ab8",
+"title": "Sauver l’amour"
+}
+},
+"queried": true
+},
+"laurent-voulzy": {
+"mbid": "e21f19cb-0e60-4f64-b14c-cdf0f03d4a9e",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1948,
+"albums": {
+"Le cœur grenadine": {
+"y": 1979,
+"id": "80323440-bc01-3670-970d-f05cdad1b247",
+"title": "Le cœur grenadine"
+},
+"Caché derrière": {
+"y": 1992,
+"id": "b3d1db50-eca5-3b3c-b631-048d65b9b94c",
+"title": "Caché derrière"
+}
+},
+"queried": true
+},
+"patrick-bruel": {
+"mbid": "bbd476fe-2987-4e5a-a278-ce5d5f3a6b9c",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1959,
+"albums": {
+"Alors Regarde": {
+"y": 1989,
+"id": "ea135ff0-d836-3cca-9618-e408a193b088",
+"title": "Alors Regarde"
+}
+},
+"queried": true
+},
+"zazie": {
+"mbid": "932cb13f-677c-4e63-beb1-fca45574d280",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1964,
+"albums": {
+"Zen": {
+"y": 1995,
+"id": "77c3d9e2-f2f7-33d3-863e-08abffbea1c8",
+"title": "Zen"
+},
+"Made in Love": {
+"y": 1998,
+"id": "3d23882a-a5a6-3eb4-855c-1babe3a53a1f",
+"title": "Made in Love"
+}
+},
+"queried": true
+},
+"stephan-eicher": {
+"mbid": "34101668-3a6e-4fb7-8a8e-8f6130cb9127",
+"country": "CH",
+"gender": "male",
+"type": "Person",
+"begin": 1960,
+"albums": {
+"Engelberg": {
+"y": 1991,
+"id": "3452bef5-e4be-3916-a9b0-01f8029fc035",
+"title": "Engelberg"
+},
+"Carcassonne": {
+"y": 1993,
+"id": "e84c8561-4326-3970-89b4-6e9a9426ad7d",
+"title": "Carcassonne"
+}
+},
+"queried": true
+},
+"maurane": {
+"mbid": "f08c24b5-3374-42b2-a255-f27345cbd002",
+"country": "BE",
+"gender": "female",
+"type": "Person",
+"begin": 1960,
+"albums": {
+"Maurane": {
+"y": 1989,
+"id": "465c8847-1475-3c2a-91ae-3afb800b1acb",
+"title": "Maurane"
+},
+"Toi du monde": {
+"y": 2000,
+"id": "16ac781a-b7f4-35ef-a722-f93462ec5272",
+"title": "Toi du monde"
+}
+},
+"queried": true
 },
 "telephone": {
 "mbid": "a4e34a43-d8de-48eb-9ec6-349b62756590",
@@ -64524,6 +65330,305 @@
 "albums": {},
 "queried": false
 },
+"damien-saez": {
+"mbid": "ce7b75bb-3744-4af6-aa4a-65d9b5c92913",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {
+"Jours étranges": {
+"y": 1999,
+"id": "49e4b933-b51b-3337-80b2-4b8ab721ef32",
+"title": "Jours étranges"
+},
+"J'accuse": {
+"y": 2010,
+"id": "49a3a778-e2cb-4aa5-8d89-dffdf38d3e0a",
+"title": "J’accuse"
+}
+},
+"queried": true
+},
+"mickey-3d": {
+"mbid": "bac316b8-e971-403d-a5e4-f81fa6a4efbb",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Tu vas pas mourir de rire…": {
+"y": 2002,
+"id": "4ccda95a-4275-3c2a-b8ff-2b97e9bb70ca",
+"title": "Tu vas pas mourir de rire…"
+},
+"La Trêve": {
+"y": 2001,
+"id": "d0413b2c-68ad-330f-9ad5-1e71c1a9adb2",
+"title": "La Trêve"
+}
+},
+"queried": true
+},
+"kyo": {
+"mbid": "c5d581b7-3b8b-414b-92ae-8f8ed6198901",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Le Chemin": {
+"y": 2003,
+"id": "2e3e11ea-82b5-3d90-b3a0-8be809b409c3",
+"title": "Le Chemin"
+},
+"300 lésions": {
+"y": 2004,
+"id": "040ef976-f11c-3d88-9237-6bd88c3a6088",
+"title": "300 lésions"
+}
+},
+"queried": true
+},
+"cali": {
+"mbid": "5cad62bb-d08e-4ed7-9b22-7c2026587fc4",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {
+"L'Amour parfait": {
+"y": 2003,
+"id": "3309e701-ef3a-32ac-9ee8-803340a71c90",
+"title": "L’Amour parfait"
+},
+"Menteur": {
+"y": 2005,
+"id": "447931b9-957f-3a7e-aeaa-4af79cdfcd53",
+"title": "Menteur"
+}
+},
+"queried": true
+},
+"eiffel": {
+"mbid": "f375d757-75c1-4825-8a88-44c8aa65e0b5",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"Abricotine": {
+"y": 2001,
+"id": "d86d629f-25bc-3383-acdd-6a17b8b388bb",
+"title": "Abricotine"
+},
+"À tout moment": {
+"y": 2009,
+"id": "360f257d-47fc-43ae-b6d8-2a9d1c2f7ac4",
+"title": "À tout moment"
+}
+},
+"queried": true
+},
+"taxi-girl": {
+"mbid": "57f36a0a-cdb0-4f00-bcdf-0483dbbc1384",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1978,
+"albums": {
+"Seppuku": {
+"y": 1981,
+"id": "5896de98-5aa5-3476-a0e3-cdc5717c6f87",
+"title": "Seppuku"
+},
+"Cherchez le garçon": {
+"y": 1980,
+"id": "183f8736-6170-3b8c-b571-f8382a2f0614",
+"title": "Cherchez le garçon"
+}
+},
+"queried": true
+},
+"elli-et-jacno": {
+"mbid": "093cbc73-e868-4de5-8cce-20658e3a7af9",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {},
+"queried": false
+},
+"marquis-de-sade": {
+"mbid": "d6ec42a1-d61a-4e32-81aa-850b7804e4ca",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {
+"Dantzig Twist": {
+"y": 1979,
+"id": "01b8ac5a-0a4d-3ad5-97cc-446f934daf92",
+"title": "Dantzig Twist"
+},
+"Rue de Siam": {
+"y": 1981,
+"id": "9fd3d293-1c83-3228-9634-9f11d33b6051",
+"title": "Rue de Siam"
+}
+},
+"queried": true
+},
+"jacno": {
+"mbid": "3fe94cec-f589-41c0-a634-8034c4d192f5",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1957,
+"albums": {
+"Jacno": {
+"y": 1979,
+"id": "61542446-e273-3949-852e-1b1fee962ee7",
+"title": "Jacno"
+},
+"T'es loin, t'es près": {
+"y": 1989,
+"id": "a89525b5-5a45-3b98-8a0a-1f202c8a6cba",
+"title": "T'es loin, t'es près"
+}
+},
+"queried": true
+},
+"edith-nylon": {
+"mbid": "78cea6f9-1ddb-41cf-abda-dd5e6eb3d024",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Edith Nylon": {
+"y": 1979,
+"id": "2a083406-406f-3a7a-868c-faedd0798a9a",
+"title": "Edith Nylon"
+},
+"Johnny Johnny": {
+"y": 1980,
+"id": "19d5128c-44f9-352b-9862-c3cc4a6bbebd",
+"title": "Johnny Johnny"
+}
+},
+"queried": true
+},
+"marie-et-les-garcons": {
+"mbid": "35fd5c7f-6e85-49fa-a5cc-c03fcd777c72",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {
+"Marie et les Garçons": {
+"y": 1980,
+"id": "acbaea44-6478-4c93-86a1-0c808db05b69",
+"title": "Marie et les Garçons"
+}
+},
+"queried": true
+},
+"mikado": {
+"mbid": "889499b5-d6aa-4bf0-b923-7c883e7d81d6",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Mikado": {
+"y": 1985,
+"id": "19b7c5e5-4998-38c4-8a98-2e8f43282686",
+"title": "Mikado"
+}
+},
+"queried": true
+},
+"starshooter": {
+"mbid": "55b7982f-af42-486f-a7b3-d76205f20dd3",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {
+"Starshooter": {
+"y": 1978,
+"id": "4c416223-df9b-3ce8-9b48-fa58a58d5701",
+"title": "Starshooter"
+},
+"Mode": {
+"y": 1979,
+"id": "78b7ea92-df00-46fa-b824-d69c016a230e",
+"title": "Mode"
+}
+},
+"queried": true
+},
+"casino-music": {
+"mbid": "f9374f58-0c96-4592-9630-57d23317e42e",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1978,
+"albums": {
+"Jungle Love": {
+"y": 1979,
+"id": "64f2e1b0-0f27-4d5d-9f0a-e33a5b187232",
+"title": "Jungle Love"
+}
+},
+"queried": true
+},
+"artefact": {
+"mbid": "a3c5753f-325e-4fce-b820-d13abcb99d40",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {
+"Agit'pop": {
+"y": 1981,
+"id": "8bc0fb22-ad5b-4c64-a744-3ad3a80353bd",
+"title": "Agit'pop"
+}
+},
+"queried": true
+},
+"modern-guy": {
+"mbid": "874731e9-97aa-4a82-884f-2b849cea59c9",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Une nouvelle vie": {
+"y": 1981,
+"id": "3d528dd6-6d9a-484f-bd8c-3f2f9b743d06",
+"title": "Une nouvelle vie"
+}
+},
+"queried": true
+},
+"plastic-bertrand": {
+"mbid": "39cf1c51-8e6a-4d7a-a1f5-9ea212e66699",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": 1954,
+"albums": {
+"An 1": {
+"y": 1978,
+"id": "7db522a9-a568-48ae-846c-bac345177d5b",
+"title": "An 1"
+}
+},
+"queried": true
+},
 "berurier-noir": {
 "mbid": "82bf8189-39fb-4f5d-ac0e-80cdd7e30191",
 "country": "FR",
@@ -64623,6 +65728,326 @@
 "albums": {},
 "queried": false
 },
+"tetes-raides": {
+"mbid": "739162d3-8f9d-4710-8fe1-a73e59690506",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Le Bout du toit": {
+"y": 1996,
+"id": "b1589a5f-18c9-3ad6-8662-d9e225a0730b",
+"title": "Le Bout du toit"
+},
+"Gratte poil": {
+"y": 2000,
+"id": "aface6ae-8180-3f3c-9dbe-bfb64314d7db",
+"title": "Gratte poil"
+}
+},
+"queried": true
+},
+"les-ogres-de-barback": {
+"mbid": "a9a7819b-8c6a-4b9a-a3e9-cad0471963df",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Rue du temps": {
+"y": 1997,
+"id": "92d1a8b7-b73f-31e3-8500-0d8eccdf9c81",
+"title": "Rue du temps"
+},
+"Terrain vague": {
+"y": 2004,
+"id": "33f849e3-6ede-3e34-913b-605514056814",
+"title": "Terrain vague"
+}
+},
+"queried": true
+},
+"mano-solo": {
+"mbid": "5febe272-7691-4ea8-a3cf-c6c7f98d9bf1",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1963,
+"albums": {
+"La Marmaille nue": {
+"y": 1993,
+"id": "b77e834c-adcb-38eb-844d-b78f198ba01a",
+"title": "La Marmaille nue"
+},
+"Les Années sombres": {
+"y": 1995,
+"id": "f1d3746a-d315-3ee5-bd61-6b1eeb0bd0f2",
+"title": "Les Années sombres"
+}
+},
+"queried": true
+},
+"thomas-fersen": {
+"mbid": "083a443a-dcba-4d48-aa62-fda1f130002f",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1963,
+"albums": {
+"Le Bal des oiseaux": {
+"y": 1993,
+"id": "4f308931-2a28-3d14-a312-77bf3c3ebf40",
+"title": "Le Bal des oiseaux"
+},
+"Le Jour du poisson": {
+"y": 1997,
+"id": "d8440e2e-6514-3fb9-a0fc-d02560dfed1f",
+"title": "Le Jour du poisson"
+}
+},
+"queried": true
+},
+"la-tordue": {
+"mbid": "ffdf4cb7-5d2e-403e-a5ba-b19c18d0feb4",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Les choses de rien": {
+"y": 1995,
+"id": "74bc8bb3-7712-35da-8eeb-87073d20019f",
+"title": "Les choses de rien"
+},
+"T'es fou": {
+"y": 1997,
+"id": "f8896408-e7b6-3f6a-a746-ed10219674a3",
+"title": "T’es fou"
+}
+},
+"queried": true
+},
+"les-vrp": {
+"mbid": "3081b26f-a4fd-4192-b590-6c343f42d452",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"Remords et tristes pets": {
+"y": 1989,
+"id": "79d5c18e-80b3-30b8-aa43-4f66929529c6",
+"title": "Remords et tristes pets"
+},
+"Retire les nains de tes poches": {
+"y": 1990,
+"id": "8a65a152-dd74-302d-afe3-c00d986479e4",
+"title": "Retire les nains de tes poches"
+}
+},
+"queried": true
+},
+"casse-pipe": {
+"mbid": "9ba6e8b0-6375-4534-a11a-798200d3a06e",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"La Part des anges": {
+"y": 1998,
+"id": "ff9e51ec-9548-375e-9b5b-7ef229fbfab1",
+"title": "La Part des anges"
+},
+"Chansons noires": {
+"y": 1993,
+"id": "21ec8659-fc8d-46ee-a7e5-c331d3c70876",
+"title": "Chansons noires"
+}
+},
+"queried": true
+},
+"la-rue-ketanou": {
+"mbid": "fddf4c3e-fecc-4fe4-83d7-eb830dcfee2b",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"En attendant les caravanes…": {
+"y": 2000,
+"id": "5268c056-0f5c-34af-a9c9-65e00f5d4490",
+"title": "En attendant les caravanes…"
+},
+"Y'a des cigales dans la fourmilière": {
+"y": 2002,
+"id": "252fc7b8-5cba-3b3b-9dc4-4f5dec3b2a10",
+"title": "Y’a des cigales dans la fourmilière"
+}
+},
+"queried": true
+},
+"les-hurlements-d-leo": {
+"mbid": "8112488e-0da3-4e2e-b71d-c17630e94f69",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"La Belle Affaire": {
+"y": 2000,
+"id": "3af34873-02f2-3d6b-bf47-e76d9cf3e47c",
+"title": "La Belle Affaire"
+},
+"Ouest terne": {
+"y": 2003,
+"id": "ef5a6cf6-ecfa-3d08-9431-fae21582690b",
+"title": "Ouest terne"
+}
+},
+"queried": true
+},
+"debout-sur-le-zinc": {
+"mbid": "9f35bff0-a843-4303-a416-2c5303e4b080",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"L'Homme à tue-tête": {
+"y": 2001,
+"id": "4a18b39e-2c73-344e-9706-7c0a4e493912",
+"title": "L’Homme à tue-tête"
+},
+"Des singes et des moutons": {
+"y": 2004,
+"id": "60576e72-1ce7-3679-8f1e-4f37a3b99395",
+"title": "Des singes et des moutons"
+}
+},
+"queried": true
+},
+"zebda": {
+"mbid": "8eebc0a9-653e-4b12-bfb6-471a95f8cf73",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Essence ordinaire": {
+"y": 1998,
+"id": "d2bf05ab-3517-3ebe-8c7f-84dfd55523b8",
+"title": "Essence ordinaire"
+},
+"Le Bruit et l'Odeur": {
+"y": 1995,
+"id": "c482accc-2368-36af-a184-f5adfa299302",
+"title": "Le Bruit et l’Odeur"
+}
+},
+"queried": true
+},
+"tryo": {
+"mbid": "c5998351-be49-49d8-8593-3e96f129c1fc",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"Mamagubida": {
+"y": 1998,
+"id": "349e6388-916f-315a-bf23-5a4b30176244",
+"title": "Mamagubida"
+},
+"Grain de sable": {
+"y": 2003,
+"id": "fc7c55f9-05fd-3866-b6a6-11d208ac73a5",
+"title": "Grain de sable"
+}
+},
+"queried": true
+},
+"paris-combo": {
+"mbid": "b3365cc7-49b5-4a7f-b878-80487aad59c1",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"Paris Combo": {
+"y": 1997,
+"id": "576e5e03-e799-3b80-b418-c1d95bf21a9d",
+"title": "Paris Combo"
+},
+"Living-room": {
+"y": 1999,
+"id": "27bb8f81-96ee-3f35-9d0a-6f8af2e04b7d",
+"title": "Living‐room"
+}
+},
+"queried": true
+},
+"java": {
+"mbid": "73653787-bb4d-4ddf-806b-12fc95a08f77",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {
+"Hawaï": {
+"y": 2000,
+"id": "3fa80e1a-5787-33c3-8fae-0ebb15100cda",
+"title": "Hawaï"
+},
+"Safari croisière": {
+"y": 2003,
+"id": "d0c24f53-2bd0-3a93-abe6-75fd9a942bbc",
+"title": "Safari croisière"
+}
+},
+"queried": true
+},
+"sanseverino": {
+"mbid": "3ac3ed58-f3a7-4e3e-ae32-da4114861d4f",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1961,
+"albums": {
+"Le Tango des gens": {
+"y": 2001,
+"id": "4749bbc2-2538-3d8c-aacd-8fdd083f5df3",
+"title": "Le Tango des gens"
+},
+"Les Sénégalaises": {
+"y": 2001,
+"id": "170852ac-3ea5-34e7-8697-4fa95b3b8ef9",
+"title": "Les Sénégalaises"
+}
+},
+"queried": true
+},
+"benabar": {
+"mbid": "93942b87-215a-4626-b5ec-bf129d9fa2f6",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {
+"Bénabar": {
+"y": 2001,
+"id": "c6a325dd-f118-3876-99d5-2070500207e2",
+"title": "Bénabar"
+},
+"Les Risques du métier": {
+"y": 2003,
+"id": "ff8087b4-2e33-35b6-98a2-6fcd4148ede0",
+"title": "Les Risques du métier"
+}
+},
+"queried": true
+},
 "camille": {
 "mbid": "a5511b19-c0af-4886-ab1a-042980644dd2",
 "country": "FR",
@@ -64721,6 +66146,491 @@
 "begin": 1982,
 "albums": {},
 "queried": false
+},
+"arthur-h": {
+"mbid": "8d88f4a3-0cc7-4f5c-a46c-e669786c8e62",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1966,
+"albums": {
+"Adieu tristesse": {
+"y": 2005,
+"id": "cecdb092-b128-3ea4-b262-e8c8b49effda",
+"title": "Adieu tristesse"
+},
+"Trouble-fête": {
+"y": 1996,
+"id": "44caa4ca-6a34-3a20-8604-7e1df72b1cbe",
+"title": "Trouble-fête"
+}
+},
+"queried": true
+},
+"juliette": {
+"mbid": "36c0dd6e-2968-4f68-b092-1050fdf4d675",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1962,
+"albums": {
+"Le Festin de Juliette": {
+"y": 2002,
+"id": "3c466236-f6c8-3396-9c74-9a4ef8ed26bd",
+"title": "Le Festin de Juliette"
+},
+"Mutatis mutandis": {
+"y": 2005,
+"id": "5b13317a-2587-3ef0-bee4-eb65e50b4706",
+"title": "Mutatis mutandis"
+}
+},
+"queried": true
+},
+"keren-ann": {
+"mbid": "8bb436cd-8fbf-48c6-9fc8-a172c27e24ba",
+"country": "IL",
+"gender": "female",
+"type": "Person",
+"begin": 1974,
+"albums": {
+"La Biographie de Luka Philipsen": {
+"y": 2000,
+"id": "7550b58c-01c1-3798-98d5-af35658cdc27",
+"title": "La Biographie de Luka Philipsen"
+},
+"Nolita": {
+"y": 2004,
+"id": "de68e9fc-470f-3e63-bf87-b8b693371629",
+"title": "Nolita"
+}
+},
+"queried": true
+},
+"vincent-delerm": {
+"mbid": "4d97ef49-cc61-43a5-bd68-9f5053308968",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1976,
+"albums": {
+"Vincent Delerm": {
+"y": 2002,
+"id": "6efb7a0f-0c72-3c65-bd14-fec0c966f642",
+"title": "Vincent Delerm"
+},
+"Kensington Square": {
+"y": 2004,
+"id": "98bea5e4-815b-30c7-b97d-590b74f95caf",
+"title": "Kensington Square"
+}
+},
+"queried": true
+},
+"jeanne-cherhal": {
+"mbid": "1c964d5b-ddf8-443f-a722-4e3d57b55d3c",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1978,
+"albums": {
+"Douze fois par an": {
+"y": 2004,
+"id": "faa6efa6-bed9-3a3f-a36e-ab0922311bae",
+"title": "Douze fois par an"
+},
+"Histoire de J.": {
+"y": 2014,
+"id": "3114525e-8f60-4cc5-a619-f7f1e1dd0242",
+"title": "Histoire de J."
+}
+},
+"queried": true
+},
+"emily-loizeau": {
+"mbid": "51a77a0b-69be-41c4-88f4-22f25a9a63e5",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1975,
+"albums": {
+"L'Autre Bout du monde": {
+"y": 2006,
+"id": "36ec3068-2a59-31d5-8894-df768fbd4291",
+"title": "L'Autre Bout du monde"
+},
+"Mona": {
+"y": 2016,
+"id": "cf4d4172-aa9f-497a-aa89-da25ba42e574",
+"title": "Mona"
+}
+},
+"queried": true
+},
+"diabologum": {
+"mbid": "77efffd3-20b7-4c5d-a66a-8c4908ea2f8b",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"#3 (Ce n'est pas perdu pour tout le monde)": {
+"y": 1996,
+"id": "977e6d16-cf1b-3115-83fc-2c61333dcec3",
+"title": "#3 (Ce n'est pas perdu pour tout le monde… )"
+},
+"Le Goût du jour": {
+"y": 1994,
+"id": "b1160fcb-a209-35f1-9364-80cf2a442ce4",
+"title": "Le Goût du jour"
+}
+},
+"queried": true
+},
+"miossec": {
+"mbid": "b44299ef-1399-48a4-832d-899b49c1455d",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1964,
+"albums": {
+"Boire": {
+"y": 1995,
+"id": "c8944a52-a067-3667-a874-e0aeedf1216a",
+"title": "Boire"
+},
+"Baiser": {
+"y": 1997,
+"id": "c560dddb-a9aa-3646-8298-8583c26fc414",
+"title": "Baiser"
+}
+},
+"queried": true
+},
+"jean-louis-murat": {
+"mbid": "e05bafd6-db48-4eeb-99b2-8cc5d680fb5b",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1952,
+"albums": {
+"Dolorès": {
+"y": 1996,
+"id": "a75014a3-c183-3ca0-b27d-00ff492a8a94",
+"title": "Dolorès"
+},
+"Mustango": {
+"y": 1999,
+"id": "391f0747-f7e4-34fb-b2f8-444bd157575f",
+"title": "Mustango"
+},
+"Le Manteau de pluie": {
+"y": 1991,
+"id": "b3fc7190-2c57-3c9c-9c86-37a3008f81cf",
+"title": "Le Manteau de pluie"
+}
+},
+"queried": true
+},
+"yann-tiersen": {
+"mbid": "12d432a3-feb0-49b1-a107-d20751880764",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1970,
+"albums": {
+"Le Phare": {
+"y": 1998,
+"id": "9ab8de5f-1268-35b6-988d-695ee681d76d",
+"title": "Le Phare"
+},
+"L'Absente": {
+"y": 2001,
+"id": "052d0d67-5d1c-3b04-a7b9-fa3770e5a688",
+"title": "L’Absente"
+},
+"Rue des cascades": {
+"y": 1996,
+"id": "7a161e51-3fca-3a58-8f98-e00662ec3594",
+"title": "Rue des cascades"
+}
+},
+"queried": true
+},
+"francoiz-breut": {
+"mbid": "13170c96-4092-4bca-ba41-8c294bc457c0",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1969,
+"albums": {
+"Françoiz Breut": {
+"y": 1997,
+"id": "9247c24e-a671-31c4-af1b-443843e2dc12",
+"title": "Françoiz Breut"
+},
+"Vingt à trente mille jours": {
+"y": 2000,
+"id": "cf53bdc2-7494-38ea-a5d4-1ab77c839a18",
+"title": "Vingt à trente mille jours"
+}
+},
+"queried": true
+},
+"autour-de-lucie": {
+"mbid": "984a6093-aeac-4cb7-8a84-b3e5006b7e2b",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Immobile": {
+"y": 1997,
+"id": "25244cd7-7114-36f5-9a77-f7b49ae31a3a",
+"title": "Immobile"
+},
+"L'Échappée belle": {
+"y": 1994,
+"id": "529758f0-af27-3f99-9506-ef371e097a87",
+"title": "L’Échappée belle"
+}
+},
+"queried": true
+},
+"mendelson": {
+"mbid": "c54ffb4a-7d7a-48c7-b372-c9a9e2df1172",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"Quelque part": {
+"y": 2000,
+"id": "a30b2087-cf0f-301d-a6b6-90df24942724",
+"title": "Quelque part"
+},
+"Mendelson": {
+"y": 2013,
+"id": "9e186bb1-8dfb-4fa9-a5cc-136e7ba7ea55",
+"title": "Mendelson"
+}
+},
+"queried": true
+},
+"sebastien-tellier": {
+"mbid": "ac69016f-42cc-4322-b70e-101458b769aa",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1975,
+"albums": {
+"Politics": {
+"y": 2004,
+"id": "eab88d7b-b9cc-3d46-ad1c-12419a16cd8c",
+"title": "Politics"
+},
+"Sexuality": {
+"y": 2008,
+"id": "73ba26da-3301-35ef-af02-c926fafa3bdc",
+"title": "Sexuality"
+},
+"L'Incroyable Vérité": {
+"y": 2001,
+"id": "13d05458-cd1a-323b-a973-aae13178957e",
+"title": "L’Incroyable Vérité"
+}
+},
+"queried": true
+},
+"the-liminanas": {
+"mbid": "5942ebdf-6573-4a68-b686-e0e37307344b",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {
+"Shadow People": {
+"y": 2018,
+"id": "ca98554b-4e61-4d52-bbb3-37e021ef4f79",
+"title": "Shadow People"
+},
+"Malamore": {
+"y": 2016,
+"id": "24130d4d-c41c-48b5-826a-83128defe61d",
+"title": "Malamore"
+}
+},
+"queried": true
+},
+"la-femme": {
+"mbid": "559211a5-2a51-4346-ba84-5cc74821a1cd",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Psycho Tropical Berlin": {
+"y": 2013,
+"id": "7b676273-b645-4581-8f9f-3713bd2a20d8",
+"title": "Psycho Tropical Berlin"
+},
+"Mystère": {
+"y": 2016,
+"id": "22e7d563-04c7-45a0-aaa9-99685a08199d",
+"title": "Mystère"
+}
+},
+"queried": true
+},
+"fauve": {
+"mbid": "f9e318ec-3c3f-4f20-9b37-d7bab24224a4",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Vieux Frères, Partie 1": {
+"y": 2014,
+"id": "704aa605-3765-4f63-be3a-53ceff100a3a",
+"title": "Vieux Frères, Partie 1"
+},
+"Vieux Frères, Partie 2": {
+"y": 2015,
+"id": "fe6e9f61-582d-4e5d-800c-4dabcc58c540",
+"title": "Vieux Frères, Partie 2"
+}
+},
+"queried": true
+},
+"aline": {
+"mbid": "c21629e8-bf0d-4889-bd90-01a9ba9191fa",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Regarde le ciel": {
+"y": 2013,
+"id": "b6efa7f4-bb97-4625-b6ea-09e5ecea2fc0",
+"title": "Regarde le ciel"
+}
+},
+"queried": true
+},
+"lescop": {
+"mbid": "a7aed59e-dafd-4744-8983-b453ba586273",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1978,
+"albums": {
+"Lescop": {
+"y": 2012,
+"id": "9fa60e43-442e-4110-afc3-6296c5110386",
+"title": "Lescop"
+}
+},
+"queried": true
+},
+"flavien-berger": {
+"mbid": "32a59d96-37f6-4bb8-aaca-5730f94bf0e5",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1986,
+"albums": {
+"Léviathan": {
+"y": 2015,
+"id": "27a2d492-a756-4551-97a4-fc9474b23039",
+"title": "Léviathan"
+},
+"Contre-Temps": {
+"y": 2018,
+"id": "f602bf6b-0cd0-40c5-9681-9813da152e16",
+"title": "Contre-Temps"
+}
+},
+"queried": true
+},
+"moodoid": {
+"mbid": "fa5fb26b-ca64-41de-b3fc-9bd01a8242ad",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Le Monde Möö": {
+"y": 2014,
+"id": "b92ce8d8-07f6-442c-a144-0e1a030064d9",
+"title": "Le Monde Möö"
+},
+"Cité Champagne": {
+"y": 2018,
+"id": "8a0dbc97-2f0d-436b-a908-f579e397f1fd",
+"title": "Cité Champagne"
+}
+},
+"queried": true
+},
+"grand-blanc": {
+"mbid": "447fd846-a683-46f2-aa9d-6e5fb45c6632",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Mémoires vives": {
+"y": 2016,
+"id": "8453aa8e-80a2-404d-b2e5-8a437656419a",
+"title": "Mémoires vives"
+},
+"Image au mur": {
+"y": 2018,
+"id": "c821ba4c-bb3e-4b2c-93e6-0bad0cb09b7e",
+"title": "Image au mur"
+}
+},
+"queried": true
+},
+"juniore": {
+"mbid": "92175c4d-293f-4794-bbe4-136e261256a6",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2013,
+"albums": {
+"Ouh là là": {
+"y": 2017,
+"id": "f2f1050b-4a2c-4385-b1e4-286838aafe04",
+"title": "Ouh là là"
+},
+"Un, deux, trois": {
+"y": 2020,
+"id": "9d80ae80-f2d5-4a4a-9a90-6413d15e8389",
+"title": "Un, deux, trois"
+}
+},
+"queried": true
+},
+"requin-chagrin": {
+"mbid": "4c0d19d4-5c46-4e2e-8d17-1c9483df259d",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2014,
+"albums": {
+"Sémaphore": {
+"y": 2019,
+"id": "b76a376a-df60-4ab9-a1a8-3039acf106da",
+"title": "Sémaphore"
+},
+"Bye Bye Baby": {
+"y": 2021,
+"id": "756e3619-5423-49ca-8aa8-5eaeaa49d272",
+"title": "Bye Bye Baby"
+}
+},
+"queried": true
 },
 "stromae": {
 "mbid": "ab2528d9-719f-4261-8098-21849222a0f2",
@@ -64838,6 +66748,51 @@
 "begin": 1996,
 "albums": {},
 "queried": false
+},
+"louane": {
+"mbid": "93a128e6-80eb-49b3-ab77-485518a0c45e",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1996,
+"albums": {
+"Chambre 12": {
+"y": 2015,
+"id": "53b9145e-2ebc-48d2-8364-8cc55fc0772d",
+"title": "Chambre 12"
+}
+},
+"queried": true
+},
+"therapie-taxi": {
+"mbid": "4e685fcb-0306-4441-9d88-9528fdc1e141",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {
+"Hit Sale": {
+"y": 2018,
+"id": "875842e9-88a5-4040-8b9c-ed66d3e6228c",
+"title": "Hit Sale"
+}
+},
+"queried": true
+},
+"november-ultra": {
+"mbid": "eeeedcdd-43ed-4fbc-9751-8107a33ae7f9",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1988,
+"albums": {
+"Bedroom Walls": {
+"y": 2022,
+"id": "5c5ee523-718c-4390-8a02-7d83b9708256",
+"title": "Bedroom Walls"
+}
+},
+"queried": true
 },
 "felix-leclerc": {
 "mbid": "1fcb9a2b-b872-4d52-aad2-afa59b9a8c6b",
@@ -65074,6 +67029,166 @@
 },
 "queried": true
 },
+"richard-desjardins": {
+"mbid": "e6b23211-5b52-4efc-bf38-07b24f3d1807",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1948,
+"albums": {
+"Tu m'aimes-tu": {
+"y": 1990,
+"id": "0fbbdff7-1d8c-3709-8303-940691975cf2",
+"title": "Tu m’aimes‐tu"
+},
+"Boom Boom": {
+"y": 1998,
+"id": "0ad2856b-b1cb-3f27-a13c-477f8219bfd0",
+"title": "Boom Boom"
+}
+},
+"queried": true
+},
+"daniel-belanger": {
+"mbid": "93c0a24d-9a7d-446a-b16b-93b412206780",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1961,
+"albums": {
+"Les insomniaques s'amusent": {
+"y": 1992,
+"id": "9aa3c868-16d2-304d-88f2-dd68cca1d750",
+"title": "Les insomniaques s’amusent"
+},
+"Rêver mieux": {
+"y": 2001,
+"id": "874c70d2-23db-3334-a160-748e76a8887f",
+"title": "Rêver mieux"
+}
+},
+"queried": true
+},
+"pierre-lapointe": {
+"mbid": "0e1b80ef-5c60-403e-a337-836f86db584b",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": 1981,
+"albums": {
+"La forêt des mal-aimés": {
+"y": 2006,
+"id": "a86bab97-d326-3122-a977-46fdf3ea596e",
+"title": "La forêt des mal-aimés"
+},
+"Sentiments humains": {
+"y": 2009,
+"id": "121ff6c5-f435-3524-b78f-7e154f354f9c",
+"title": "Sentiments humains"
+}
+},
+"queried": true
+},
+"ariane-moffatt": {
+"mbid": "b0811b94-ddc1-4504-a49a-91144042e1e0",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1979,
+"albums": {
+"Aquanaute": {
+"y": 2002,
+"id": "fbe10616-bdff-3532-a1f3-b1744baeebe0",
+"title": "Aquanaute"
+},
+"Le Cœur dans la tête": {
+"y": 2005,
+"id": "5547ace8-2cbe-3a01-85e9-fc984a3478ad",
+"title": "Le Cœur dans la tête"
+}
+},
+"queried": true
+},
+"karkwa": {
+"mbid": "4da73b4a-8ad4-40de-98a4-0f73de75b179",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"Les Chemins de verre": {
+"y": 2010,
+"id": "cab3367c-8a1f-48a8-bee4-238a4995c609",
+"title": "Les Chemins de verre"
+},
+"Le volume du vent": {
+"y": 2008,
+"id": "d0a1f75a-113a-3f9a-b70a-c280eb5aac4f",
+"title": "Le volume du vent"
+}
+},
+"queried": true
+},
+"malajube": {
+"mbid": "9af2e75f-5eed-4008-88dc-d9491625434f",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Trompe-l'œil": {
+"y": 2006,
+"id": "0f9e55c3-1028-308f-a00e-24d2b1f88818",
+"title": "Trompe-l'œil"
+},
+"Labyrinthes": {
+"y": 2009,
+"id": "92fcc2b6-8301-3fca-b7cd-f39ccecbdd3e",
+"title": "Labyrinthes"
+}
+},
+"queried": true
+},
+"patrick-watson": {
+"mbid": "592da4c4-9618-4a1a-a944-e60c05c39037",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": 1979,
+"albums": {
+"Close to Paradise": {
+"y": 2006,
+"id": "35ed071d-7eee-3f06-8c44-a0975a7bc6fe",
+"title": "Close to Paradise"
+},
+"Love Songs for Robots": {
+"y": 2015,
+"id": "ec9a69c6-35fc-4705-aeb6-80373dfa1497",
+"title": "Love Songs for Robots"
+}
+},
+"queried": true
+},
+"lisa-leblanc": {
+"mbid": "2d058274-5c6d-4dbd-aff3-100ca9ae4c37",
+"country": "CA",
+"gender": "female",
+"type": "Person",
+"begin": 1990,
+"albums": {
+"Lisa LeBlanc": {
+"y": 2012,
+"id": "15204e5c-ff88-4339-8f90-7d7d0ae4b6ae",
+"title": "Lisa LeBlanc"
+},
+"Chiac Disco": {
+"y": 2022,
+"id": "a18c3322-4880-424c-a51a-d3039f686f3f",
+"title": "Chiac Disco"
+}
+},
+"queried": true
+},
 "klo-pelgag": {
 "mbid": "b31a4002-33b4-4f4e-ac16-249c45fb0178",
 "country": null,
@@ -65094,6 +67209,26 @@
 },
 "queried": true
 },
+"hubert-lenoir": {
+"mbid": "ebef47f3-38aa-489c-be2a-528e6921e784",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": 1994,
+"albums": {
+"Darlène": {
+"y": 2018,
+"id": "faed67cd-6ff7-4958-9a84-dcf8ec127e65",
+"title": "Darlène"
+},
+"PICTURA DE IPSE : Musique directe": {
+"y": 2021,
+"id": "4f5b010e-7bee-4145-91ee-d8ef28cf54c9",
+"title": "PICTURA DE IPSE : Musique directe"
+}
+},
+"queried": true
+},
 "safia-nolin": {
 "mbid": "491b34c1-38cb-4a28-93a3-398556ad007f",
 "country": null,
@@ -65105,6 +67240,271 @@
 "y": 2015,
 "id": "ca5153ba-f5e3-4a10-8662-ef6d41c73a14",
 "title": "Limoilou"
+}
+},
+"queried": true
+},
+"les-louanges": {
+"mbid": "4a0df664-106c-4218-b9fd-99e6078e45bf",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {
+"La nuit est une panthère": {
+"y": 2018,
+"id": "76a108f6-9583-4434-8e95-b877370e6b97",
+"title": "La nuit est une panthère"
+},
+"Crash": {
+"y": 2022,
+"id": "25168928-0cca-4a7a-a4bc-e737f43c053a",
+"title": "Crash"
+}
+},
+"queried": true
+},
+"philippe-b": {
+"mbid": "ad6dfe00-eabe-46a6-847b-5310eeab9cb9",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {
+"Variations fantômes": {
+"y": 2011,
+"id": "40f23f88-38e1-4625-84e3-9b43dce36eb2",
+"title": "Variations fantômes"
+},
+"Ornithologie, la nuit": {
+"y": 2014,
+"id": "ef0457b7-0cc9-45e8-b433-a7b91ad8e29b",
+"title": "Ornithologie, la nuit"
+}
+},
+"queried": true
+},
+"les-trois-accords": {
+"mbid": "9a7e883f-9a94-4f0f-8616-d4ce3cd7b49f",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {
+"Gros Mammouth Album": {
+"y": 2003,
+"id": "46590f3c-b7f4-387a-9ec9-8aa1b324fd7d",
+"title": "Gros Mammouth Album"
+},
+"Grand Champion international de course": {
+"y": 2006,
+"id": "7fadb608-ce59-404d-bef9-016ed34b93cd",
+"title": "Grand Champion international de course"
+}
+},
+"queried": true
+},
+"tri-yann": {
+"mbid": "8bd21b26-f513-4d79-8fe4-a386289a1e65",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1969,
+"albums": {
+"Tri Yann an Naoned": {
+"y": 1972,
+"id": "a429c6c1-343c-3c9d-a658-620c221b8c2d",
+"title": "Tri Yann an Naoned"
+}
+},
+"queried": true
+},
+"malicorne": {
+"mbid": "ce5f578f-5dec-455f-8f24-cc7dc3964a12",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1973,
+"albums": {
+"Almanach": {
+"y": 1976,
+"id": "6d435009-0397-3710-ab6a-b1f075c5e89e",
+"title": "Almanach"
+}
+},
+"queried": true
+},
+"massilia-sound-system": {
+"mbid": "4aa1d914-1a37-4076-8311-50484464da71",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Parla Patois": {
+"y": 1992,
+"id": "12b082e9-1713-3aa4-b9de-accdd9479c06",
+"title": "Parla patois"
+}
+},
+"queried": true
+},
+"dan-ar-braz": {
+"mbid": "e8cf2e66-2952-4006-a1ce-538a28062c70",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1949,
+"albums": {
+"Héritage des Celtes": {
+"y": 1994,
+"id": "ee433aa4-935e-3b22-8787-0c24a0046d46",
+"title": "Héritage des celtes"
+}
+},
+"queried": true
+},
+"denez-prigent": {
+"mbid": "ff7592f0-2c7f-4df6-a178-56aa5c5cf966",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1966,
+"albums": {
+"Irvi": {
+"y": 2000,
+"id": "b41c8bf0-2727-3ff3-bb51-8ead33db150c",
+"title": "Irvi"
+}
+},
+"queried": true
+},
+"nolwenn-leroy": {
+"mbid": "3575a514-ef96-41a0-adc2-c5ed5827d8e7",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1982,
+"albums": {
+"Bretonne": {
+"y": 2010,
+"id": "79ea6a8a-fa81-426b-9da0-c1b1abff793d",
+"title": "Bretonne"
+}
+},
+"queried": true
+},
+"gilles-servat": {
+"mbid": "ebe669ef-b881-44d5-9aef-e944f7a688c2",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1945,
+"albums": {
+"Gilles Servat": {
+"y": 1972,
+"id": "7d88f4e5-3ab6-4abb-a3d5-0a71cbb38c38",
+"title": "Gilles Servat"
+},
+"L'Albatros fou": {
+"y": 1991,
+"id": "5c85bcc8-bc09-4a45-9622-373e0d4f56e9",
+"title": "L'Albatros fou"
+}
+},
+"queried": true
+},
+"gwendal": {
+"mbid": "af75aae6-f375-47fc-b385-8914a618293c",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {
+"Gwendal": {
+"y": 1974,
+"id": "fb6d3869-a1cb-4a60-9624-f0f2eb27c075",
+"title": "Gwendal"
+},
+"À Vos Désirs": {
+"y": 1977,
+"id": "f5c6586e-b5a3-363e-856a-336df19540ef",
+"title": "À Vos Désirs"
+}
+},
+"queried": true
+},
+"la-bamboche": {
+"mbid": "0fda0b8d-3398-4497-bbcd-fc7068c90efb",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1973,
+"albums": {
+"La Bamboche": {
+"y": 1974,
+"id": "174707f6-41d9-4eff-941f-e8b5decc084a",
+"title": "La Bamboche"
+},
+"Quitte Paris": {
+"y": 1977,
+"id": "f1be6457-63be-465f-a196-69d27f5aee86",
+"title": "Quitte Paris"
+}
+},
+"queried": true
+},
+"mont-joia": {
+"mbid": "d0542cc1-0917-4c21-8365-85292f308a68",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Cançons dei festas provençalas": {
+"y": 1978,
+"id": "95d744e1-1798-4416-b15c-7b84c79a63ba",
+"title": "Cançons dei festas Provençalas"
+}
+},
+"queried": true
+},
+"i-muvrini": {
+"mbid": "42e8e932-4eb2-4ec0-8d6a-83bd19e7ec8f",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Noi": {
+"y": 1993,
+"id": "f4f38a81-eccd-3a7a-afae-70331dd090be",
+"title": "Noi"
+},
+"Curagiu": {
+"y": 1995,
+"id": "d3856031-0f37-391c-a66a-61a8e94736d8",
+"title": "Curagiu"
+}
+},
+"queried": true
+},
+"moussu-t-e-lei-jovents": {
+"mbid": "9d0ab086-84b7-4f29-be03-ff5df5d8952b",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Mademoiselle Marseille": {
+"y": 2005,
+"id": "d5cf0643-9691-372a-9359-57f24e042dce",
+"title": "Mademoiselle Marseille"
+},
+"Forever Polida": {
+"y": 2006,
+"id": "3447d7c8-d6e1-4684-8e43-fb4d97360548",
+"title": "Forever Polida"
 }
 },
 "queried": true
@@ -78727,96 +81127,6 @@
 "y": 2008,
 "id": "465735ff-71e2-3fa1-a97f-07695cafa996",
 "title": "Gurrumul"
-}
-},
-"queried": true
-},
-"tri-yann": {
-"mbid": "8bd21b26-f513-4d79-8fe4-a386289a1e65",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1969,
-"albums": {
-"Tri Yann an Naoned": {
-"y": 1972,
-"id": "a429c6c1-343c-3c9d-a658-620c221b8c2d",
-"title": "Tri Yann an Naoned"
-}
-},
-"queried": true
-},
-"malicorne": {
-"mbid": "ce5f578f-5dec-455f-8f24-cc7dc3964a12",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1973,
-"albums": {
-"Almanach": {
-"y": 1976,
-"id": "6d435009-0397-3710-ab6a-b1f075c5e89e",
-"title": "Almanach"
-}
-},
-"queried": true
-},
-"massilia-sound-system": {
-"mbid": "4aa1d914-1a37-4076-8311-50484464da71",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1984,
-"albums": {
-"Parla Patois": {
-"y": 1992,
-"id": "12b082e9-1713-3aa4-b9de-accdd9479c06",
-"title": "Parla patois"
-}
-},
-"queried": true
-},
-"dan-ar-braz": {
-"mbid": "e8cf2e66-2952-4006-a1ce-538a28062c70",
-"country": "FR",
-"gender": "male",
-"type": "Person",
-"begin": 1949,
-"albums": {
-"Héritage des Celtes": {
-"y": 1994,
-"id": "ee433aa4-935e-3b22-8787-0c24a0046d46",
-"title": "Héritage des celtes"
-}
-},
-"queried": true
-},
-"denez-prigent": {
-"mbid": "ff7592f0-2c7f-4df6-a178-56aa5c5cf966",
-"country": "FR",
-"gender": "male",
-"type": "Person",
-"begin": 1966,
-"albums": {
-"Irvi": {
-"y": 2000,
-"id": "b41c8bf0-2727-3ff3-bb51-8ead33db150c",
-"title": "Irvi"
-}
-},
-"queried": true
-},
-"nolwenn-leroy": {
-"mbid": "3575a514-ef96-41a0-adc2-c5ed5827d8e7",
-"country": "FR",
-"gender": "female",
-"type": "Person",
-"begin": 1982,
-"albums": {
-"Bretonne": {
-"y": 2010,
-"id": "79ea6a8a-fa81-426b-9da0-c1b1abff793d",
-"title": "Bretonne"
 }
 },
 "queried": true

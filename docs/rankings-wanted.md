@@ -16,14 +16,14 @@ page):
 |---|---|---|---|---|---|
 | Eastern Europe & Balkans | 308 | 388 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 338 | 386 | 5 | 1% | 0 |
-| French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
+| French chanson & Pop | 237 | 431 | 11 | 3% | 7 |
 | Africa | 217 | 295 | 17 | 6% | 5 |
 | Drum & bass, Bass music | 233 | 335 | 25 | 7% | 9 |
 | Asian pop | 419 | 583 | 56 | 10% | 3 |
 | Blues | 111 | 173 | 21 | 12% | 7 |
 | House, Techno & Dance | 423 | 618 | 79 | 13% | 20 |
 | Metal | 490 | 796 | 127 | 16% | 14 |
-| Western & Northern Europe | 319 | 374 | 65 | 17% | 0 |
+| Western & Northern Europe | 313 | 368 | 65 | 18% | 0 |
 | Hard rock, Heavy metal & Grunge | 278 | 497 | 89 | 18% | 29 |
 | Electronic | 285 | 483 | 90 | 19% | 35 |
 | Experimental & Soundtracks | 152 | 256 | 56 | 22% | 15 |

@@ -2,15 +2,6 @@
 
 # FAMILY Europe de l'Ouest & du Nord
 
-## Musiques bretonnes & régionales de France | french-regional-music | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
-@Alan Stivell
-Tri Yann | FR | m | Tri Yann an Naoned (1972)
-Malicorne | FR | fx | Almanach (1976)
-Massilia Sound System | FR | m | Parla Patois (1992)
-Dan Ar Braz | FR | | Héritage des Celtes (1994)
-Denez Prigent | FR | | Irvi (2000)
-Nolwenn Leroy | FR | f | Bretonne (2010)
-
 ## Fado | fado | 1930-2025 | Le chant de Lisbonne et de Coimbra : guitare portugaise, voix nue et saudade.
 Amália Rodrigues | PT | f | Busto (1962); Com Que Voz (1970)
 Carlos Paredes | PT | | Guitarra Portuguesa (1967)

@@ -1889,9 +1889,17 @@
    "Chanson de la Rive Gauche y grandes autores",
    "Los poetas cantantes: Brel, Brassens, Ferré, Barbara, Gainsbourg."
   ],
+  "70s-french-folk-protest": [
+   "Folk y canción protesta francesa 70s",
+   "Guitarra acústica, pelo largo y rebeldía: el folk estadounidense en francés y, después, la canción de la calle."
+  ],
   "ye-ye": [
    "Yeyé",
    "El pop francés de los sesenta: ídolos juveniles, Salut les copains."
+  ],
+  "60s-70s-french-variete": [
+   "Variété francesa 60s-70s",
+   "Grandes intérpretes, orquestas y lentejuelas: las voces de los sábados por la noche en televisión."
   ],
   "french-variete": [
    "Pop y variété francesa 70-90",
@@ -1901,13 +1909,25 @@
    "Rock francés",
    "El rock cantado en francés, de Téléphone y Trust a Noir Désir, Bashung y Louise Attaque."
   ],
+  "jeunes-gens-modernes": [
+   "Jeunes gens modernes y new wave francesa",
+   "Sintetizadores fríos, trajes estrechos y letras lacónicas: de Rennes a Lyon, la juventud elegante del pospunk."
+  ],
   "80s-90s-french-alternative-rock": [
    "Rock alternativo francés (80s-90s)",
    "La escena «alterno» y sus sellos independientes: punk, acordeón, rock festivo y okupas parisinos."
   ],
+  "neo-realist-chanson": [
+   "Chanson neorrealista y festiva",
+   "Acordeón, vientos y desparpajo: los hijos del rock alternativo redescubren la java y el baile popular."
+  ],
   "new-chanson": [
    "Nueva canción francesa",
    "Los autores que renovaron la chanson, de Dominique A y Camille a Feu! Chatterton y Zaho de Sagazan."
+  ],
+  "french-indie": [
+   "Pop y rock indie francés",
+   "Guitarras inglesas, frases francesas: treinta años de sellos independientes, de Diabologum a La Femme."
   ],
   "french-language-pop-since-2010": [
    "Pop francófono desde 2010",
@@ -1916,6 +1936,10 @@
   "quebec-chanson": [
    "Chanson quebequense",
    "Félix Leclerc, Charlebois, Beau Dommage… y el pop quebequense de hoy."
+  ],
+  "new-quebec-scene": [
+   "Nueva escena quebequesa",
+   "Indie de Montreal, canción de autor y acentos de América: Quebec después de los grandes cantautores."
   ],
   "mento": [
    "Mento",

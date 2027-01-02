@@ -181,11 +181,13 @@ def data_checks():
     print(f"  albums of the aggregate ranking missing from their artist's page, without an artist or listed twice: {', '.join(miss) or 'none'}")
     empty = [a["id"] for a in db["artists"] if not a["albums"]]
     print(f"  artists without an album: {', '.join(empty) or 'none'}")
-    from build import FAM_LIMIT, SUB_LIMIT, SUB_MIN, crowded, crowded_families, sparse
+    from build import FAM_LIMIT, FAM_MIN, FAM_MIN_ARTISTS, SUB_LIMIT, SUB_MIN, crowded, crowded_families, sparse, sparse_families
     big, small, wide = crowded(db["subgenres"]), sparse(db["subgenres"]), crowded_families(db["families"])
+    narrow = sparse_families(db["families"], db["subgenres"])
     print(f"  subgenres with {SUB_LIMIT} artists or more: {', '.join(big) or 'none'}")
     print(f"  subgenres with fewer than {SUB_MIN} artists: {', '.join(small) or 'none'}")
     print(f"  families with {FAM_LIMIT} subgenres or more: {', '.join(wide) or 'none'}")
+    print(f"  families with fewer than {FAM_MIN} subgenres or {FAM_MIN_ARTISTS} artists: {', '.join(narrow) or 'none'}")
     # ranking credits that no artist page receives: the report must stay empty, compilations aside
     absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()
               if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
@@ -198,7 +200,7 @@ def data_checks():
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  missing translations (countries, rankings): {', '.join(no_en) or 'none'}")
-    return not (miss or empty or big or small or wide or absent or no_en)
+    return not (miss or empty or big or small or wide or narrow or absent or no_en)
 
 
 def unit_tests():

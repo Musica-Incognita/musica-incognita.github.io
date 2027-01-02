@@ -11,6 +11,7 @@ Yves Montand | FR, IT | | Montand chante Prévert (1962)
 Lucienne Boyer | FR | f | Parlez-moi d'amour (1990, compil)
 Mistinguett | FR | f | Mon homme (1990, compil)
 Charles Aznavour | FR, AM | | La Bohème (1965); Je m'voyais déjà (1961); Qui ? (1963)
+Henri Salvador | FR | m | Dans mon île (1958); Zorro est arrivé (1964)
 
 ## Chanson rive gauche & grands auteurs | left-bank-chanson | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
 Jacques Brel | BE | | Les Marquises (1977); Ces gens-là (1966); Olympia 1964 (1964, live)
@@ -28,6 +29,28 @@ Brigitte Fontaine | FR | f | Comme à la radio (1970); Brigitte Fontaine est... 
 Jacques Higelin | FR | | BBH 75 (1974); Champagne pour tout le monde (1979)
 Nino Ferrer | FR, IT | | Métronomie (1971); Nino and Radiah (1974)
 Michel Polnareff | FR | | Polnareff's (1971); Love Me, Please Love Me (1966)
+Claude Nougaro | FR | m | Petit Taureau (1967); Tu verras (1978); Locomotive d'or (1973)
+Georges Moustaki | FR, GR | m | Le Métèque (1969); Il y avait un jardin (1971)
+Serge Reggiani | FR, IT | m | Album Nº2 (1967); Serge Reggiani chante Boris Vian (1965)
+Guy Béart | FR | m | Guy Béart (1965)
+Boby Lapointe | FR | m | Comprend qui peut (1970); Sacré Boby Lapointe (1961)
+Catherine Sauvage | FR | f | Catherine Sauvage chante Léo Ferré (1954); Catherine Sauvage chante Kurt Weill (1964)
+Mouloudji | FR | m | Mouloudji chante Prévert (1970)
+
+## Folk & chanson contestataire 70s | 70s-french-folk-protest | 1964-1985 | Guitare en bois, cheveux longs et révolte : le folk américain traduit en français, puis la chanson de la rue.
+Renaud | FR | m | Laisse béton (1977); Marche à l'ombre (1980); Mistral gagnant (1985)
+Maxime Le Forestier | FR | m | Maxime Le Forestier (1972); Le Steak (1973); Saltimbanque (1975)
+Bernard Lavilliers | FR | m | Les Barbares (1976); O Gringo (1980)
+Hugues Aufray | FR | m | Dès que le printemps revient (1964); Horizon (1966)
+Graeme Allwright | FR, NZ | m | Le Jour de clarté (1968); Graeme Allwright (1964)
+Gérard Manset | FR | m | La Mort d'Orion (1970); Royaume de Siam (1979); Lumières (1984)
+François Béranger | FR | m | Tranche de vie (1969); L'Alternative (1975)
+Yves Simon | FR | m | Au pays des merveilles de Juliet (1973); Macadam (1976)
+Pierre Perret | FR | m | Lily (1977); Le Zizi (1975)
+Dick Annegarn | NL | m | Dick Annegarn (1974); Anticyclone (1976)
+Anne Vanderlove | FR | f | Ballades en novembre (1967)
+@Catherine Ribeiro
+@Colette Magny
 
 ## Yé-yé | ye-ye | 1961-1968 | La pop française des sixties : idoles adolescentes, Salut les copains.
 Françoise Hardy | FR | f | Tous les garçons et les filles (1962); La Question (1971); Comment te dire adieu (1968)
@@ -42,6 +65,23 @@ Gillian Hills | GB, FR | f | Zou bisou bisou (1961, EP)
 Stella | FR | f | Si vous connaissez quelqu'un (1965)
 Jane Birkin | GB, FR | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975) > Serge Gainsbourg
 
+## Variété française 60s-70s | 60s-70s-french-variete | 1965-1982 | Grands interprètes, orchestres et paillettes : les voix des samedis soir à la télévision.
+Dalida | FR, EG | f | Son nom est Dalida (1957); Gondolier (1958)
+Claude François | FR | m | Comme d'habitude (1967); Le monde extraordinaire de Claude François (1970)
+Joe Dassin | FR, US | m | Les Champs-Élysées (1969); 13 chansons nouvelles (1973)
+Michel Sardou | FR | m | La Maladie d'amour (1973); Les Lacs du Connemara (1981)
+Julien Clerc | FR | m | Ce n'est rien (1971); N°7 (1975)
+Michel Delpech | FR | m | Quand j'étais chanteur (1975); Album Delpech (1970)
+Mireille Mathieu | FR | f | En direct de l'Olympia (1966); La Première Étoile (1969)
+Serge Lama | FR | m | Je suis malade (1973); D'aventures en aventures (1968)
+Michel Fugain | FR | m | Fugain & Le Big Bazar (1972); Un enfant dans la ville (1971)
+Salvatore Adamo | BE, IT | m | Vous permettez, monsieur ? (1964); Chansons non commerciales (1963)
+Nicoletta | FR | f | Nicoletta (1967); Ma vie c'est un manège (1970)
+Nicole Croisille | FR | f | Parlez-moi de lui (1974); Femme… (1975)
+Enrico Macias | FR | m | Enrico Macias (1963); Enfants de tous pays (1967)
+Gérard Lenorman | FR | m | Les Matins d'hiver (1972); Drôles de chansons (1976)
+Hervé Vilard | FR | m | Capri, c'est fini (1966)
+
 ## Pop & variété française 70s-90s | french-variete | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
 Étienne Daho | FR | | Pop Satori (1986); La Notte, la notte (1984); Paris ailleurs (1991)
 Les Rita Mitsouko | FR | fx | The No Comprendo (1986); Marc & Robert (1988); Rita Mitsouko (1984)
@@ -55,11 +95,17 @@ Jean-Jacques Goldman | FR | | Positif (1984); Non homologué (1985); Entre gris 
 Florent Pagny | FR | m | Savoir aimer (1997); Ailleurs land (2003); Vieillir avec toi (2013)
 William Sheller | FR | | Univers (1987); Sheller en solitaire (1991, live)
 Alain Chamfort | FR | | Amour année zéro (1981)
-Elli et Jacno | FR | fx | Tout va sauter (1980)
 Lio | BE, PT | f | Lio (1980); Suite sixtine (1983)
 David Hallyday | FR | m | Un paradis / Un enfer (1999); J'ai quelque chose à vous dire (2018); True Cool (1988)
 Desireless | FR | f | François (1989)
 Patricia Kaas | FR | f | Mademoiselle chante... (1988); Je te dis vous (1993)
+Francis Cabrel | FR | m | Sarbacane (1989); Samedi soir sur la Terre (1994)
+Daniel Balavoine | FR | m | Le Chanteur (1978); Sauver l'amour (1985)
+Laurent Voulzy | FR | m | Le cœur grenadine (1979); Caché derrière (1992)
+Patrick Bruel | FR | m | Alors Regarde (1989)
+Zazie | FR | f | Zen (1995); Made in Love (1998)
+Stephan Eicher | CH | m | Engelberg (1991); Carcassonne (1993)
+Maurane | BE | f | Maurane (1989); Toi du monde (2000)
 
 ## Rock français | french-rock | 1977-2015 | Le rock chanté en français, de Téléphone et Trust à Noir Désir, Bashung et Louise Attaque.
 Téléphone | FR | fx | Dure limite (1982); Crache ton venin (1979); Un autre monde (1984)
@@ -75,6 +121,29 @@ Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
 Elli Medeiros | FR, UY | f | Elli (1987)
 Daniel Darc | FR | | Crèvecœur (2004)
 Jean-Louis Aubert | FR | m | Bleu blanc vert (1989); Idéal standard (2005); Roc éclair (2010)
+Damien Saez | FR | m | Jours étranges (1999); J'accuse (2010)
+Mickey 3D | FR | fx | Tu vas pas mourir de rire… (2002); La Trêve (2001)
+Kyo | FR | m | Le Chemin (2003); 300 lésions (2004)
+Cali | FR | m | L'Amour parfait (2003); Menteur (2005)
+Eiffel | FR | fx | Abricotine (2001); À tout moment (2009)
+
+## Jeunes gens modernes & new wave française | jeunes-gens-modernes | 1977-1986 | Synthés froids, costumes étroits et textes laconiques : de Rennes à Lyon, la jeunesse élégante de l'après-punk.
+Taxi Girl | FR | m | Seppuku (1981); Cherchez le garçon (1980)
+@Étienne Daho
+Elli et Jacno | FR | fx | Tout va sauter (1980)
+Marquis de Sade | FR | m | Dantzig Twist (1979); Rue de Siam (1981)
+Jacno | FR | m | Jacno (1979); T'es loin, t'es près (1989)
+Edith Nylon | FR | fx | Edith Nylon (1979); Johnny Johnny (1980)
+Marie et les Garçons | FR | fx | Marie et les Garçons (1980)
+@Lizzy Mercier Descloux
+Mikado | FR | fx | Mikado (1985)
+Starshooter | FR | m | Starshooter (1978); Mode (1979)
+@Mathématiques Modernes
+Casino Music | FR | | Jungle Love (1979)
+Artefact | FR | | Agit'pop (1981)
+Modern Guy | FR | | Une nouvelle vie (1981)
+Plastic Bertrand | BE | m | An 1 (1978)
+@Lio
 
 ## Rock alternatif français (80s-90s) | 80s-90s-french-alternative-rock | 1983-1995 | La scène « alterno » et ses labels indépendants : punk, accordéon, rock festif et squats parisiens.
 Bérurier Noir | FR | | Concerto pour détraqués (1985); Abracadaboum ! (1987)
@@ -89,6 +158,26 @@ Ludwig von 88 | FR | m | Houla la ! (1986)
 Parabellum | FR | m | Parabellum (1990)
 Pigalle | FR | | Regards affligés sur la morne et pitoyable existence de Benjamin Tremblay, personnage falot mais ô combien attachant (1990) > Les Garçons Bouchers
 
+## Chanson néo-réaliste & festive | neo-realist-chanson | 1989-2012 | Accordéon, cuivres et gouaille : les enfants du rock alternatif redécouvrent la java et le bal.
+Têtes Raides | FR | fx | Le Bout du toit (1996); Gratte poil (2000)
+Les Ogres de Barback | FR | fx | Rue du temps (1997); Terrain vague (2004)
+Mano Solo | FR | m | La Marmaille nue (1993); Les Années sombres (1995)
+Thomas Fersen | FR | m | Le Bal des oiseaux (1993); Le Jour du poisson (1997)
+La Tordue | FR | m | Les choses de rien (1995); T'es fou (1997)
+@Pigalle
+@Les Négresses Vertes
+Les VRP | FR | m | Remords et tristes pets (1989); Retire les nains de tes poches (1990)
+Casse-Pipe | FR | | La Part des anges (1998); Chansons noires (1993)
+La Rue Kétanou | FR | m | En attendant les caravanes… (2000); Y'a des cigales dans la fourmilière (2002)
+Les Hurlements d'Léo | FR | m | La Belle Affaire (2000); Ouest terne (2003)
+Debout sur le Zinc | FR | m | L'Homme à tue-tête (2001); Des singes et des moutons (2004)
+Zebda | FR | m | Essence ordinaire (1998); Le Bruit et l'Odeur (1995)
+Tryo | FR | m | Mamagubida (1998); Grain de sable (2003)
+Paris Combo | FR | fx | Paris Combo (1997); Living-room (1999)
+Java | FR | m | Hawaï (2000); Safari croisière (2003)
+Sanseverino | FR | m | Le Tango des gens (2001); Les Sénégalaises (2001)
+Bénabar | FR | m | Bénabar (2001); Les Risques du métier (2003)
+
 ## Nouvelle chanson française | new-chanson | 1992-2025 | Les auteurs qui ont renouvelé la chanson, de Dominique A et Camille à Feu! Chatterton et Zaho de Sagazan.
 Camille | FR | f | Le Fil (2005); Music Hole (2008); Ilo Veyou (2011)
 Benjamin Biolay | FR | | La Superbe (2009); Grand Prix (2020)
@@ -102,6 +191,33 @@ Pomme | FR | f | Les Failles (2019); Consolation (2022)
 Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
 Zaho de Sagazan | FR | f | La Symphonie des éclairs (2023)
 Gaël Faye | FR, RW, BI | | Pili Pili sur un croissant au beurre (2013)
+Arthur H | FR | m | Adieu tristesse (2005); Trouble-fête (1996)
+Juliette | FR | f | Le Festin de Juliette (2002); Mutatis mutandis (2005)
+Keren Ann | FR, IL | f | La Biographie de Luka Philipsen (2000); Nolita (2004)
+Vincent Delerm | FR | m | Vincent Delerm (2002); Kensington Square (2004)
+Jeanne Cherhal | FR | f | Douze fois par an (2004); Histoire de J. (2014)
+Emily Loizeau | FR, GB | f | L'Autre Bout du monde (2006); Mona (2016)
+
+## Pop & rock indé français | french-indie | 1991-2025 | Guitares anglaises, phrases françaises : trente ans de labels indépendants, de Diabologum à La Femme.
+Diabologum | FR | fx | #3 (Ce n'est pas perdu pour tout le monde) (1996); Le Goût du jour (1994)
+Miossec | FR | m | Boire (1995); Baiser (1997)
+Jean-Louis Murat | FR | m | Dolorès (1996); Mustango (1999); Le Manteau de pluie (1991)
+Yann Tiersen | FR | m | Le Phare (1998); L'Absente (2001); Rue des cascades (1996)
+@Dominique A
+Françoiz Breut | FR | f | Françoiz Breut (1997); Vingt à trente mille jours (2000)
+Autour de Lucie | FR | fx | Immobile (1997); L'Échappée belle (1994)
+Mendelson | FR | | Quelque part (2000); Mendelson (2013)
+Sébastien Tellier | FR | m | Politics (2004); Sexuality (2008); L'Incroyable Vérité (2001)
+The Limiñanas | FR | fx | Shadow People (2018); Malamore (2016)
+La Femme | FR | fx | Psycho Tropical Berlin (2013); Mystère (2016)
+Fauve | FR | | Vieux Frères, Partie 1 (2014); Vieux Frères, Partie 2 (2015)
+Aline | FR | m | Regarde le ciel (2013)
+Lescop | FR | m | Lescop (2012)
+Flavien Berger | FR | m | Léviathan (2015); Contre-Temps (2018)
+Moodoïd | FR | fx | Le Monde Möö (2014); Cité Champagne (2018)
+Grand Blanc | FR | fx | Mémoires vives (2016); Image au mur (2018)
+Juniore | FR | fx | Ouh là là (2017); Un, deux, trois (2020)
+Requin Chagrin | FR | | Sémaphore (2019); Bye Bye Baby (2021)
 
 ## Pop francophone depuis 2010 | french-language-pop-since-2010 | 2007-2025 | Synthés, R&B et refrains en français : Stromae, Christine and the Queens, Angèle, Clara Luciani, Aya Nakamura.
 @Melody's Echo Chamber : Bon voyage
@@ -120,6 +236,9 @@ Fishbach | FR | f | À ta merci (2017)
 Lomepal | FR | | Jeannine (2018); Flip (2017)
 Aloïse Sauvage | FR | f | Dévorantes (2020)
 Hoshi | FR | f | Il suffit d'y croire (2018)
+Louane | FR | f | Chambre 12 (2015)
+Therapie Taxi | FR | fx | Hit Sale (2018)
+November Ultra | FR | f | Bedroom Walls (2022)
 
 ## Chanson québécoise | quebec-chanson | 1960-2025 | Félix Leclerc, Charlebois, Beau Dommage… et la pop québécoise actuelle.
 Félix Leclerc | CA | | L'Alouette en colère (1972)
@@ -135,5 +254,34 @@ Céline Dion | CA | f | D'eux (1995); Falling into You (1996); Let's Talk About 
 Cœur de pirate | CA | f | Cœur de pirate (2008); Blonde (2011)
 Les Cowboys Fringants | CA | fx | Break syndical (2002); La Grand-Messe (2004)
 Charlotte Cardin | CA | f | Phoenix (2020); 99 Nights (2023)
+
+## Nouvelle scène québécoise | new-quebec-scene | 1990-2025 | Indé montréalais, chanson d'auteur et accents d'Amérique : le Québec d'après les grands chansonniers.
+Richard Desjardins | CA | m | Tu m'aimes-tu (1990); Boom Boom (1998)
+Daniel Bélanger | CA | m | Les insomniaques s'amusent (1992); Rêver mieux (2001)
+Pierre Lapointe | CA | m | La forêt des mal-aimés (2006); Sentiments humains (2009)
+Ariane Moffatt | CA | f | Aquanaute (2002); Le Cœur dans la tête (2005)
+Karkwa | CA | m | Les Chemins de verre (2010); Le volume du vent (2008)
+Malajube | CA | m | Trompe-l'œil (2006); Labyrinthes (2009)
+Patrick Watson | CA | m | Close to Paradise (2006); Love Songs for Robots (2015)
+Lisa LeBlanc | CA | f | Lisa LeBlanc (2012); Chiac Disco (2022)
 Klô Pelgag | CA | f | L'Alchimie des monstres (2013); Notre-Dame-des-Sept-Douleurs (2020)
+Hubert Lenoir | CA | m | Darlène (2018); PICTURA DE IPSE : Musique directe (2021)
 Safia Nolin | CA | f | Limoilou (2015)
+Les Louanges | CA | m | La nuit est une panthère (2018); Crash (2022)
+Philippe B | CA | m | Variations fantômes (2011); Ornithologie, la nuit (2014)
+Les Trois Accords | CA | m | Gros Mammouth Album (2003); Grand Champion international de course (2006)
+
+## Musiques bretonnes & régionales de France | french-regional-music | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
+@Alan Stivell
+Tri Yann | FR | m | Tri Yann an Naoned (1972)
+Malicorne | FR | fx | Almanach (1976)
+Massilia Sound System | FR | m | Parla Patois (1992)
+Dan Ar Braz | FR | | Héritage des Celtes (1994)
+Denez Prigent | FR | | Irvi (2000)
+Nolwenn Leroy | FR | f | Bretonne (2010)
+Gilles Servat | FR | m | Gilles Servat (1972); L'Albatros fou (1991)
+Gwendal | FR | m | Gwendal (1974); À Vos Désirs (1977)
+La Bamboche | FR | fx | La Bamboche (1974); Quitte Paris (1977)
+Mont-Jòia | FR | | Cançons dei festas provençalas (1978)
+I Muvrini | FR | m | Noi (1993); Curagiu (1995)
+Moussu T e lei Jovents | FR | | Mademoiselle Marseille (2005); Forever Polida (2006)
