@@ -128,7 +128,7 @@ class Navigation(PageTest):
 
         # address opened directly: first subgenre
         self.open("/artist/ulver/?lang=fr")
-        artist_page(metal, "black-metal")
+        artist_page(metal, "norwegian-black-metal")
         # from a subgenre, then reload, filter, Back and Forward
         self.open("/subgenre/trip-hop/?lang=fr")
         self.page.click("#discMore")  # Ulver, 13th, is collapsed
@@ -158,9 +158,9 @@ class Navigation(PageTest):
         self.js("go('#/ranking')")
         expect(self.h2()).not_to_have_text("Ulver")
         self.js("go('#/artist/ulver')")
-        artist_page(metal, "black-metal")
+        artist_page(metal, "norwegian-black-metal")
         # filtered search: the subgenre of the block that was clicked
-        self.open("/?lang=fr&subgenre=black-metal,trip-hop")
+        self.open("/?lang=fr&subgenre=norwegian-black-metal,trip-hop")
         p.click('.fres[data-from="#/subgenre/trip-hop"] > .all')  # Ulver is not among the first three
         p.click('.fres[data-from="#/subgenre/trip-hop"] a[href="/artist/ulver/"]')
         artist_page(trip, "trip-hop")

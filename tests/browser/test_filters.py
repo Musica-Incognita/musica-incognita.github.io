@@ -196,7 +196,7 @@ class Filters(PageTest):
                 ("country=FR", "mass-hysteria", ["nu-metal-rap-metal"]),
                 ("subgenre=nu-metal-rap-metal,industrial-metal", "mass-hysteria", ["nu-metal-rap-metal"]),
                 ("subgenre=industrial-metal", "mass-hysteria", ["industrial-metal"]),
-                ("country=NO", "ulver", ["black-metal", "trip-hop"]),
+                ("country=NO", "ulver", ["norwegian-black-metal", "trip-hop"]),
                 ("country=NO&subgenre=avant-garde-metal,trip-hop", "ulver", ["avant-garde-metal", "trip-hop"])):
             with self.subTest(address=address, artist=artist):
                 self.open("/?lang=fr&" + address)

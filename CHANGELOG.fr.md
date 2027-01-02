@@ -8,6 +8,8 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 ## 4.3.x (publiée en continu depuis le 2027-01-02)
 
 - 15 nouveaux sous-genres de metal, avec 150 artistes de plus, préparés à partir de la classification de RateYourMusic : thrash metal technique, goregrind, black metal grec, funk metal, metal celtique, Mittelalter-Metal et metal chrétien ; US power metal et epic doom (Hard rock, Heavy metal & Grunge) ; stenchcore (Punk). Trois sous-genres trop larges sont divisés : metal symphonique et metal gothique ; metal progressif et djent ; death metal technique, brutal (avec le slam) et dissonant ; et le metalcore mélodique quitte le metalcore.
+- « Black metal », plein avec 29 artistes, devient quatre sous-genres : première vague du black metal, black metal norvégien (deuxième vague), black metal orthodoxe & dissonant, black metal américain (USBM), avec 18 artistes de plus (Taake, Thorns, Funeral Mist, Svartidauði, Weakling, Krallice…). Dungeon synth passe dans Électronique.
+- 38 grands noms ajoutés, surtout dans le metal : Deicide, Possessed, Incantation, Overkill, Destruction, Marduk, Symphony X, Avantasia, Mudvayne, Static-X, Godsmack, Killing Joke… Un nouveau pays avec Týr : les îles Féroé.
 
 ## 4.3.0 (2027-01-01)
 

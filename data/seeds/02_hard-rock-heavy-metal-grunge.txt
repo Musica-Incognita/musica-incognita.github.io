@@ -37,6 +37,7 @@ Doro | DE | f | Force Majeure (1989); Doro (1990)
 Warlock | DE | fx | Triumph and Agony (1987)
 Danzig | US | m | * groupe
 Diamond Head | GB | m | * groupe
+Angel Witch | GB | m | Angel Witch (1980)
 Ghost | SE | m | * groupe
 Heaven & Hell | GB, US | m | * groupe
 Ozzy Osbourne | GB | | * solo
@@ -91,6 +92,9 @@ Omen | US | m | Battle Cry (1984)
 Fates Warning | US | m | Awaken the Guardian (1986)
 Riot | US | m | Thundersteel (1988)
 Exciter | CA | m | Heavy Metal Maniac (1983)
+Anvil | CA | m | Metal on Metal (1982); Forged in Fire (1983)
+Raven | GB | m | Wiped Out (1982); All for One (1983)
+Grave Digger | DE | m | Tunes of War (1996); Heavy Metal Breakdown (1984)
 Agent Steel | US | m | Skeptics Apocalypse (1985)
 Accept | DE | m | Restless and Wild (1982); Balls to the Wall (1983)
 Running Wild | DE | m | Under Jolly Roger (1987); Port Royal (1988)
@@ -124,6 +128,8 @@ Angra | BR | m | Angels Cry (1993)
 HammerFall | SE | m | Glory to the Brave (1997)
 Iced Earth | US | m | Something Wicked This Way Comes (1998)
 Edguy | DE | m | Theater of Salvation (1999)
+Avantasia | DE | | The Metal Opera (2001); The Scarecrow (2008) [groupe] > Edguy
+Primal Fear | DE | m | Nuclear Fire (2001); Primal Fear (1998) > Gamma Ray
 Kamelot | US | m | The Black Halo (2005)
 Battle Beast | FI | fx | Unholy Savior (2015)
 Powerwolf | DE | m | Blessed & Possessed (2015)
@@ -151,6 +157,8 @@ Pentagram | US | m | Relentless (1985); Day of Reckoning (1987)
 Trouble | US | m | Psalm 9 (1984)
 Electric Wizard | GB | fx | Dopethrone (2000); Come My Fanatics.... (1997); Witchcult Today (2007)
 Cathedral | GB | m | Forest of Equilibrium (1991)
+Reverend Bizarre | FI | m | In the Rectory of the Bizarre Reverend (2002); II: Crush the Insects (2005)
+The Obsessed | US | m | Lunar Womb (1991); The Church Within (1994) > Saint Vitus
 My Dying Bride | GB | fx | Turn Loose the Swans (1993); The Angel and the Dark River (1995)
 Windhand | US | fx | Soma (2013); Grief's Infernal Flower (2015)
 Pallbearer | US | m | Sorrow and Extinction (2012); Foundations of Burden (2014)
@@ -180,6 +188,7 @@ Queens of the Stone Age | US | m | Songs for the Deaf (2002); Rated R (2000); ..
 Fu Manchu | US | m | The Action Is Go (1997); In Search Of... (1996)
 Monster Magnet | US | m | Dopes to Infinity (1995); Spine of God (1991)
 Clutch | US | m | Blast Tyrant (2004); Clutch (1995)
+Corrosion of Conformity | US | m | Deliverance (1994); Blind (1991) > Down
 Acid King | US | fx | Busse Woods (1999)
 Truckfighters | SE | m | Gravity X (2005)
 @Sleep
@@ -216,6 +225,10 @@ Collective Soul | US | m | Collective Soul (1995)
 Matchbox Twenty | US | m | Yourself or Someone Like You (1996)
 Creed | US | m | Human Clay (1999)
 Nickelback | CA | m | Silver Side Up (2001)
+Staind | US | m | Break the Cycle (2001); Dysfunction (1999)
+Godsmack | US | m | Godsmack (1998); Faceless (2003)
+Three Days Grace | CA | m | One-X (2006); Three Days Grace (2003)
+Shinedown | US | m | The Sound of Madness (2008); Leave a Whisper (2003)
 Audioslave | US | m | Audioslave (2002); Out of Exile (2005) [groupe] > Soundgarden, Rage Against the Machine, Temple of the Dog
 Ben Moody | US | m | All for This (2009)
 Scott Weiland | US | m | 12 Bar Blues (1998); "Happy" in Galoshes (2008)

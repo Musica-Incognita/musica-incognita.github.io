@@ -313,9 +313,21 @@
    "Deathcore",
    "Death metal y metalcore: breakdowns aplastantes, guturales y chillidos agudos."
   ],
-  "black-metal": [
-   "Black metal",
-   "Trémolo, producción gélida, corpse paint: de Bathory a Noruega."
+  "first-wave-black-metal": [
+   "Primera ola del black metal",
+   "Antes de Noruega: Venom le dio el nombre, Bathory y Celtic Frost el sonido, y Sudamérica y Europa del Este su ferocidad."
+  ],
+  "norwegian-black-metal": [
+   "Black metal noruego (segunda ola)",
+   "Trémolos helados, producción áspera, corpse paint y bosques: la escena de Oslo y Bergen que fijó los códigos del género."
+  ],
+  "orthodox-dissonant-black-metal": [
+   "Black metal ortodoxo y disonante",
+   "Teología del mal, acordes discordantes y rituales: el relevo llegado de Francia, Suecia, Polonia e Islandia."
+  ],
+  "us-black-metal": [
+   "Black metal estadounidense (USBM)",
+   "Lejos de los códigos noruegos: la soledad del dormitorio, los grandes espacios del Noroeste y la audacia neoyorquina."
   ],
   "melodic-black-metal": [
    "Black metal melódico",
@@ -2517,6 +2529,7 @@
   "ET": "Etiopía",
   "FI": "Finlandia",
   "FJ": "Fiyi",
+  "FO": "Islas Feroe",
   "FM": "Micronesia",
   "FR": "Francia",
   "GA": "Gabón",

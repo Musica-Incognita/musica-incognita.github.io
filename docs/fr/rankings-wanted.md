@@ -9,7 +9,7 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2027-01-01 (26 classements ; classement agrégé : 1 000 albums, tous rattachés à une
+sous-genre de l'artiste), au 2027-01-02 (26 classements ; classement agrégé : 1 000 albums, tous rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
@@ -22,18 +22,18 @@ fiche) :
 | Pop asiatique | 341 | 454 | 56 | 12 % | 3 |
 | House, Techno & Dance | 423 | 618 | 79 | 13 % | 20 |
 | Blues | 99 | 152 | 21 | 14 % | 7 |
+| Metal | 531 | 868 | 141 | 16 % | 19 |
 | Europe de l'Ouest & du Nord | 308 | 357 | 65 | 18 % | 0 |
-| Électronique | 280 | 477 | 90 | 19 % | 35 |
+| Électronique | 285 | 483 | 90 | 19 % | 35 |
+| Hard rock, Heavy metal & Grunge | 203 | 366 | 75 | 20 % | 24 |
 | Expérimental & BO | 154 | 258 | 56 | 22 % | 15 |
-| Metal | 377 | 584 | 141 | 24 % | 19 |
-| Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25 % | 24 |
 | Amérique latine | 367 | 550 | 142 | 26 % | 23 |
 | Jazz | 298 | 514 | 144 | 28 % | 33 |
 | Soul & Funk | 206 | 372 | 106 | 28 % | 60 |
 | Reggae & Caraïbes | 150 | 208 | 64 | 31 % | 10 |
 | Pop | 380 | 674 | 222 | 33 % | 126 |
 | Hip-Hop, Rap, R&B | 579 | 878 | 291 | 33 % | 146 |
-| Punk | 343 | 523 | 200 | 38 % | 107 |
+| Punk | 356 | 544 | 200 | 37 % | 107 |
 | Rock | 492 | 987 | 426 | 43 % | 260 |
 | Country & Folk | 314 | 510 | 223 | 44 % | 91 |
 

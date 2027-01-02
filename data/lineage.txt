@@ -114,16 +114,18 @@ dissonant-death-metal < technical-death-metal
 grindcore < crust-dbeat, thrash-metal
 goregrind < grindcore, death-metal
 deathcore < death-metal, metalcore
-black-metal < thrash-metal, heavy-metal-nwobhm
-melodic-black-metal < black-metal
-hellenic-black-metal < black-metal, heavy-metal-nwobhm
-symphonic-black-metal < black-metal
-pagan-black-metal < black-metal
-war-metal < black-metal, death-metal
-atmospheric-black-metal < black-metal, ambient
-depressive-black-metal-dsbm < black-metal
+first-wave-black-metal < heavy-metal-nwobhm, thrash-metal
+norwegian-black-metal < first-wave-black-metal
+orthodox-dissonant-black-metal < norwegian-black-metal
+us-black-metal < norwegian-black-metal
+melodic-black-metal < first-wave-black-metal
+hellenic-black-metal < first-wave-black-metal, heavy-metal-nwobhm
+symphonic-black-metal < norwegian-black-metal
+pagan-black-metal < norwegian-black-metal
+war-metal < first-wave-black-metal, death-metal
+atmospheric-black-metal < norwegian-black-metal, ambient
+depressive-black-metal-dsbm < norwegian-black-metal
 blackgaze-post-black-metal < atmospheric-black-metal, shoegaze
-dungeon-synth < black-metal, dark-ambient
 sludge-metal < doom-metal, hardcore-punk
 death-doom-funeral-doom < doom-metal, death-metal
 drone-metal < doom-metal, drone-experimental-ambient
@@ -141,12 +143,12 @@ gothic-metal < death-doom-funeral-doom, gothic-rock
 symphonic-metal < gothic-metal, power-metal, classical
 progressive-metal < heavy-metal-nwobhm, classic-progressive-rock
 djent < progressive-metal, groove-metal
-viking-folk-metal < black-metal, nordic-folk-joik
+viking-folk-metal < first-wave-black-metal, nordic-folk-joik
 celtic-metal < viking-folk-metal, celtic-rock
 mittelalter-metal < viking-folk-metal, neue-deutsche-harte
 oriental-world-folk-metal < viking-folk-metal, progressive-metal
 japanese-metal-kawaii-metal < epic-heavy-metal-speed-metal, j-pop-idols
-avant-garde-metal < black-metal, progressive-metal
+avant-garde-metal < norwegian-black-metal, progressive-metal
 christian-metal < heavy-metal-nwobhm, gospel
 
 # Punk
@@ -237,6 +239,7 @@ power-noise < industrial-music, ebm-electro-industrial
 90s-uk-electronica-rave < acid-house, breakbeat-hardcore-uk-rave
 ambient-house-techno < ambient, acid-house, detroit-techno
 psybient-ambient-dub < ambient-house-techno, goa-trance, dub-jamaica
+dungeon-synth < norwegian-black-metal, dark-ambient
 idm < detroit-techno, ambient
 folktronica < idm, post-rock
 trip-hop < golden-age-hip-hop, dub-jamaica

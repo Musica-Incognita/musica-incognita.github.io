@@ -25,6 +25,11 @@
   "mb": 1970,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Agust D|Agust D": {
+  "seed": 2016,
+  "mb": 2015,
+  "note": "mixtape sortie en août 2016 : erreur d'un an sur une édition de MusicBrainz"
+ },
  "Ahmed Fakroun|Mots d'Amour": {
   "seed": 1983,
   "mb": 1987,
@@ -44,6 +49,11 @@
   "seed": 1955,
   "mb": 1966,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Amakye Dede|Iron Boy": {
+  "seed": 1998,
+  "mb": 2015,
+  "note": "1998 selon Last.fm, Apple Music et Afrobios ; MusicBrainz n'a que l'édition numérique"
  },
  "Ana Tijoux|1977": {
   "seed": 2010,
@@ -74,6 +84,11 @@
   "seed": 2011,
   "mb": 2010,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Axegrinder|The Rise of the Serpent Men": {
+  "seed": 1989,
+  "mb": 1988,
+  "note": "janvier 1989 selon la presse spécialisée"
  },
  "Bassekou Kouyaté|Segu Blue": {
   "seed": 2007,
@@ -165,15 +180,15 @@
   "mb": 2010,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
- "Char|Psyche": {
-  "seed": 1988,
-  "mb": 1998,
-  "note": "MusicBrainz n'a que des rééditions"
- },
  "Charlotte Cardin|Phoenix": {
   "seed": 2020,
   "mb": 2021,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Char|Psyche": {
+  "seed": 1988,
+  "mb": 1998,
+  "note": "MusicBrainz n'a que des rééditions"
  },
  "Cheb Mami|Meli Meli": {
   "seed": 1999,
@@ -195,6 +210,11 @@
   "mb": 1979,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "DJ Fresh|Escape from Planet Monday": {
+  "seed": 2006,
+  "mb": 2005,
+  "note": "2006 selon Wikipédia (Breakbeat Kaos)"
+ },
  "DJ Rap|Learning Curve": {
   "seed": 1999,
   "mb": 1998,
@@ -214,6 +234,11 @@
   "seed": 1988,
   "mb": 1989,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Deviated Instinct|Guttural Breath": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "février 1990 selon Spirit of Metal ; enregistré en novembre 1989"
  },
  "Didier Awadi|Présidents d'Afrique": {
   "seed": 2010,
@@ -335,6 +360,11 @@
   "mb": 1988,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Haemorrhage|Emetic Cult": {
+  "seed": 1995,
+  "mb": 1994,
+  "note": "1er mai 1995 selon Spirit of Metal"
+ },
  "Hana Hegerová|Recital": {
   "seed": 1966,
   "mb": 1971,
@@ -379,6 +409,11 @@
   "seed": 1967,
   "mb": 1989,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Jazz Liberatorz|Clin d'Œil": {
+  "seed": 2008,
+  "mb": 2007,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
  "Jean Carn|Jean Carn": {
   "seed": 1977,
@@ -560,6 +595,16 @@
   "mb": 1988,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Majid Bekkas|African Gnaoua Blues": {
+  "seed": 2002,
+  "mb": 2001,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Makiza|Aerolíneas Makiza": {
+  "seed": 1999,
+  "mb": 2003,
+  "note": "sortie 1999 chez Sony (presse chilienne) ; MusicBrainz date une réédition"
+ },
  "Marie Davidson|City of Clowns": {
   "seed": 2024,
   "mb": 2025,
@@ -569,6 +614,11 @@
   "seed": 1969,
   "mb": 1970,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mauricio Redolés|¿Quién mató a Gaete?": {
+  "seed": 1996,
+  "mb": 2000,
+  "note": "1996 selon la presse chilienne (30 ans fêtés en 2026) ; MusicBrainz n'a qu'une réédition"
  },
  "Maurizio Bianchi|Mectpyo Bakterium": {
   "seed": 1981,
@@ -595,6 +645,11 @@
   "mb": 1989,
   "note": "MusicBrainz n'a que des rééditions"
  },
+ "Monkey Business|Why Be in When You Could Be Out": {
+  "seed": 2001,
+  "mb": 2000,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
  "Muhlis Akarsu|Âşık olan durmaz ağlar": {
   "seed": 1998,
   "mb": 1999,
@@ -604,6 +659,11 @@
   "seed": 1990,
   "mb": 1991,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mỹ Linh|Tóc ngắn": {
+  "seed": 1998,
+  "mb": 2000,
+  "note": "sorti le 4 décembre 1998 selon la presse vietnamienne ; MusicBrainz n'a qu'un CD de 2000"
  },
  "Naif|Titik cerah": {
   "seed": 2003,
@@ -650,6 +710,11 @@
   "mb": 1993,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Pathologist|Grinding Opus of Forensic Medical Problems": {
+  "seed": 1993,
+  "mb": 1999,
+  "note": "1er septembre 1993 selon le Bandcamp du groupe ; MusicBrainz n'a qu'une réédition"
+ },
  "Pharoah Sanders|Promises": {
   "seed": 2021,
   "mb": 2020,
@@ -659,6 +724,16 @@
   "seed": 1996,
   "mb": 1995,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Primal Fear|Nuclear Fire": {
+  "seed": 2001,
+  "mb": 2000,
+  "note": "29 janvier 2001 selon Spirit of Metal et Wikipédia (janvier 2001)"
+ },
+ "Primal Fear|Primal Fear": {
+  "seed": 1998,
+  "mb": 1997,
+  "note": "2 février 1998 selon Spirit of Metal"
  },
  "Progres 2|Mozek": {
   "seed": 1984,
@@ -680,6 +755,11 @@
   "mb": 1990,
   "note": "MusicBrainz n'a que des rééditions"
  },
+ "Radka Toneff|Fairytales": {
+  "seed": 1982,
+  "mb": 1986,
+  "note": "LP 1982 (Odin), CD 1986 : MusicBrainz date le CD"
+ },
  "Ralph Towner|Solstice": {
   "seed": 1975,
   "mb": 1974,
@@ -694,6 +774,11 @@
   "seed": 1956,
   "mb": 1988,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Raïna Raï|Raïna Raï": {
+  "seed": 1983,
+  "mb": 2000,
+  "note": "1982 ou 1983 selon les sources ; MusicBrainz date une réédition"
  },
  "Republika|Nowe sytuacje": {
   "seed": 1983,
@@ -719,6 +804,11 @@
   "seed": 1958,
   "mb": 1976,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Sanctuary|Into the Mirror Black": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "27 février 1990 selon Metal Kingdom, 1990 selon AllMusic ; 1989 est l'année d'enregistrement"
  },
  "Seiko Ito|Mess/Age": {
   "seed": 1989,
@@ -830,6 +920,11 @@
   "mb": 1988,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Träd, Gräs och Stenar|Djungelns lag": {
+  "seed": 1972,
+  "mb": 1971,
+  "note": "enregistré en public en 1971, sorti chez Tall en 1972"
+ },
  "Tshala Muana|Mutuashi": {
   "seed": 1988,
   "mb": 2003,
@@ -839,6 +934,11 @@
   "seed": 1997,
   "mb": 1999,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Vicious Rumors|Digital Dictator": {
+  "seed": 1988,
+  "mb": 1987,
+  "note": "février 1988 selon Wikipédia ; enregistré en 1987"
  },
  "Victoria Spivey|Woman Blues!": {
   "seed": 1961,
@@ -854,6 +954,11 @@
   "seed": 2011,
   "mb": 2010,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Wilko Johnson|Ice on the Motorway": {
+  "seed": 1981,
+  "mb": 1980,
+  "note": "disque daté de 1980, sorti en janvier 1981 (45worlds) ; 1981 selon Wikipédia"
  },
  "Youth of Today|Break Down the Walls": {
   "seed": 1986,
@@ -884,100 +989,5 @@
   "seed": 1975,
   "mb": 1977,
   "note": "MusicBrainz n'a que des rééditions"
- },
- "Majid Bekkas|African Gnaoua Blues": {
-  "seed": 2002,
-  "mb": 2001,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "Makiza|Aerolíneas Makiza": {
-  "seed": 1999,
-  "mb": 2003,
-  "note": "sortie 1999 chez Sony (presse chilienne) ; MusicBrainz date une réédition"
- },
- "Monkey Business|Why Be in When You Could Be Out": {
-  "seed": 2001,
-  "mb": 2000,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "Radka Toneff|Fairytales": {
-  "seed": 1982,
-  "mb": 1986,
-  "note": "LP 1982 (Odin), CD 1986 : MusicBrainz date le CD"
- },
- "Raïna Raï|Raïna Raï": {
-  "seed": 1983,
-  "mb": 2000,
-  "note": "1982 ou 1983 selon les sources ; MusicBrainz date une réédition"
- },
- "Träd, Gräs och Stenar|Djungelns lag": {
-  "seed": 1972,
-  "mb": 1971,
-  "note": "enregistré en public en 1971, sorti chez Tall en 1972"
- },
- "Jazz Liberatorz|Clin d'Œil": {
-  "seed": 2008,
-  "mb": 2007,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "DJ Fresh|Escape from Planet Monday": {
-  "seed": 2006,
-  "mb": 2005,
-  "note": "2006 selon Wikipédia (Breakbeat Kaos)"
- },
- "Wilko Johnson|Ice on the Motorway": {
-  "seed": 1981,
-  "mb": 1980,
-  "note": "disque daté de 1980, sorti en janvier 1981 (45worlds) ; 1981 selon Wikipédia"
- },
- "Agust D|Agust D": {
-  "seed": 2016,
-  "mb": 2015,
-  "note": "mixtape sortie en août 2016 : erreur d'un an sur une édition de MusicBrainz"
- },
- "Mỹ Linh|Tóc ngắn": {
-  "seed": 1998,
-  "mb": 2000,
-  "note": "sorti le 4 décembre 1998 selon la presse vietnamienne ; MusicBrainz n'a qu'un CD de 2000"
- },
- "Mauricio Redolés|¿Quién mató a Gaete?": {
-  "seed": 1996,
-  "mb": 2000,
-  "note": "1996 selon la presse chilienne (30 ans fêtés en 2026) ; MusicBrainz n'a qu'une réédition"
- },
- "Amakye Dede|Iron Boy": {
-  "seed": 1998,
-  "mb": 2015,
-  "note": "1998 selon Last.fm, Apple Music et Afrobios ; MusicBrainz n'a que l'édition numérique"
- },
- "Sanctuary|Into the Mirror Black": {
-  "seed": 1990,
-  "mb": 1989,
-  "note": "27 février 1990 selon Metal Kingdom, 1990 selon AllMusic ; 1989 est l'année d'enregistrement"
- },
- "Vicious Rumors|Digital Dictator": {
-  "seed": 1988,
-  "mb": 1987,
-  "note": "février 1988 selon Wikipédia ; enregistré en 1987"
- },
- "Haemorrhage|Emetic Cult": {
-  "seed": 1995,
-  "mb": 1994,
-  "note": "1er mai 1995 selon Spirit of Metal"
- },
- "Deviated Instinct|Guttural Breath": {
-  "seed": 1990,
-  "mb": 1989,
-  "note": "février 1990 selon Spirit of Metal ; enregistré en novembre 1989"
- },
- "Axegrinder|The Rise of the Serpent Men": {
-  "seed": 1989,
-  "mb": 1988,
-  "note": "janvier 1989 selon la presse spécialisée"
- },
- "Pathologist|Grinding Opus of Forensic Medical Problems": {
-  "seed": 1993,
-  "mb": 1999,
-  "note": "1er septembre 1993 selon le Bandcamp du groupe ; MusicBrainz n'a qu'une réédition"
  }
 }

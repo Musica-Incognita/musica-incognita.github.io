@@ -313,9 +313,21 @@
    "Deathcore",
    "Death metal and metalcore: crushing breakdowns, growls and piercing shrieks."
   ],
-  "black-metal": [
-   "Black metal",
-   "Tremolo picking, icy production, corpse paint: from Bathory to Norway."
+  "first-wave-black-metal": [
+   "First wave of black metal",
+   "Before Norway: Venom gave it its name, Bathory and Celtic Frost its sound, South America and Eastern Europe their savagery."
+  ],
+  "norwegian-black-metal": [
+   "Norwegian black metal (second wave)",
+   "Icy tremolo riffs, raw production, corpse paint and forests: the Oslo and Bergen scene that set the codes of the genre."
+  ],
+  "orthodox-dissonant-black-metal": [
+   "Orthodox & dissonant black metal",
+   "A theology of evil, discordant chords and ritual: the new generation from France, Sweden, Poland and Iceland."
+  ],
+  "us-black-metal": [
+   "American black metal (USBM)",
+   "Far from the Norwegian codes: bedroom solitude, the open spaces of the Northwest and New York boldness."
   ],
   "melodic-black-metal": [
    "Melodic black metal",
@@ -2517,6 +2529,7 @@
   "ET": "Ethiopia",
   "FI": "Finland",
   "FJ": "Fiji",
+  "FO": "Faroe Islands",
   "FM": "Micronesia",
   "FR": "France",
   "GA": "Gabon",

@@ -257,7 +257,8 @@ def choose(a, cand, rgs_full):
 # By default, the check of the albums is limited to their artists (MB_SCOPE=all to check everything).
 RISKY_SUBS = set("""
 canterbury-scene italian-progressive-rock zeuhl-french-prog krautrock experimental-rock-avant-rock
-coldwave-darkwave blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal
+coldwave-darkwave blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal first-wave-black-metal norwegian-black-metal
+orthodox-dissonant-black-metal us-black-metal
 midwest-emo math-rock slowcore-sadcore lo-fi-indie-rock electronic-pioneers berlin-school-cosmic-music
 japanese-techno-pop industrial-music ebm-electro-industrial synthwave vaporwave chillwave italo-disco
 microhouse minimal-techno ghetto-house-ghettotech new-beat-belgian-techno early-trance frenchcore-free-party

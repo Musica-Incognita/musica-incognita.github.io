@@ -1,9 +1,9 @@
 {
 "site": {
-"subgenres": 608,
-"artists": 6576,
-"albums": 10197,
-"countries": 190
+"subgenres": 611,
+"artists": 6632,
+"albums": 10302,
+"countries": 191
 },
 "families": {
 "rock": {
@@ -73,7 +73,7 @@
 "post-grunge",
 "2000s-2020s-hard-rock"
 ],
-"artists": 196
+"artists": 209
 },
 "metal": {
 "subs": [
@@ -90,7 +90,10 @@
 "grindcore",
 "goregrind",
 "deathcore",
-"black-metal",
+"first-wave-black-metal",
+"norwegian-black-metal",
+"orthodox-dissonant-black-metal",
+"us-black-metal",
 "melodic-black-metal",
 "hellenic-black-metal",
 "symphonic-black-metal",
@@ -99,7 +102,6 @@
 "atmospheric-black-metal",
 "depressive-black-metal-dsbm",
 "blackgaze-post-black-metal",
-"dungeon-synth",
 "sludge-metal",
 "death-doom-funeral-doom",
 "drone-metal",
@@ -125,7 +127,7 @@
 "avant-garde-metal",
 "christian-metal"
 ],
-"artists": 506
+"artists": 544
 },
 "punk": {
 "subs": [
@@ -165,7 +167,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 363
+"artists": 364
 },
 "house-techno-dance": {
 "subs": [
@@ -222,6 +224,7 @@
 "90s-uk-electronica-rave",
 "ambient-house-techno",
 "psybient-ambient-dub",
+"dungeon-synth",
 "idm",
 "folktronica",
 "trip-hop",
@@ -236,7 +239,7 @@
 "witch-house",
 "2010s-melodic-electronic"
 ],
-"artists": 295
+"artists": 302
 },
 "drum-bass": {
 "subs": [
