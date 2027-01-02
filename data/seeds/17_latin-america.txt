@@ -22,6 +22,26 @@ Diego el Cigala | ES | | Lágrimas negras (2003)
 Los Ángeles Negros | CL | m | Y volveré (1970)
 Lucho Gatica | CL | m | 50 canciones inmortales (2002, compil)
 
+## Balada romántica | balada-romantica | 1965-1995 | Cordes, larmes et grandes voix : la chanson sentimentale hispanophone, de Madrid à Mexico et Buenos Aires.
+@Julio Iglesias
+@Juan Gabriel
+@Rocío Dúrcal
+@Rocío Jurado
+@Los Ángeles Negros
+Raphael | ES | m | Digan lo que digan (1967); Canta... Raphael (1966)
+Armando Manzanero | MX | m | A mi amor… con mi amor (1967); Somos novios… siempre novios (1968)
+Sandro | AR | m | Quiero llenarme de ti (1968); Sandro de América (1969)
+Leonardo Favio | AR | m | Fuiste mía un verano (1968); Hola che (1970)
+Palito Ortega | AR | m | Palito Ortega (1962); Canta boleros en Río (1965)
+Nino Bravo | ES | m | Un beso y una flor (1972); Mi tierra (1972)
+José José | MX | m | Secretos (1983); Si me dejas ahora (1979)
+Camilo Sesto | ES | m | Algo de mí (1971); Amor libre (1975)
+Nelson Ned | BR | m | Tudo passará (1969); Si las flores pudieran hablar (1971)
+José Luis Perales | ES | m | Tiempo de otoño (1979); Entre el agua y el fuego (1982)
+Mocedades | ES | fx | Eres tú (1973); Amor de hombre (1982)
+Isabel Pantoja | ES | f | Marinero de luces (1985)
+Pimpinela | AR | fx | Hermanos (1983); Convivencia (1984)
+
 ## Ranchera & musique régionale mexicaine | ranchera-regional-mexican | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
 @Juan Gabriel : Juan Gabriel en el Palacio de Bellas Artes
 Vicente Fernández | MX | | Mano a Mano – Tangos a la Manera de Vicente Fernández (2014); Un Azteca en el Azteca, Vol. 1 (2016); A Mis 80's (2020)
@@ -222,7 +242,22 @@ Elizeth Cardoso | BR | f | Canção do Amor Demais (1958)
 Baden Powell | BR | m | Tristeza on Guitar (1966)
 João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
 
-## Rock brésilien (Jovem Guarda & BRock) | brazilian-rock | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
+## Jovem Guarda | jovem-guarda | 1959-1970 | Le rock'n'roll et le beat à la brésilienne : guitares électriques, amourettes et télévision du dimanche.
+@Roberto Carlos : Roberto Carlos em Ritmo de Aventura
+@Erasmo Carlos
+Celly Campello | BR | f | Estúpido Cupido (1959); Broto Certinho (1960)
+Wanderléa | BR | f | Wanderléa (1967); Quero Você (1964)
+Renato e Seus Blue Caps | BR | m | Um Embalo com Renato e Seus Blue Caps (1966)
+Os Incríveis | BR | m | Neste Mundo Louco (1967)
+Os Vips | BR | m | Os Vips (1966)
+Leno & Lílian | BR | fx | Leno & Lílian (1966)
+Martinha | BR | f | Eu te amo mesmo assim (1967)
+Jerry Adriani | BR | m | Devo Tudo a Você (1966); Italianissimo (1964)
+Trio Esperança | BR | fx | Nós Somos o Sucesso (1963); A Festa do Bolinha (1966)
+Ronnie Von | BR | m | Ronnie Von (1969); A Máquina Voadora (1970)
+Eduardo Araújo | BR | m | A onda é boogaloo (1969)
+
+## Rock brésilien (BRock) | brazilian-rock | 1965-2005 | De Raul Seixas au BRock des années 80 et à l'indé des années 2000.
 Roberto Carlos | BR | m | Roberto Carlos em Ritmo de Aventura (1967); O Inimitável (1968); Roberto Carlos (1971)
 Erasmo Carlos | BR | m | Carlos, Erasmo... (1971) > Roberto Carlos
 Raul Seixas | BR | m | Krig-ha, Bandolo! (1973); Novo Aeon (1975)
@@ -429,6 +464,25 @@ Kiko Veneno | ES | m | Échate un cantecito (1992)
 Las Grecas | ES | f | Gipsy Rock (1974)
 Los Chichos | ES | m | Ni más ni menos (1974)
 Rocío Márquez | ES | f | Tercer cielo (2022)
+
+## Rumba catalane & flamenco pop | rumba-catalana-flamenco-pop | 1963-2020 | La guitare frappée des Gitans de Barcelone, ses tubes et ses métissages avec la pop et le rock.
+@Las Grecas
+@Los Chichos
+@Ketama
+@Niña Pastori
+@Kiko Veneno
+Peret | ES | m | Peret (1967); Borriquito (1972)
+Bambino | ES | m | Bambino (1967); Soy lo prohibido (1985)
+Los Amaya | ES | m | Los Amaya y su combo gitano (1971)
+Gato Pérez | ES, AR | m | Carabruta (1978); Atalaya (1981)
+Manzanita | ES | m | Poco ruido y mucho duende (1978)
+Gipsy Kings | FR | m | Gipsy Kings (1987); Mosaïque (1989)
+Azúcar Moreno | ES | f | Bandido (1990); Mambo (1991)
+Rosario | ES | f | De ley (1992); Muchas flores (2001)
+Estopa | ES | m | Estopa (1999); Destrangis (2001)
+Ojos de Brujo | ES | fx | Barí (2002); Techarí (2006)
+Los Delinqüentes | ES | m | El sentimiento garrapatero que nos traen las flores (2001); Arquitectura del aire en la calle (2003)
+Muchachito Bombo Infierno | ES | | Vamos que nos vamos (2005); Visto lo visto (2007)
 
 ## Reggaeton & urbano latino | reggaeton-urbano-latino | 2000-2025 | Le dembow portoricain devenu la pop la plus écoutée au monde.
 Daddy Yankee | PR | | Barrio fino (2004)

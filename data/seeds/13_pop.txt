@@ -48,6 +48,23 @@ Brenda Lee | US | f | Brenda Lee (1960)
 Nancy Sinatra | US | f | * solo
 Phil Spector | US | | * solo
 
+## Brill Building & idoles 60s | brill-building | 1958-1968 | Un immeuble de Broadway, des auteurs à la chaîne et des idoles bien peignées : la pop américaine juste avant les Beatles.
+@Burt Bacharach
+@The Drifters
+@Lesley Gore
+Neil Sedaka | US | m | Neil Sedaka (1959); Circulate (1961)
+Connie Francis | US | f | Who's Sorry Now (1958); The Exciting Connie Francis (1959)
+Paul Anka | CA, US | m | Paul Anka (1958); My Heart Sings (1959)
+Bobby Darin | US | m | That's All (1959); This Is Darin (1959)
+Dion | US | m | Runaround Sue (1961); Lovers Who Wander (1962)
+Ben E. King | US | m | Spanish Harlem (1961); Don't Play That Song! (1962)
+Gene Pitney | US | m | Only Love Can Break a Heart (1962); Blue Gene (1963)
+Bobby Vee | US | m | Bobby Vee (1961); Take Good Care of My Baby (1962)
+Del Shannon | US | m | Little Town Flirt (1963); The Further Adventures of Charles Westover (1968)
+Little Eva | US | f | Llllloco-Motion (1962)
+Ellie Greenwich | US | f | Composes, Produces and Sings (1968); Let It Be Written, Let It Be Sung (1973)
+Barry Mann | US | m | Who Put the Bomp (1961); Lay It All Out (1971)
+
 ## Bubblegum & teen pop | bubblegum-teen-pop | 1968-2000 | La pop calibrée pour les adolescents, des studios de 1968 aux boys bands de l'an 2000.
 @*NSYNC
 @Backstreet Boys
@@ -57,6 +74,22 @@ Bay City Rollers | GB | m | Rollin' (1974)
 New Kids on the Block | US | m | Hangin' Tough (1988)
 Hanson | US | m | Middle of Nowhere (1997)
 Spice Girls | GB | f | Spice (1996)
+
+## Boys bands | boy-bands | 1984-2025 | Quatre ou cinq garçons, des chorégraphies et des harmonies : de New Edition à One Direction.
+@New Kids on the Block
+@Take That
+@Backstreet Boys
+@*NSYNC
+@One Direction
+New Edition | US | m | Candy Girl (1983); Heart Break (1988)
+Boyzone | IE | m | Said and Done (1995); Where We Belong (1998)
+East 17 | GB | m | Walthamstow (1993); Steam (1994)
+98 Degrees | US | m | 98° and Rising (1998); Revelation (2000)
+Westlife | IE | m | Westlife (1999); Coast to Coast (2000)
+Five | GB | m | Five (1998); Invincible (1999)
+Blue | GB | m | All Rise (2001); One Love (2002)
+Jonas Brothers | US | m | A Little Bit Longer (2008); Happiness Begins (2019)
+Big Time Rush | US | m | BTR (2010); Elevate (2011)
 
 ## Baroque pop & sunshine pop | baroque-pop-sunshine-pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
 The Beach Boys | US | m | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970); Surfer Girl (1963)
@@ -151,6 +184,22 @@ Terence Trent D'Arby | US | m | Introducing the Hardline According to Terence Tr
 Scandal | US | fx | Warrior (1984)
 The Power Station | GB, US | m | The Power Station (1985) [groupe] > Duran Duran, Chic
 
+## Europop | europop | 1972-2005 | Refrains en anglais simple, mélodies sucrées et production brillante : la pop continentale, de Stockholm à Munich.
+@ABBA
+@Ace of Base
+@Dschinghis Khan
+Boney M. | DE | fx | Take the Heat Off Me (1976); Nightflight to Venus (1978)
+Brotherhood of Man | GB | fx | Love and Kisses From Brotherhood of Man (1975); United We Stand (1970)
+Baccara | ES | f | Baccara (1977); Light My Fire (1978)
+Arabesque | DE | f | Friday Night (1978); City Cats (1979)
+Modern Talking | DE | m | The 1st Album (1985); Ready for Romance (1986)
+Sandra | DE | f | The Long Play (1985); Into a Secret Land (1988)
+C.C. Catch | NL, DE | f | Catch the Catch (1986); Like a Hurricane (1987)
+Bad Boys Blue | DE | m | Love Is No Crime (1987); My Blue World (1988)
+Roxette | SE | fx | Look Sharp! (1988); Joyride (1991); Crash! Boom! Bang! (1994)
+Army of Lovers | SE | fx | Massive Luxury Overdose (1991); The Gods of Earth and Heaven (1993)
+A*Teens | SE | fx | The ABBA Generation (1999); Teen Spirit (2001)
+
 ## Eurobeat & hit factory | eurobeat-the-hit-factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
 @Kylie Minogue : Kylie
 Dead or Alive | GB | m | Youthquake (1985)
@@ -244,6 +293,21 @@ White Sun | US | fx | White Sun II (2016); Mystic Mirror (2022)
 Carla Patullo | US | f | So She Howls (2023)
 Iasos | US, GR | | * solo
 Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
+
+## Classical crossover | classical-crossover | 1995-2020 | Voix d'opéra et violons sur des chansons grand public : le classique au format des charts.
+@Andrea Bocelli
+@2Cellos
+Sarah Brightman | GB | f | Time to Say Goodbye (1997); Eden (1998); La Luna (2000)
+Josh Groban | US | m | Josh Groban (2001); Closer (2003)
+Il Divo | GB | m | Il Divo (2004); Ancora (2005)
+Il Volo | IT | m | Il volo (2010); Sanremo grande amore (2015)
+Charlotte Church | GB | f | Voice of an Angel (1998); Tissues and Issues (2005)
+Katherine Jenkins | GB | f | Second Nature (2004); Living a Dream (2005)
+Russell Watson | GB | m | The Voice (2000); Encore (2001)
+Hayley Westenra | NZ | f | Pure (2003); Odyssey (2005)
+Emma Shapplin | FR | f | Carmine Meo (1997); Etterna (2002)
+Vanessa-Mae | GB, SG | f | The Violin Player (1995); Storm (1997)
+Bond | GB, AU | f | Born (2000); Shine (2002)
 
 ## Pop 90s | 90s-pop | 1990-1999 | Grandes voix, reines de la pop, girl groups et boys bands : la pop de la décennie du CD.
 @Madonna : Ray of Light
@@ -453,10 +517,7 @@ Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gl
 One Direction | GB | m | * groupe
 The 1975 | GB | m | * groupe
 Miley Cyrus | US | f | * solo
-Troye Sivan | AU, ZA | | Bloom (2018); Something to Give Each Other (2023)
 Kesha | US | f | Animal (2010); Rainbow (2017)
-Sky Ferreira | US | f | * solo
-Marina | GB, GR | f | * solo
 Lizzo | US | f | Cuz I Love You (2019); Special (2022)
 Clean Bandit | GB | | * groupe
 Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
@@ -464,6 +525,26 @@ King Princess | US | nb | Cheap Queen (2019); Hold On Baby (2022); Girl Violence
 Hayley Kiyoko | US | f | Expectations (2018)
 LSD | US, GB, AU | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Major Lazer
 Ira Losco | MT | f | No Sinner No Saint (2018)
+
+## Alt-pop | alt-pop | 2011-2025 | Le format de la pop, l'humeur de l'indé : voix feutrées, productions sombres et refrains en demi-teinte.
+@Lana Del Rey
+@Lorde
+@Billie Eilish
+@Halsey
+Troye Sivan | AU, ZA | | Bloom (2018); Something to Give Each Other (2023)
+Sky Ferreira | US | f | * solo
+Marina | GB, GR | f | * solo
+Twenty One Pilots | US | m | Blurryface (2015); Trench (2018); Vessel (2012)
+Imagine Dragons | US | m | Night Visions (2012); Evolve (2017)
+Bastille | GB | m | Bad Blood (2012); Wild World (2016)
+The Neighbourhood | US | m | I Love You. (2013); Wiped Out! (2015)
+Glass Animals | GB | m | How to Be a Human Being (2016); Dreamland (2020)
+Melanie Martinez | US | | Cry Baby (2015); K-12 (2019)
+Banks | US | f | Goddess (2014); The Altar (2016)
+Tove Lo | SE | f | Queen of the Clouds (2014); Lady Wood (2016)
+Broods | NZ | fx | Evergreen (2014); Conscious (2016)
+Aurora | NO | f | All My Demons Greeting Me as a Friend (2016); The Gods We Can Touch (2022)
+Conan Gray | US | m | Kid Krow (2020); Superache (2022)
 
 ## Pop 2020s | 2020s-pop | 2020-2025 | Dua Lipa, Olivia Rodrigo, Charli XCX : retour du disco, confessions et pop de club.
 @Taylor Swift : Folklore

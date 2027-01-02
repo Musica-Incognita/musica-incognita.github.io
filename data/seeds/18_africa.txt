@@ -43,6 +43,19 @@ Simi | NG | f | Omo Charlie Champagne Vol. 1 (2019)
 Black Sherif | GH | | The Villain I Never Was (2022)
 Amaarae | GH, US | f | The Angel You Don't Know (2020); Fountain Baby (2023)
 
+## Alté | alte | 2014-2025 | La scène alternative de Lagos : afrobeats, R&B et rap ralentis, allure libre et production aérienne.
+@Tems
+@Amaarae
+Show Dem Camp | NG | m | The Palmwine Express (2019); Palmwine Music 2 (2018)
+Odunsi (The Engine) | NG | m | rare. (2018); Everything You Heard Is True (2020)
+Cruel Santino | NG | m | Mandy & the Jungle (2019); Subaru Boys: Final Heaven (2022)
+Lady Donli | NG | f | Enjoy Your Life (2019)
+Boj | NG | m | Gbagada Express (2022); Magic (2017)
+Tay Iwar | NG | m | Renascentia (2016); Passport (2014)
+Nonso Amadi | NG | m | When It Blooms (2023); Free (2019, EP)
+WurlD | NG | m | I Love Girls with Trobul (2019); Afrosoul (2020)
+Aṣa | NG, FR | f | Aṣa (2007); Beautiful Imperfection (2010)
+
 ## Zamrock & afro-rock 70s | zamrock-afro-rock | 1971-1981 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
 @Osibisa
 Blo | NG | m | Chapter One (1973)
@@ -202,6 +215,20 @@ Yvonne Chaka Chaka | ZA | f | I'm in Love with a DJ (1986)
 Thandiswa Mazwai | ZA | f | Zabalaza (2004)
 Morena Leraba | LS | m | Fela sa Ha Mojela (2023)
 Elemotho | NA | | Beautiful World (2017)
+
+## Bubblegum sud-africain | township-bubblegum | 1982-1994 | La pop des townships dans les dernières années de l'apartheid : synthés, chœurs et messages à double sens.
+@Brenda Fassie : Too Late for Mama
+@Yvonne Chaka Chaka
+Harari | ZA | m | Flying Out (1981); Heatwave (1980)
+Steve Kekana | ZA | m | Raising My Family (1981); Alone in the Desert (1983)
+Brenda & the Big Dudes | ZA | fx | Weekend Special (1986); Let's Stick Together (1984)
+Dan Nkosi | ZA | | Uyakuni Maria (1986)
+Kamazu | ZA | m | The African Man (1986); Indaba Kabani (1991)
+Splash | ZA | fx | Peacock (1986); Khoma Khoma (1992)
+Stimela | ZA | m | The Unfinished Story (1987); Khululani (1992)
+Sipho Mabuse | ZA | m | Sipho Mabuse (1987); Chant of the Marching (1989)
+Chicco | ZA | m | Soldier Without a Gun (1989); Thina Sizwe Esimnyama (1990)
+Mango Groove | ZA | fx | Mango Groove (1989); Hometalk (1990)
 
 ## Kwaito | kwaito | 1994-2006 | La house ralentie des townships après l'apartheid : basses lourdes, chœurs et slogans en langues du pays.
 Boom Shaka | ZA | fx | It's Our Game (No Need to Claim) (1996)

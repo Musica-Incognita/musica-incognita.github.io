@@ -2854,6 +2854,21 @@
 },
 "year": 1969
 },
+"lady-donli": {
+"cc": [
+"NG"
+],
+"human": true,
+"q": "Q52345352",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lady Donli",
+"fr": "Lady Donli"
+},
+"year": 1996
+},
 "le-thu": {
 "cc": [
 "VN"
@@ -3377,6 +3392,20 @@
 "fr": "Mk.gee"
 },
 "year": 1996
+},
+"modern-talking": {
+"cc": [
+"DE"
+],
+"human": false,
+"q": "Q27417",
+"sex": [],
+"wiki": {
+"en": "Modern Talking",
+"es": "Modern Talking",
+"fr": "Modern Talking"
+},
+"year": 1983
 },
 "mohsen-namjoo": {
 "cc": [
@@ -4225,6 +4254,22 @@
 "en": "SambaSunda"
 },
 "year": null
+},
+"sandra": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q76901",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sandra (singer)",
+"es": "Sandra (cantante)",
+"fr": "Sandra (chanteuse)"
+},
+"year": 1962
 },
 "sanullim": {
 "cc": [

@@ -59,6 +59,33 @@ GenBrah | BG | | Balkancore Arsenal (2026, EP); Balkanstyle (2026, EP) [solo]
 Lenhart Tapes | RS | m | Dens (2023); Duets (2021)
 Karpov not Kasparov | RO | | Soundtrack for a Game of Chess (2015); Elisabeta (2020) [groupe]
 
+## Turbo-folk & pop-folk yougoslave | turbo-folk | 1982-2025 | Chant orné des Balkans, accordéon et boîtes à rythmes : des kafanas aux stades de Belgrade.
+Šaban Šaulić | RS | m | Dođi da ostarimo zajedno (1978); Kralj boema veruje u ljubav (1987)
+Lepa Brena | RS, BA | f | Mile voli disko (1982); Hajde da se volimo (1987)
+Halid Bešlić | BA | m | Zbogom noći, zbogom zore (1985); Prvi poljubac (2003)
+Mile Kitić | RS, BA | m | Osvetnik (1989); Plava ciganka (2001)
+Vesna Zmijanac | RS | f | Istina (1988); Dođi što pre (1986)
+Dragana Mirković | RS | f | Spasi me samoće (1986); Pomisli želju (1990)
+Ceca | RS | f | Emotivna luda (1996); Maskarada (1997); Idealno loša (2006)
+Severina | HR | f | Djevojka sa sela (1998); Zdravo Marijo (2008)
+Aca Lukas | RS | m | Ponos & laž (1995); Lična karta (1998)
+Jelena Karleuša | RS | f | Revolution (2008); Diva (2012)
+Seka Aleksić | RS, BA | f | Balkan (2003); Kraljica (2007)
+
+## Chalga & manele | chalga-manele | 1990-2025 | Pop-folk bulgare et roumaine : mélismes orientaux, musique rom, synthés et clubs.
+Adrian Minune | RO | m | Băieții de aur (1997); Eu sunt mare gagicar (2000)
+Nicolae Guță | RO | m | M-am născut învingător (2005)
+Costi Ioniță | RO | m | La marele fix (2000)
+Slavi Trifonov | BG | m | Edno ferari s tsvyat cherven (1997); Spomeni (1999)
+Gloria | BG | f | Ilyuziya (2001); 12 diamanta (2000)
+Kamelia | BG | f | Zlatna ribka (1999); Ogan momiche (1998)
+Desislava | BG | f | Ezi-tura (2000); Misteriya (2002)
+Azis | BG | m | Na golo (2003); Kralyat (2004)
+Ivana | BG | f | Bez granitsi (2003); 100 patrona (2000)
+Anelia | BG | f | Pogledni me v ochite (2002); Ne poglezhday nazad (2004)
+Preslava | BG | f | Dyavolsko zhelanie (2005); Ne sam angel (2007)
+Florin Salam | RO | m | Nebunia lui Salam (2015)
+
 ## Rébétiko & laïko | rebetiko-laiko | 1930-1985 | Le blues des ports grecs au bouzouki, des fumeries du Pirée aux grandes voix populaires des années 50-70.
 Markos Vamvakaris | GR | | Bouzouki Pioneer 1932-1940 (1998, compil)
 Stelios Kazantzidis | GR | m | Stin ypogeia mou ti zoi (1975)
@@ -240,6 +267,16 @@ Kayah | PL | f | Kamień (1995); Kayah i Bregović (1999) > Goran Bregović
 Mela Koteluk | PL | f | Spadochron (2012)
 Dawid Podsiadło | PL | m | Małomiasteczkowy (2018)
 
+## Disco polo | disco-polo | 1986-2025 | Synthés bon marché et refrains de mariage : la danse populaire de la Pologne d'après 1989.
+Top One | PL | m | No Disco No. 1 (1990)
+Atlantis | PL | | Hej dziewczyno! (1991); Noce i dnie (1993)
+Bayer Full | PL | m | Od wesela do wesela – serduszka dwa (1996)
+Shazza | PL | f | Noc róży (1996)
+Classic | PL | m | Jolka Jolka (1996); Warto żyć (1997)
+Boys | PL | m | Łobuz & drań (1996); O.K. (1997)
+Weekend | PL | m | Ona tańczy dla mnie (2012)
+Piękni i Młodzi | PL | fx | Niewiara (2014)
+
 ## Folk & néo-folk ukrainiens | ukrainian-folk-neofolk | 1975-2025 | Les voix traditionnelles et leurs réinventions : polyphonies de DakhaBrakha, électro-folk d'ONUKA et de Go_A.
 DakhaBrakha | UA | fx | Light (2010)
 Go_A | UA | fx | Idy na zvuk (2021)
@@ -285,6 +322,23 @@ Zhanna Bichevskaya | RU | f | Poyot Zhanna Bichevskaya (1974)
 Arkady Severny | RU | m | Fartovyy yad (1974)
 Venya D'rkin | RU, UA | m | Kryshkin dom (1996)
 Mikhail Krug | RU | m | Zhigan-limon (1994)
+
+## Estrada soviétique | soviet-estrada | 1935-1991 | La variété officielle de l'URSS : grands orchestres, voix formées au conservatoire et vedettes de la télévision.
+@Sofia Rotaru
+Leonid Utyosov | RU | m | Gop so smykom (1995, compil)
+Klavdiya Shulzhenko | RU | f | Pesni proshlykh let (1976)
+Mark Bernes | RU | m | Poyot Mark Bernes (1968)
+Maya Kristalinskaya | RU | f | Mayya Kristalinskaya (1965)
+Edita Piekha | RU | f | Ansambl «Druzhba» i Edita Pyekha (1966); Edita Pyekha (1964)
+Iosif Kobzon | RU | m | Poyot Iosif Kobzon (1966); Tango, tango, tango (1981)
+Eduard Khil | RU | m | Pesni Andreya Petrova (1968); Poyot Eduard Khil (1973)
+Muslim Magomayev | AZ | m | Muslim Magomayev (1970)
+Pesniary | BY | m | Pesniary (1971); Pesniary II (1974); Guslyar (1979)
+Samotsvety | RU | fx | Samotsvety (1973); U nas, molodykh (1974)
+Lev Leshchenko | RU | m | Prityazhenie zemli (1979); Lev Leshchenko (1974)
+Valentina Tolkunova | RU | f | Razgovor s zhenshchinoy (1985); Valentina Tolkunova (1974)
+Alla Pugacheva | RU | f | Zerkalo dushi (1977); Podnimis nad suyetoy (1980); Kak trevozhen etot put (1982)
+Valery Leontiev | RU | m | Dialog (1984); Barkhatny sezon (1986)
 
 ## Rock soviétique des années 80 | 80s-soviet-rock | 1980-1992 | Le rock des appartements de Léningrad, le punk sibérien et les groupes de la perestroïka : Kino, Akvarium, Grazhdanskaya Oborona.
 Akvarium | RU | m | Radio Africa (1983)

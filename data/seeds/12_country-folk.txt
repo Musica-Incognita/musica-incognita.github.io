@@ -158,6 +158,20 @@ Keith Urban | AU | | * solo
 Kenny Chesney | US | | * solo
 Brandy Clark | US | f | * solo
 
+## Bro-country | bro-country | 2005-2025 | Pick-ups, bière et guitares de hard rock : la country de Nashville des années 2010, nourrie de pop et de rap.
+Jason Aldean | US | m | My Kinda Party (2010); Night Train (2012)
+Luke Bryan | US | m | Crash My Party (2013); Tailgates & Tanlines (2011)
+Blake Shelton | US | m | Red River Blue (2011); Based on a True Story… (2013)
+Brantley Gilbert | US | m | Halfway to Heaven (2010); Just as I Am (2014)
+Lee Brice | US | m | Hard 2 Love (2012); I Don't Dance (2014)
+Florida Georgia Line | US | m | Here's to the Good Times (2012); Anything Goes (2014)
+Thomas Rhett | US | m | Tangled Up (2015); Life Changes (2017)
+Cole Swindell | US | m | Cole Swindell (2014); You Should Be Here (2016)
+Sam Hunt | US | m | Montevallo (2014); Southside (2020)
+Kane Brown | US | m | Kane Brown (2016); Experiment (2018)
+Luke Combs | US | m | This One's for You (2017); What You See Is What You Get (2019)
+Morgan Wallen | US | m | Dangerous: The Double Album (2021); One Thing at a Time (2023)
+
 ## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
 Gram Parsons | US | | Grievous Angel (1974); GP (1973)
 The Flying Burrito Brothers | US | m | The Gilded Palace of Sin (1969)
@@ -384,6 +398,20 @@ Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
 Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
+
+## Stomp & holler | stomp-holler | 2007-2020 | Banjos, grosse caisse au pied et « hey ! » repris en chœur : le folk des années 2010 passé aux stades.
+@Mumford & Sons
+The Avett Brothers | US | m | I and Love and You (2009); Emotionalism (2007)
+Noah and the Whale | GB | fx | Peaceful, the World Lays Me Down (2008); The First Days of Spring (2009)
+Edward Sharpe & the Magnetic Zeros | US | fx | Up From Below (2009); Here (2012)
+The Head and the Heart | US | fx | The Head and the Heart (2010); Let's Be Still (2013)
+The Civil Wars | US | fx | Barton Hollow (2011); The Civil Wars (2013)
+The Lumineers | US | fx | The Lumineers (2012); Cleopatra (2016)
+Of Monsters and Men | IS | fx | My Head Is an Animal (2011); Beneath the Skin (2015)
+Shovels & Rope | US | fx | O' Be Joyful (2012); Swimmin' Time (2014)
+Lord Huron | US | m | Lonesome Dreams (2012); Strange Trails (2015)
+Vance Joy | AU | m | Dream Your Life Away (2014); Nation of Two (2018)
+Hozier | IE | m | Hozier (2014); Unreal Unearth (2023)
 
 ## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom

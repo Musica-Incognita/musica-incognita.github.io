@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 611,
-"artists": 6632,
-"albums": 10302,
+"subgenres": 632,
+"artists": 6865,
+"albums": 10716,
 "countries": 191
 },
 "families": {
@@ -412,6 +412,7 @@
 "outlaw-country",
 "texas-country-red-dirt",
 "country-pop-modern-country",
+"bro-country",
 "alt-country-americana",
 "american-folk-revival",
 "sea-shanties",
@@ -427,9 +428,10 @@
 "anti-folk",
 "freak-folk-new-weird-america",
 "indie-folk",
+"stomp-holler",
 "chamber-folk"
 ],
-"artists": 323
+"artists": 346
 },
 "pop": {
 "subs": [
@@ -437,18 +439,22 @@
 "easy-listening-lounge",
 "musicals-cabaret",
 "girl-groups",
+"brill-building",
 "bubblegum-teen-pop",
+"boy-bands",
 "baroque-pop-sunshine-pop",
 "psychedelic-pop",
 "soft-rock-yacht-rock",
 "piano-rock",
 "adult-contemporary",
 "80s-pop",
+"europop",
 "eurobeat-the-hit-factory",
 "synth-pop",
 "sophisti-pop",
 "art-pop",
 "new-age-celtic-music",
+"classical-crossover",
 "90s-pop",
 "80s-singer-songwriters",
 "90s-singer-songwriters",
@@ -463,26 +469,30 @@
 "bedroom-pop",
 "2000s-pop",
 "2010s-pop",
+"alt-pop",
 "2020s-pop",
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 414
+"artists": 473
 },
 "asian-pop": {
 "subs": [
 "kayokyoku",
+"idol-kayo",
 "japanese-folk",
 "60s-70s-japanese-new-rock",
 "1975-1988-japanese-rock",
 "city-pop",
 "japanese-techno-pop",
 "j-pop-idols",
+"yakousei-vocaloid",
 "shibuya-kei",
 "90s-2000s-j-rock",
 "japanese-indie",
 "japanese-noise-underground",
 "korean-folk",
+"trot",
 "korean-rock",
 "korean-pop-ballads",
 "korean-indie-rock",
@@ -499,10 +509,12 @@
 "thai-song-songs-for-life",
 "80s-2000s-thai-pop-rock",
 "thai-indie",
+"opm",
+"cambodian-pop",
 "v-pop",
 "vietnamese-rock-indie"
 ],
-"artists": 345
+"artists": 403
 },
 "french-chanson-pop": {
 "subs": [
@@ -539,6 +551,7 @@
 "subs": [
 "tango",
 "bolero",
+"balada-romantica",
 "ranchera-regional-mexican",
 "tejano-tex-mex",
 "cuban-music-son-mambo-timba",
@@ -553,6 +566,7 @@
 "choro",
 "samba",
 "bossa-nova",
+"jovem-guarda",
 "brazilian-rock",
 "tropicalia",
 "70s-mpb",
@@ -569,15 +583,17 @@
 "chilean-indie-pop",
 "latin-chicano-rock",
 "flamenco-nuevo-flamenco",
+"rumba-catalana-flamenco-pop",
 "reggaeton-urbano-latino"
 ],
-"artists": 374
+"artists": 413
 },
 "africa": {
 "subs": [
 "highlife-juju",
 "afrobeat",
 "afrobeats",
+"alte",
 "zamrock-afro-rock",
 "mande-malian-music",
 "senegalese-music-mbalax-more",
@@ -591,12 +607,13 @@
 "singeli",
 "chimurenga-jit",
 "south-african-music",
+"township-bubblegum",
 "kwaito",
 "gqom",
 "afro-house",
 "amapiano"
 ],
-"artists": 200
+"artists": 219
 },
 "middle-east-maghreb-asia": {
 "subs": [
@@ -680,6 +697,8 @@
 "eastern-european-traditions",
 "ex-yugoslav-rock-pop",
 "balkan-electronic-balkancore",
+"turbo-folk",
+"chalga-manele",
 "rebetiko-laiko",
 "entekhno",
 "greek-rock",
@@ -697,16 +716,18 @@
 "polish-big-beat-prog",
 "80s-polish-rock",
 "polish-rock-pop-since-1990",
+"disco-polo",
 "ukrainian-folk-neofolk",
 "ukrainian-rock",
 "ukrainian-pop",
 "russian-bards-chanson",
+"soviet-estrada",
 "80s-soviet-rock",
 "russian-rock-since-1990",
 "90s-2000s-russian-pop",
 "russian-indie-electronic"
 ],
-"artists": 265
+"artists": 310
 },
 "experimental-soundtracks": {
 "subs": [

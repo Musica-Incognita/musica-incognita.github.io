@@ -1421,6 +1421,10 @@
    "Country pop & modern country",
    "The mainstream side: stadiums, pop crossovers, huge sales."
   ],
+  "bro-country": [
+   "Bro-country",
+   "Pickup trucks, beer and hard rock guitars: the Nashville country of the 2010s, fed on pop and rap."
+  ],
   "alt-country-americana": [
    "Alt-country & americana",
    "Country revisited by indie rock and songwriting: Gram Parsons, No Depression…"
@@ -1481,6 +1485,10 @@
    "Indie folk",
    "Intimate folk, harmonies and isolated cabins."
   ],
+  "stomp-holler": [
+   "Stomp & holler",
+   "Banjos, a stomped bass drum and shouted “hey!”s: the folk of the 2010s taken to arenas."
+  ],
   "chamber-folk": [
    "Chamber folk",
    "Intimate folk enriched with strings, harp and piano."
@@ -1501,9 +1509,17 @@
    "Girl groups & 60s pop",
    "Wall of Sound, the Brill Building and the first female vocal groups."
   ],
+  "brill-building": [
+   "Brill Building & 60s idols",
+   "A Broadway office block, songwriters on a production line and well-groomed idols: American pop just before the Beatles."
+  ],
   "bubblegum-teen-pop": [
    "Bubblegum & teen pop",
    "Pop tailored for teenagers, from the studios of 1968 to the boy bands of 2000."
+  ],
+  "boy-bands": [
+   "Boy bands",
+   "Four or five boys, dance routines and harmonies: from New Edition to One Direction."
   ],
   "baroque-pop-sunshine-pop": [
    "Baroque pop & sunshine pop",
@@ -1529,6 +1545,10 @@
    "80s pop",
    "The superstars of the MTV era."
   ],
+  "europop": [
+   "Europop",
+   "Choruses in plain English, sugary melodies and a glossy production: continental pop, from Stockholm to Munich."
+  ],
   "eurobeat-the-hit-factory": [
    "Eurobeat & the hit factory",
    "Tailored dance-pop, synths and bouncing basslines: the Stock Aitken Waterman hit machine and its neighbours."
@@ -1548,6 +1568,10 @@
   "new-age-celtic-music": [
    "New age & Celtic music",
    "Pads, harps, ethereal choirs: Enya, Mike Oldfield and mainstream ambient."
+  ],
+  "classical-crossover": [
+   "Classical crossover",
+   "Operatic voices and violins on songs for a wide audience: classical music in chart format."
   ],
   "90s-pop": [
    "90s pop",
@@ -1605,6 +1629,10 @@
    "2010s pop",
    "Rihanna, Adele, Taylor Swift, Lorde: pop in the streaming era and its great women songwriters."
   ],
+  "alt-pop": [
+   "Alt-pop",
+   "Pop's format, indie's mood: hushed voices, dark productions and understated choruses."
+  ],
   "2020s-pop": [
    "2020s pop",
    "Dua Lipa, Olivia Rodrigo, Charli XCX: the return of disco, confessions and club pop."
@@ -1620,6 +1648,10 @@
   "kayokyoku": [
    "Kayōkyoku",
    "Japanese popular song before J-pop: idols, orchestrated ballads and singer-songwriters."
+  ],
+  "idol-kayo": [
+   "Idol kayō",
+   "The idols of Japanese television: cheerful songs, orchestras then synths, before the word J-pop existed."
   ],
   "japanese-folk": [
    "Japanese folk",
@@ -1645,6 +1677,10 @@
    "J-pop & idols",
    "Mainstream Japanese pop: 80s idols, 90s R&B divas, electro-pop and internet pop."
   ],
+  "yakousei-vocaloid": [
+   "Yakousei & Vocaloid",
+   "Born among the Vocaloid producers of Nico Nico Douga, a nocturnal pop of quick melodies and anxious lyrics."
+  ],
   "shibuya-kei": [
    "Shibuya-kei",
    "Cosmopolitan Tokyo pop: samples, bossa, yé-yé, easy listening and cut-up."
@@ -1664,6 +1700,10 @@
   "korean-folk": [
    "Korean folk",
    "The protest folk of Kim Min-ki and Yang Hee-eun, then the activist songs and intimate folk of the 80s and 90s."
+  ],
+  "trot": [
+   "Trot",
+   "Korean popular song with a two-beat rhythm and quivering voices, brought back to the fore by television."
   ],
   "korean-rock": [
    "Korean rock & blues",
@@ -1728,6 +1768,14 @@
   "thai-indie": [
    "Thai indie",
    "Bangkok's independent pop: the retro synths of Polycat, the softness of Phum Viphurit and the guitars of Yellow Fang."
+  ],
+  "opm": [
+   "Filipino pop & rock (OPM)",
+   "Original Pilipino Music: from the Manila sound of the 70s to ballads, 90s rock and P-pop."
+  ],
+  "cambodian-pop": [
+   "Cambodian pop & rock",
+   "Phnom Penh's golden age of Khmer romance, surf and garage, broken by the Khmer Rouge, and its heirs."
   ],
   "v-pop": [
    "V-pop",
@@ -1829,6 +1877,10 @@
    "Bolero",
    "The Latin American love song: guitar trios, velvet voices, from Mexico City to Havana."
   ],
+  "balada-romantica": [
+   "Balada romántica",
+   "Strings, tears and big voices: Spanish-language sentimental song, from Madrid to Mexico City and Buenos Aires."
+  ],
   "ranchera-regional-mexican": [
    "Ranchera & regional Mexican music",
    "Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
@@ -1885,9 +1937,13 @@
    "Bossa nova",
    "Slowed-down samba and jazz: whispers, syncopated guitar, refined harmony."
   ],
+  "jovem-guarda": [
+   "Jovem Guarda",
+   "Rock'n'roll and beat the Brazilian way: electric guitars, teenage romance and Sunday television."
+  ],
   "brazilian-rock": [
-   "Brazilian rock (Jovem Guarda & BRock)",
-   "From the yé-yé rock of the Jovem Guarda to 80s BRock and 2000s indie."
+   "Brazilian rock (BRock)",
+   "From Raul Seixas to 80s BRock and 2000s indie."
   ],
   "tropicalia": [
    "Tropicália",
@@ -1949,6 +2005,10 @@
    "Flamenco & nuevo flamenco",
    "Cante jondo, virtuoso guitar and modern fusions."
   ],
+  "rumba-catalana-flamenco-pop": [
+   "Catalan rumba & flamenco pop",
+   "The slapped guitar of Barcelona's Gitanos, its hits and its blends with pop and rock."
+  ],
   "reggaeton-urbano-latino": [
    "Reggaeton & urbano latino",
    "Puerto Rican dembow turned into the world's most-streamed pop."
@@ -1964,6 +2024,10 @@
   "afrobeats": [
    "Afrobeats",
    "Nigerian and Ghanaian pop turned global phenomenon."
+  ],
+  "alte": [
+   "Alté",
+   "Lagos's alternative scene: slowed-down afrobeats, R&B and rap, a free attitude and airy production."
   ],
   "zamrock-afro-rock": [
    "Zamrock & 70s Afro-rock",
@@ -2016,6 +2080,10 @@
   "south-african-music": [
    "South African music (mbaqanga, jazz, pop)",
    "Township jazz, mbaqanga and legendary voices."
+  ],
+  "township-bubblegum": [
+   "Township bubblegum",
+   "The pop of the townships in the last years of apartheid: synths, backing choirs and double meanings."
   ],
   "kwaito": [
    "Kwaito",
@@ -2313,6 +2381,14 @@
    "Balkan electronic & balkancore",
    "Chalga, turbo-folk, manele and brass bands taken to the club: from the Bucovina Club nights of the 2000s to the balkancore of Sofia and Belgrade."
   ],
+  "turbo-folk": [
+   "Turbo-folk & Yugoslav pop-folk",
+   "Ornate Balkan singing, accordion and drum machines: from the kafanas to the stadiums of Belgrade."
+  ],
+  "chalga-manele": [
+   "Chalga & manele",
+   "Bulgarian and Romanian pop-folk: oriental melismas, Romani music, synths and clubs."
+  ],
   "rebetiko-laiko": [
    "Rebetiko & laiko",
    "The bouzouki blues of Greek ports, from the hashish dens of Piraeus to the great popular voices of the 50s to 70s."
@@ -2381,6 +2457,10 @@
    "Polish rock & pop since 1990",
    "The alternative rock of Hey and Myslovitz, then the artful pop of Brodka and Dawid Podsiadło."
   ],
+  "disco-polo": [
+   "Disco polo",
+   "Cheap synths and wedding choruses: the popular dance music of post-1989 Poland."
+  ],
   "ukrainian-folk-neofolk": [
    "Ukrainian folk & neo-folk",
    "Traditional voices and their reinventions: the polyphony of DakhaBrakha, the electro-folk of ONUKA and Go_A."
@@ -2396,6 +2476,10 @@
   "russian-bards-chanson": [
    "Russian bards & chanson",
    "Poets with guitars whose songs circulated on home-made tapes, from Vysotsky to Okudzhava, and the songs of the underworld."
+  ],
+  "soviet-estrada": [
+   "Soviet estrada",
+   "The USSR's official variety music: big orchestras, conservatory-trained voices and television stars."
   ],
   "80s-soviet-rock": [
    "80s Soviet rock",

@@ -255,6 +255,11 @@
   "mb": 1971,
   "note": "MusicBrainz n'a que des rééditions"
  },
+ "East 17|Walthamstow": {
+  "seed": 1993,
+  "mb": 1992,
+  "note": "1993 selon Wikipédia ; date de réédition ou d'un autre pays sur MusicBrainz"
+ },
  "Ebba Grön|Kärlek & uppror": {
   "seed": 1980,
   "mb": 1981,
@@ -380,6 +385,11 @@
   "mb": 1973,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
+ "Hayley Westenra|Pure": {
+  "seed": 2003,
+  "mb": 2002,
+  "note": "2003 selon Wikipédia ; date de réédition ou d'un autre pays sur MusicBrainz"
+ },
  "Holograf|Holograf": {
   "seed": 1983,
   "mb": 2009,
@@ -389,6 +399,11 @@
   "seed": 1983,
   "mb": 1995,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Hotdog|Unang Kagat": {
+  "seed": 1974,
+  "mb": 2005,
+  "note": "1974 selon Wikipédia ; date de réédition ou d'un autre pays sur MusicBrainz"
  },
  "Hybrid Minds|Elements": {
   "seed": 2018,
@@ -429,6 +444,11 @@
   "seed": 2004,
   "mb": 2003,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "José José|Secretos": {
+  "seed": 1983,
+  "mb": 1984,
+  "note": "1983 selon Wikipédia ; date de réédition ou d'un autre pays sur MusicBrainz"
  },
  "Jul|Je trouve pas le sommeil": {
   "seed": 2015,
@@ -564,6 +584,11 @@
   "seed": 1994,
   "mb": 1991,
   "note": "première date MusicBrainz : maquette, promo ou édition sans label"
+ },
+ "Luke Combs|This One's for You": {
+  "seed": 2017,
+  "mb": 2016,
+  "note": "2017 selon Wikipédia ; date de réédition ou d'un autre pays sur MusicBrainz"
  },
  "Lê Cát Trọng Lý|Lê Cát Trọng Lý": {
   "seed": 2010,

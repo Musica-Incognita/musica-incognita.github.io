@@ -20,6 +20,10 @@
   "q": "Q2821467",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "ado": {
+  "mbid": "e134b52f-2e9e-4734-9bc3-bea9648d1fa1",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "afrika-bambaataa-the-soulsonic-force": {
   "q": "Q384762",
   "members": ["afrika-bambaataa"],
@@ -37,9 +41,17 @@
   "mbid": "39cf32bd-e869-4baa-a225-3b1d21215aec",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
+ "alla-pugacheva": {
+  "mbid": "2f745f25-7681-4c44-b713-34d37a307575",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "ammar-808": {
   "mbid": "edf8f2f9-3727-44a0-abb2-e54194307850",
   "note": "MusicBrainz : Maghreb United (2018) dans sa discographie ; fiche en Belgique, où il vit"
+ },
+ "anelia": {
+  "mbid": "88756ff7-340f-47ea-b7fd-6e54bfb7acae",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "anohni": {
   "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
@@ -68,6 +80,10 @@
  "atoms-for-peace": {
   "mbid": "9e299bee-d7e2-49f3-8cd7-d6b28ab204d1",
   "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "azis": {
+  "mbid": "797ea961-54fc-4ed8-bfd6-f8ead7e7c44e",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "b-b-king": {
   "family": ["bukka-white"],
@@ -206,6 +222,10 @@
   "q": ["Q30731393", "Q20973361"],
   "note": "pas d'article commun : celui de chacun"
  },
+ "candies": {
+  "mbid": "cd513145-4d2f-42f2-81fe-4cb635be11eb",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "caravan-th": {
   "q": "Q4405722",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -285,6 +305,10 @@
   "not_members": ["joe-satriani"],
   "note": "Joe Satriani : remplaçant sur la tournée de 1993-1994, aucun album enregistré avec le groupe"
  },
+ "desislava": {
+  "mbid": "cff8e949-e5f3-41ed-a9de-894a992cc07c",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "dick-dale-his-del-tones": {
   "q": "Q346785",
   "note": "article du meneur, Dick Dale : le groupe n'en a pas"
@@ -316,6 +340,14 @@
  "duke": {
   "mbid": "c59d9609-4537-41da-913b-7bb9948e5276",
   "note": "producteur tanzanien de singeli (Uingizaji Hewa, 2019) ; plusieurs homonymes sur MusicBrainz"
+ },
+ "edita-piekha": {
+  "mbid": "b6b13b08-b1bc-4674-a253-0b8b2e704a26",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
+ "eduard-khil": {
+  "mbid": "aece1e8c-dde9-4e19-a4b5-bebfee72a81d",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "el-hadj-m-hamed-el-anka": {
   "q": "Q730572",
@@ -416,6 +448,10 @@
  "gerhard-gundermann": {
   "mbid": "4fd3d905-8324-40b0-bc25-d8a666d67793",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
+ "gloria": {
+  "mbid": "8acd6257-aaf2-4a58-b00f-1b5103c39284",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "god-bless": {
   "members": ["yockie-soerjoprajogo"],
@@ -528,6 +564,14 @@
   "not_members": ["terence-trent-d-arby"],
   "note": "Terence Trent D'Arby (1999) : chanteur d'un concert, aucun album enregistré avec le groupe"
  },
+ "iosif-kobzon": {
+  "mbid": "28442ebf-7450-4eb1-96a9-ab771bc9cd80",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
+ "ivana": {
+  "mbid": "216ff3df-6555-483b-81ec-1180e00c7f34",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "ivy-lab": {
   "q": "Q137590626",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
@@ -547,6 +591,10 @@
  "jang-pil-soon": {
   "q": "Q11318276",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jang-yoon-jeong": {
+  "mbid": "7a001fa0-1f81-4b57-9d8d-ddc92d9395dd",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "jaran-manopetch": {
   "q": "Q13014010",
@@ -592,6 +640,10 @@
   "q": "Q3182925",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "joo-hyun-mi": {
+  "mbid": "c86d8b36-2ebc-42bc-b503-9b9d5d443167",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "jopie-item-idris-sardi": {
   "q": ["Q12488070", "Q6509386"],
   "note": "pas d'article commun : celui de chacun"
@@ -608,6 +660,10 @@
   "q": "Q12616106",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "kamelia": {
+  "mbid": "f80812eb-c9e6-40fe-8781-f4acb438dfff",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "karfagen": {
   "q": "Q124756130",
   "comp": "",
@@ -621,9 +677,17 @@
   "q": "Q38794052",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "kim-yon-ja": {
+  "mbid": "635a4b40-e88b-4c7d-9b22-ea1f2ca22ed4",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "kino": {
   "q": "Q650555",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "klavdiya-shulzhenko": {
+  "mbid": "3758c649-c9bd-4aec-88b3-2ded38060965",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "klein-m-b-o": {
   "mbid": "e09b0095-213b-40a2-9679-0b48f8019148",
@@ -646,9 +710,17 @@
   "mbid": "5a24e49a-433f-4ba4-a999-c0a6ac1768f4",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
+ "lee-mi-ja": {
+  "mbid": "559fa8cf-8d0b-4634-bc2f-75de52acc971",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "lemchaheb": {
   "q": "Q3229309",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "leonid-utyosov": {
+  "mbid": "144ceb21-5e57-4f2b-bac7-844cfcce9c59",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "les-ambassadeurs": {
   "mbid": "c1bb5a2c-cbb8-47ba-88cf-e02a50fe148b",
@@ -657,6 +729,10 @@
  "les-mccann-eddie-harris": {
   "q": ["Q562912", "Q1264273"],
   "note": "pas d'article commun : celui de chacun"
+ },
+ "lev-leshchenko": {
+  "mbid": "6625efc2-9c9e-40c9-a45b-0f1310be5d63",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "li-chien-fu": {
   "q": "Q9199223",
@@ -706,6 +782,10 @@
   "end": 1956,
   "note": "fin confirmée : le disque de 1961 réunit des titres de 1946-1951"
  },
+ "mafumafu": {
+  "mbid": "8c37481e-8a91-4df1-b77b-864b5808b14d",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "magma-kr": {
   "q": "Q12594493",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -726,6 +806,10 @@
   "albums_kept": ["YENNA"],
   "note": "ses deux albums studio, affichés tous les deux (petite discographie : un seul sinon)"
  },
+ "mark-bernes": {
+  "mbid": "d0b09698-5d4d-4976-9440-f1a9cd217515",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "marty-friedman": {
   "mbid": "e43bc702-b387-44eb-865b-3e4f93461c44",
   "note": "non trouvé par la recherche"
@@ -733,6 +817,10 @@
  "max-richter": {
   "q": "Q714325",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "maya-kristalinskaya": {
+  "mbid": "70e86235-c852-4b94-881c-311c2ad7f94a",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "mayday": {
   "mbid": "e73ed332-bbde-4d69-87a9-250627ae0e29",
@@ -784,9 +872,17 @@
   "q": "Q11605677",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "muslim-magomayev": {
+  "mbid": "37177120-189b-418f-a01c-284ff0ed9d6c",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "my-chemical-romance": {
   "not_members": ["clarice-jensen"],
   "note": "Clarice Jensen (2025) : musicienne de tournée"
+ },
+ "na-hoon-a": {
+  "mbid": "5063c332-4eba-49e4-b0a4-ea302aba303a",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "nadja": {
   "mbid": "a0c83cf0-7571-4538-a430-fb04c408d4d2",
@@ -870,6 +966,10 @@
   "members": ["bootsy-s-rubber-band"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
+ "pesniary": {
+  "mbid": "a9472f04-a20b-418d-bc7d-183de027fa3d",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "pete-rodriguez": {
   "q": "Q3376398",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
@@ -912,6 +1012,10 @@
   "q": "Q16097291",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "preslava": {
+  "mbid": "5ab14511-19c9-4167-a3ce-e71b2b2c9b57",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "prodigy-us": {
   "mbid": "2996c6a2-215d-4f78-aed6-81a130b04816",
   "note": "rappeur de Mobb Deep, pas The Prodigy"
@@ -952,6 +1056,10 @@
   "q": "Q10359176",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
+ "reol": {
+  "mbid": "aea6ccea-deb0-44bb-886e-d91aa4c358bf",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "richard-rodgers-oscar-hammerstein-ii": {
   "q": "Q1275079",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -985,6 +1093,14 @@
   "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
  },
+ "samotsvety": {
+  "mbid": "056bc604-b50a-40a4-b583-d69e37257124",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
+ "saori-minami": {
+  "mbid": "285f078b-3602-4d97-9af7-48c81e4ac632",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "sarlo-akrobata": {
   "mbid": "8617dcb3-1f9a-4c58-98f6-bac9724ba40f",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
@@ -1001,6 +1117,10 @@
   "q": "Q337359",
   "note": "article du meneur, Sérgio Mendes : le groupe n'en a pas"
  },
+ "shim-soo-bong": {
+  "mbid": "c31ad89f-1c08-45ea-ac8d-6b21c29aa9dd",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "shoukichi-kina-champloose": {
   "q": "Q837482",
   "note": "article du meneur, Shoukichi Kina : le groupe n'en a pas"
@@ -1012,6 +1132,10 @@
  "sinchon-blues": {
   "q": "Q12604635",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "slavi-trifonov": {
+  "mbid": "a28f6f43-7d52-4802-b5f2-7e65a6d18689",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "small-giant": {
   "q": "Q6409396",
@@ -1029,6 +1153,10 @@
  "soft-machine": {
   "not_members": ["daevid-allen"],
   "note": "Daevid Allen (1966-1967) : cofondateur, parti avant le premier album"
+ },
+ "song-ga-in": {
+  "mbid": "221c3b01-1f1d-4151-ba4d-5dd1bd186e08",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "sonny-terry-brownie-mcghee": {
   "q": ["Q781878", "Q950313"],
@@ -1061,6 +1189,10 @@
  "syd": {
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
   "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
+ },
+ "tae-jin-ah": {
+  "mbid": "45b02003-96b9-40aa-95ca-76d1680b1cd3",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "takahashi-chikuzan": {
   "mbid": "2b35ad10-b10b-431f-9a22-ecc9f6a8588d",
@@ -1167,6 +1299,10 @@
   "q": "Q1361546",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "tuyu": {
+  "mbid": "2b0a8be6-bfb8-4f62-b21d-f47a3104157e",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "u-i-blue": {
   "q": "Q12609890",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -1182,6 +1318,14 @@
  "urban-tribe": {
   "members": ["dj-stingray", "moodymann"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "valentina-tolkunova": {
+  "mbid": "87a42f3c-6780-4d1c-bf4b-a7168bd59c57",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
+ "valery-leontiev": {
+  "mbid": "0d1e04f4-ddb6-4b66-8b0b-7f3b66f34d6e",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "vigen": {
   "q": "Q2916422",
@@ -1215,6 +1359,10 @@
   "q": "Q61996224",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
+ "yorushika": {
+  "mbid": "dfc6a151-3792-4695-8fda-f64723eaa788",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "yuri-vizbor": {
   "mbid": "b7d22e94-cdff-4139-bda9-2dceae4f0ffc",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
@@ -1226,5 +1374,9 @@
  "zaiko-langa-langa": {
   "not_members": ["koffi-olomide"],
   "note": "Koffi Olomidé (1979) : passage court, pas membre durable"
+ },
+ "zutomayo": {
+  "mbid": "14d2a235-30e2-489f-b490-f9dc7d2c0861",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  }
 }

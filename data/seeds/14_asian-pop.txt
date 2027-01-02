@@ -9,6 +9,24 @@ Pink Lady | JP | f | Pepper Keibu (1977)
 Momoe Yamaguchi | JP | f | Dramatic (1978)
 Akina Nakamori | JP | f | Fushigi (1986)
 
+## Idol kayō | idol-kayo | 1971-1992 | Les idoles de la télévision japonaise : chansons enjouées, orchestres puis synthés, avant la naissance du mot J-pop.
+@Seiko Matsuda
+@Akina Nakamori
+@Momoe Yamaguchi
+@Pink Lady
+Saori Minami | JP | f | 17-sai (1971)
+Candies | JP | f | Toshishita no Otoko no Ko (1975); Haruichiban (1976)
+Hideki Saijo | JP | m | Wakaki Shishitachi (1976); First Flight (1978)
+Hiromi Go | JP | m | Narci-Rhythm (1978); Super Drive (1979)
+Hiromi Iwasaki | JP | f | Fantasy (1976); Wish (1980)
+Naoko Kawai | JP | f | Daydream Coast (1984); Scarlet (1986)
+Kyoko Koizumi | JP | f | Flapper (1985); Koizumi in the House (1989)
+Yukiko Okada | JP | f | Fairy (1985); Jūgatsu no Ningyo (1985)
+Onyanko Club | JP | f | Kick Off (1985); Panic the World (1986)
+Miho Nakayama | JP | f | Exotique (1986); Catch the Nite (1988)
+Yoko Minamino | JP | f | Bloom (1987); Global (1988)
+Chisato Moritaka | JP | f | Hijitsuryokuha Sengen (1989); Rock Alive (1992)
+
 ## Folk japonais | japanese-folk | 1969-1980 | Le folk contestataire et intimiste du Japon d'après 1968, d'Okabayashi à Kazuki Tomokawa et Maki Asakawa.
 Kenji Endo | JP | m | Manzoku Dekiru Kana (1971)
 Shigeru Izumiya | JP | m | '80 no Ballad (1978)
@@ -99,6 +117,20 @@ Maki Goto | JP | f | Makking Gold 1 (2004); 3rd Station (2005)
 Kaela Kimura | JP | f | Circle (2006); +1 (2008); Hocus Pocus (2009)
 Puffy AmiYumi | JP | f | Jet CD (1998) > Tamio Okuda
 
+## Yakousei & Vocaloid | yakousei-vocaloid | 2009-2025 | Née des producteurs de Vocaloid sur Nico Nico Douga, une pop nocturne aux mélodies vives et aux textes inquiets.
+@Yoasobi
+DECO*27 | JP | m | Android Girl (2019); Ghost (2016); Mannequin (2022)
+PinocchioP | JP | m | Human (2016); Meta (2023)
+Kikuo | JP | m | Kikuo World (2011); Kikuo World 2 (2012)
+Mafumafu | JP | m | Kagurairo Artifact (2019); Ashitairo World End (2017)
+Kenshi Yonezu | JP | m | Stray Sheep (2020); Bootleg (2017); Diorama (2012)
+Reol | JP | f | Jijitsujō (2018); Kinjitō (2020)
+Yorushika | JP | fx | Dakara Boku wa Ongaku o Yameta (2019); Elma (2019)
+Zutomayo | JP | f | Hisohiso Banashi (2019); Jinkōgaku (2023)
+Ado | JP | f | Kyōgen (2022); Zanmu (2024)
+Tuyu | JP | fx | Yappari Ame wa Furu n da ne (2020); Under Mentality (2023)
+Eve (JP) | JP | | Bunka (2017); Smile (2020); Kaizin (2022)
+
 ## Shibuya-kei | shibuya-kei | 1990-2000 | Pop tokyoïte cosmopolite : samples, bossa, yéyé, easy listening et cut-up.
 Pizzicato Five | JP | fx | Made in USA (1994); Happy End of the World (1997); Romantique 96 (1995)
 Flipper's Guitar | JP | m | Doctor Head's World Tower (1991); Camera Talk (1990)
@@ -161,6 +193,20 @@ Dongmulwon | KR | m | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
 Kim Kwang-seok | KR | m | Dasi Bureugi 1 (1993); Dasi Bureugi 2 (1995); Kim Kwang-seok Fourth (1994)
 Cho Dong-ik | KR | m | Donggyeong (1994)
 Kim Doo-soo | KR | m | Jayuhon (2002)
+
+## Trot | trot | 1959-2025 | La chanson populaire coréenne au rythme à deux temps et aux voix vibrantes, revenue au premier plan par la télévision.
+@Cho Yong-pil
+Lee Mi-ja | KR | f | Dongbaek Agassi (1990, compil)
+Na Hoon-a | KR | m | '81 (1981); Ahop Iyagi (2020)
+Shim Soo-bong | KR | f | Geuttae Geu Saram (1979)
+Joo Hyun-mi | KR | f | Binaerineun Yeongdonggyo (1985)
+Tae Jin-ah | KR | m | Geouldo An Boneun Yeoja (1989)
+E-Pak-Sa | KR | m | Encyclopedia of Pon-Chak (1996); Space Fantasy (2000)
+Kim Yon-ja | KR | f | Amor Fati (2013)
+Jang Yoon-jeong | KR | f | Eomeona! (2004)
+Hong Jin-young | KR | f | Lots of Love (2019)
+Song Ga-in | KR | f | Mong (2020); Yeonga (2022)
+Lim Young-woong | KR | m | Im Hero (2022); Im Hero 2 (2025)
 
 ## Rock & blues coréens | korean-rock | 1977-1995 | Du psychédélisme de Sanullim au heavy metal de Sinawe et Boohwal, au blues de Sinchon Blues et au rock de N.EX.T.
 Sanullim | KR | m | Sanullim 1 (1977); Sanullim 2 (1978); Sanullim 3 (1978)
@@ -385,6 +431,34 @@ Polycat | TH | m | 80 Kisses (2013)
 Phum Viphurit | TH | m | Manchild (2017)
 Hybs | TH | | Well Done (2024)
 Slowwves | TH | | Perfect Evasion (2025)
+
+## Pop & rock philippins (OPM) | opm | 1973-2025 | Original Pilipino Music : du Manila sound des années 70 aux ballades, au rock des années 90 et à la P-pop.
+@Eraserheads
+Juan de la Cruz Band | PH | m | Himig Natin (1973); Maskara (1974)
+Rico J. Puno | PH | m | The Total Entertainer (1977); Kapalaran (1975)
+VST & Company | PH | m | VST (1978)
+Hotdog | PH | fx | Unang Kagat (1974)
+Freddie Aguilar | PH | m | Anak (1978); Magdalena (1983)
+Asin | PH | fx | Asin (1978); Himig Ng Pag-ibig (1979)
+Sampaguita | PH | f | Sampaguita (1978)
+APO Hiking Society | PH | m | Direksyon (1986); True to My Music (1983)
+Sharon Cuneta | PH | f | DJ's Pet (1978); P.S. I Love You (1981)
+Regine Velasquez | PH | f | Listen Without Prejudice (1994); R2K (1999)
+Lea Salonga | PH | f | Lea Salonga (1991); By Heart (1999)
+Rivermaya | PH | m | Trip (1996); Atomic Bomb (1997)
+Parokya ni Edgar | PH | m | Khangkhungkherrnitz (1996); Halina Sa Parokya (2005)
+Up Dharma Down | PH | fx | Fragmented (2006); Capacities (2012)
+SB19 | PH | m | Get in the Zone (2020); Pagtatag! (2023, EP)
+Bini | PH | f | Born to Win (2021); Feel Good (2022)
+
+## Pop & rock cambodgiens | cambodian-pop | 1960-2025 | L'âge d'or de Phnom Penh, entre romances khmères, surf et garage, brisé par les Khmers rouges, puis ses héritiers.
+@Sinn Sisamouth
+Pen Ran | KH | f | The Old Songs (2016, compil)
+Ros Serey Sothea | KH | f | Cambodian Psych-Out (2007, compil)
+Baksey Cham Krong | KH | m | Ne penser qu'à toi (2016, EP)
+Drakkar | KH | m | Drakkar 74 (2014)
+Dengue Fever | US | fx | Escape From Dragon House (2005); Venus on Earth (2008); Cannibal Courtship (2011)
+The Cambodian Space Project | KH | fx | 2011: A Space Odyssey (2011); Whisky Cambodia (2014)
 
 ## V-pop | v-pop | 1995-2025 | La pop vietnamienne depuis le Đổi Mới : les quatre divas, les ballades de Mỹ Tâm et la pop de Hoàng Thùy Linh.
 Thanh Lam | VN | f | Này em có nhớ (1996)
