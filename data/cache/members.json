@@ -44025,6 +44025,48 @@ null
 ]
 }
 ],
+"commander-cody-and-his-lost-planet-airmen": [
+{
+"mbid": "09351b98-ff1d-47d8-8f29-a7678eabb57b",
+"name": "Commander Cody",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "04b64fa5-c3de-4863-81fb-5784e4839961",
+"name": "Bill Kirchen",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e427a555-db7f-4f7c-96be-b7599e669ba1",
+"name": "Andy Stein",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7004f15a-a339-44f4-b516-e0d50ebc1268",
+"name": "Bobby Black",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "compact-ro": [
 {
 "mbid": "a66ab2ce-5500-462a-88b4-0b85f9cd074f",
@@ -57003,6 +57045,28 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"dillard-clark": [
+{
+"mbid": "2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+"name": "Gene Clark",
+"spans": [
+[
+"1968",
+"1970"
+]
+]
+},
+{
+"mbid": "4d0b6d7c-83dd-44bf-a8ca-61d4ab5a6dfe",
+"name": "Doug Dillard",
+"spans": [
+[
+"1968",
+"1970"
 ]
 ]
 }
@@ -140689,6 +140753,116 @@ null
 ]
 }
 ],
+"new-riders-of-the-purple-sage": [
+{
+"mbid": "1ecff755-607d-4130-9a8a-8873f27e5de5",
+"name": "Jerry Garcia",
+"spans": [
+[
+"1969",
+"1971"
+]
+]
+},
+{
+"mbid": "029004fa-4fff-4ac9-b467-4c8522afced3",
+"name": "Buddy Cage",
+"spans": [
+[
+"1971",
+"1978"
+],
+[
+"1980",
+"1982"
+],
+[
+"2005",
+"2020"
+]
+]
+},
+{
+"mbid": "c003ebc7-22a8-4565-8ee3-4aa28e02f18a",
+"name": "Patrick Shanahan",
+"spans": [
+[
+"1977",
+"1982"
+]
+]
+},
+{
+"mbid": "94238e02-5924-4953-9bf1-9f07122e3148",
+"name": "Michael White",
+"spans": [
+[
+"1980",
+"1990"
+]
+]
+},
+{
+"mbid": "c011e7dd-857f-44be-b675-e5e98827b7a8",
+"name": "Johnny Markowski",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "f813b17f-6f17-4e89-aea7-b7cfc6585bd1",
+"name": "Skip Battin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "29d59d18-89ae-4510-89a3-06105efda32c",
+"name": "John Dawson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "47e16fd2-452c-440f-9bb5-78be55ab0e13",
+"name": "David Nelson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a2c6a771-60c5-4859-b937-d45284c32cc0",
+"name": "David Perper",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3cce9b49-d729-4936-be1f-327ebbc53a9f",
+"name": "David Torbert",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "new-sector-movements": [
 {
 "mbid": "dac606a0-a7ee-4ae0-9cba-91e8030e21fd",
@@ -156463,6 +156637,176 @@ null
 ]
 }
 ],
+"poco": [
+{
+"mbid": "1798d7ba-fc22-4cca-bbda-7542ab5a3c67",
+"name": "Randy Meisner",
+"spans": [
+[
+"1968",
+"1969"
+],
+[
+"1988",
+"1991"
+]
+]
+},
+{
+"mbid": "a04d3ca8-78e2-4f71-825c-c5c1e9d8b77b",
+"name": "Jim Messina",
+"spans": [
+[
+"1968",
+"1970"
+],
+[
+"1988",
+"1991"
+]
+]
+},
+{
+"mbid": "b109cae4-cd02-4a69-9a45-809bb330f5e6",
+"name": "Richie Furay",
+"spans": [
+[
+"1968",
+"1973"
+],
+[
+"1987",
+"1990"
+]
+]
+},
+{
+"mbid": "6b5312b8-e6f3-4411-b9ff-7fda2f5fdcbc",
+"name": "George Grantham",
+"spans": [
+[
+"1968",
+"2004"
+]
+]
+},
+{
+"mbid": "9e17be37-2a46-4386-9115-0c90910063e1",
+"name": "Rusty Young",
+"spans": [
+[
+"1968",
+"2021"
+]
+]
+},
+{
+"mbid": "a44b2a39-1af4-4a12-9e1e-31789d265380",
+"name": "Paul Cotton",
+"spans": [
+[
+"1970",
+"1988"
+],
+[
+"1992",
+"2010"
+]
+]
+},
+{
+"mbid": "34ab0654-2d97-47c4-bedb-5e7d32078af9",
+"name": "Kim Bullard",
+"spans": [
+[
+"1978",
+"1983"
+]
+]
+},
+{
+"mbid": "45ac6523-d39b-4dc6-8665-1cfa273de574",
+"name": "Charlie Harrison",
+"spans": [
+[
+"1978",
+"1984"
+]
+]
+},
+{
+"mbid": "5043400e-1c10-4fc0-b9ad-3d302421b02e",
+"name": "Steve Chapman",
+"spans": [
+[
+"1978",
+"1985"
+],
+[
+"1986",
+"1987"
+]
+]
+},
+{
+"mbid": "8054ec95-10e3-482c-a807-1d62aa7fd72a",
+"name": "Jack Sundrud",
+"spans": [
+[
+"1985",
+"1987"
+],
+[
+"1990",
+"1991"
+],
+[
+"2000",
+"2021"
+]
+]
+},
+{
+"mbid": "74d5871b-5b19-45a8-a905-62493b09bbf9",
+"name": "Richard Neville",
+"spans": [
+[
+"1992",
+"2000"
+]
+]
+},
+{
+"mbid": "4da862c1-6b08-4116-8bfc-d4e154f1f84c",
+"name": "George Lawrence",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "48b7d40e-ab45-444d-a4d3-4d1de0f55b51",
+"name": "Timothy B. Schmit",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d160589a-12c2-4b44-81a9-229427261e09",
+"name": "Michael Webb",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "poison": [
 {
 "mbid": "93c87a6f-0c73-4d89-8901-77014d9822bd",
@@ -160922,6 +161266,162 @@ null
 "",
 null
 ],
+[
+"",
+null
+]
+]
+}
+],
+"pure-prairie-league": [
+{
+"mbid": "9c92ef10-579a-48fe-9201-b61e64db282b",
+"name": "Tim Goshorn",
+"spans": [
+[
+"1977",
+"1978"
+],
+[
+"1983",
+"1985"
+]
+]
+},
+{
+"mbid": "ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+"name": "Vince Gill",
+"spans": [
+[
+"1978",
+null
+]
+]
+},
+{
+"mbid": "a0b8c1b2-e013-4179-b4c5-6711043a7958",
+"name": "Gary Burr",
+"spans": [
+[
+"1982",
+"1985"
+]
+]
+},
+{
+"mbid": "0c18810d-6359-456e-8cd7-a69320766666",
+"name": "Michael Conner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "11c7d600-7d70-458c-b9d7-251609f9195b",
+"name": "Craig Fuller",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "59d3c09c-5204-42b5-9652-d05d91dc88c1",
+"name": "Larry Goshorn",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7f725df3-2768-4ea6-b720-fcae051e5323",
+"name": "Billy Hinds",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "32ab130b-9a48-4d0a-a821-6bf4d6c0c9c3",
+"name": "Fats Kaplin",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c33dd434-58da-4141-b640-2f8d36a83525",
+"name": "Tom McGrail",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "20a670b4-30d7-4567-af74-2d98e6df0a26",
+"name": "Michael Reilly",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8f3452d1-a750-4eb2-b195-4460bb33f42c",
+"name": "Rick Schell",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9372965f-106c-4b7e-9d40-41f6d3f390ca",
+"name": "James Rolleston",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8054ec95-10e3-482c-a807-1d62aa7fd72a",
+"name": "Jack Sundrud",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3e93830e-301b-4bc1-98a3-8079c68255f0",
+"name": "Jeff Wilson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4b34caa7-875c-40e7-a9ee-c11ba7069402",
+"name": "Curtis Wright",
+"spans": [
 [
 "",
 null
@@ -192157,78 +192657,6 @@ null
 ]
 }
 ],
-"superm": [
-{
-"mbid": "958b3e1f-0ca5-43aa-a7f6-bc1143253fe9",
-"name": "LUCAS",
-"spans": [
-[
-"2019",
-"2023"
-]
-]
-},
-{
-"mbid": "7593e0e2-fc1c-4855-a645-731c7504e16b",
-"name": "BAEKHYUN",
-"spans": [
-[
-"2019",
-null
-]
-]
-},
-{
-"mbid": "6afff86d-fc4a-4446-a41e-f88e1322a5be",
-"name": "KAI",
-"spans": [
-[
-"2019",
-null
-]
-]
-},
-{
-"mbid": "1d673024-a339-4b97-9f41-52cdc47498c6",
-"name": "MARK",
-"spans": [
-[
-"2019",
-null
-]
-]
-},
-{
-"mbid": "48652da5-f54c-4f65-9c11-0fc05df18075",
-"name": "TAEMIN",
-"spans": [
-[
-"2019",
-null
-]
-]
-},
-{
-"mbid": "332a08b3-c1a3-49cf-8b96-e373a914590e",
-"name": "TAEYONG",
-"spans": [
-[
-"2019",
-null
-]
-]
-},
-{
-"mbid": "135a6e96-6a29-4999-a18c-06b0c38b0e7b",
-"name": "TEN",
-"spans": [
-[
-"2019",
-null
-]
-]
-}
-],
 "supersilent": [
 {
 "mbid": "5413c45d-274d-4432-a8e3-6a11ce5ae0a9",
@@ -217571,6 +217999,108 @@ null
 {
 "mbid": "1a301a71-d08a-473c-b70d-b49bf834de52",
 "name": "Ronald Splinter",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"the-ozark-mountain-daredevils": [
+{
+"mbid": "d7c74a69-8fb7-44e1-9413-d9f8daaf32f5",
+"name": "Randle Chowning",
+"spans": [
+[
+"1971",
+"1976"
+]
+]
+},
+{
+"mbid": "0c228ac9-386a-4474-a2f6-aa8fe9d0feaf",
+"name": "Larry Lee",
+"spans": [
+[
+"1971",
+"1979"
+]
+]
+},
+{
+"mbid": "068ee867-250a-4d6f-9880-38c297c68245",
+"name": "Steve Cash",
+"spans": [
+[
+"1971",
+null
+]
+]
+},
+{
+"mbid": "344e7924-213e-4dc6-aef0-976ae3b0511b",
+"name": "John Dillon",
+"spans": [
+[
+"1971",
+null
+]
+]
+},
+{
+"mbid": "429c7799-1a8c-440b-830b-5abe66e96d44",
+"name": "Buddy Brayfield",
+"spans": [
+[
+"1972",
+"1976"
+]
+]
+},
+{
+"mbid": "217707aa-1835-4702-bad7-f3f999a5d227",
+"name": "Rune Walle",
+"spans": [
+[
+"1976",
+"1979"
+]
+]
+},
+{
+"mbid": "9ef870df-ee82-4106-9613-a7e2ca86cfc8",
+"name": "Kelly Brown",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "48307764-1bd5-4960-8264-de688149ae68",
+"name": "Michael Granda",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2d111da1-e093-4496-b064-b67efba84d76",
+"name": "Bill Jones",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ce8fa692-8af3-48df-8df0-253a81b223eb",
+"name": "Nick Sibley",
 "spans": [
 [
 "",

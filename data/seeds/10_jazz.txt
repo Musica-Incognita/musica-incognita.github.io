@@ -61,7 +61,6 @@ Anita O'Day | US | f | Anita O'Day Sings the Winners (1958); This Is Anita (1956
 Monica Zetterlund | SE | f | Waltz for Debby (1964)
 Norah Jones | US | f | * solo
 @Tony Bennett : Perfectly Frank
-@Laufey
 Dianne Reeves | US | f | The Calling (2001); A Little Moonlight (2003); Beautiful Life (2014)
 Al Jarreau | US | | Look to the Rainbow (1977); All Fly Home (1978); Breakin' Away (1981)
 Diana Krall | CA | f | When I Look in Your Eyes (1999); The Look of Love (2001); Live in Paris (2002, live)
@@ -70,7 +69,6 @@ Dee Dee Bridgewater | US | f | Dear Ella (1997); Eleanora Fagan (1915–1959): T
 Kurt Elling | US | | The Messenger (1997); Dedicated to You (2009); Secrets Are the Best Stories (2020)
 Nancy Wilson | US | f | How Glad I Am (1964); R.S.V.P. (Rare Songs, Very Personal) (2004); Turned to Blue (2006)
 Gregory Porter | US | | Water (2010); Liquid Spirit (2013); Take Me to the Alley (2016)
-Esther Phillips | US | f | From a Whisper to a Scream (1972)
 
 ## Bebop | bebop | 1944-1955 | Tempos vertigineux, harmonies complexes : le jazz devient art d'improvisateurs.
 Charlie Parker | US | | Jazz at Massey Hall (1953, live); Bird and Diz (1952); Charlie Parker with Strings (1950)
@@ -233,6 +231,7 @@ Rudresh Mahanthappa | US | | Kinsmen (2008)
 Aydın Esen | TR | m | Anadolu (1992)
 Charbel Rouhana | LB | m | Salamat (1997)
 Cuong Vu | US, VN | m | It's Mostly Residual (2005)
+Dhafer Youssef | TN | m | Diwan of Beauty and Odd (2016)
 
 ## Jazz fusion | jazz-fusion | 1969-1980 | Jazz électrique : rock, funk et synthés.
 @Miles Davis : Bitches Brew
@@ -249,8 +248,6 @@ Al Di Meola | US | m | Elegant Gypsy (1977); Land of the Midnight Sun (1976); Ca
 Roy Ayers | US | | Everybody Loves the Sunshine (1976); Vibrations (1976)
 Azymuth | BR | m | Light as a Feather (1979); Águia não come mosca (1977)
 Chick Corea | US | | Now He Sings, Now He Sobs (1968); The Leprechaun (1976); My Spanish Heart (1976)
-Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
-Larry Carlton | US | | Larry Carlton (1978); Sleepwalk (1982)
 John Scofield | US | | A Go Go (1998); Country for Old Men (2016)
 Randy Brecker | US | | Score (1969); Some Skunk Funk (2005, live)
 Marcus Miller | US | | M² (2001) > Jaco Pastorius
@@ -326,6 +323,7 @@ David Sanborn | US | | Hideaway (1980)
 Kenny G | US | | Duotones (1986)
 Fourplay | US | m | Fourplay (1991)
 George Benson | US | | Breezin' (1976)
+Larry Carlton | US | | Larry Carlton (1978); Sleepwalk (1982)
 
 ## Dark jazz | dark-jazz | 2000-2015 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
 Bohren & der Club of Gore | DE | m | Sunset Mission (2000); Black Earth (2002)

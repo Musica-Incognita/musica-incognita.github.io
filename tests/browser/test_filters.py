@@ -187,15 +187,15 @@ class Filters(PageTest):
             self.assertGreater(fams.count(), n)
 
     def test_artist_only_once_per_family(self):
-        # within a family, the artist is only in the first of its subgenres shown; with a style filter,
+        # within a family, the artist is only in the first of its subgenres shown (the one with the most artists); with a style filter,
         # only the ticked subgenres count
         p = self.page
         blocks = lambda a: p.locator(".fres", has=p.locator(f'td.t a[href^="/artist/{a}/"]')).evaluate_all(
             "l => l.map(e => e.dataset.from.replace('#/subgenre/', ''))")
         for address, artist, expected in (
-                ("country=FR", "mass-hysteria", ["nu-metal-rap-metal"]),
-                ("subgenre=nu-metal-rap-metal,industrial-metal", "mass-hysteria", ["nu-metal-rap-metal"]),
-                ("subgenre=industrial-metal", "mass-hysteria", ["industrial-metal"]),
+                ("country=FR", "art-zoyd", ["zeuhl-french-prog"]),
+                ("subgenre=zeuhl-french-prog,avant-prog-rio", "art-zoyd", ["avant-prog-rio"]),
+                ("subgenre=avant-prog-rio", "art-zoyd", ["avant-prog-rio"]),
                 ("country=NO", "ulver", ["norwegian-black-metal", "trip-hop"]),
                 ("country=NO&subgenre=avant-garde-metal,trip-hop", "ulver", ["avant-garde-metal", "trip-hop"])):
             with self.subTest(address=address, artist=artist):

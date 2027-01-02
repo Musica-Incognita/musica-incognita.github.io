@@ -2098,6 +2098,21 @@
 "year": 1998
 }
 ],
+"04be10c4-073d-41dd-82b3-a1b1dcf18b21": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1225517",
+"sex": [],
+"wiki": {
+"en": "Dillard & Clark",
+"es": "Dillard & Clark"
+},
+"year": 1968
+}
+],
 "04c5ca8a-4afa-4031-aced-6357440dbc25": [
 {
 "cc": [
@@ -4774,6 +4789,24 @@
 "en": "Hailu Mergia"
 },
 "year": 1946
+}
+],
+"0b511854-c21c-4af1-9c31-e3fc178ded61": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q303207",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ricky Nelson",
+"es": "Ricky Nelson",
+"fr": "Ricky Nelson"
+},
+"year": 1940
 }
 ],
 "0b5c12d1-01fb-4cd9-9839-bb5220a07e47": [
@@ -14672,6 +14705,21 @@
 "year": 1991
 }
 ],
+"24558e81-eb3f-4062-ab6a-df3773c9b09a": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q2003506",
+"sex": [],
+"wiki": {
+"en": "The Ozark Mountain Daredevils",
+"fr": "Ozark Mountain Daredevils"
+},
+"year": 1972
+}
+],
 "245f7a1a-b799-40f1-a11a-6b379dbe0fa1": [
 {
 "cc": [
@@ -18755,6 +18803,21 @@
 "year": 1998
 }
 ],
+"2d67f7f4-1e85-4278-bac6-424e6204a8b9": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1115087",
+"sex": [],
+"wiki": {
+"en": "Commander Cody and His Lost Planet Airmen",
+"fr": "Commander Cody and His Lost Planet Airmen"
+},
+"year": 1967
+}
+],
 "2d6d27d3-b18b-4436-b174-b155ca917ab6": [
 {
 "cc": [
@@ -18786,24 +18849,6 @@
 "es": "Diomedes Díaz"
 },
 "year": 1957
-}
-],
-"2dbc4ab5-45b5-450c-a85f-4e3a83204b1c": [
-{
-"cc": [
-"KR"
-],
-"human": true,
-"q": "Q276158",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Kwon Yu-ri",
-"es": "Kwon Yu-ri",
-"fr": "Yuri (artiste coréenne)"
-},
-"year": 1989
 }
 ],
 "2dc67a2d-5914-4064-bf7b-8c8ea77bfab6": [
@@ -29284,6 +29329,22 @@
 "year": 1991
 }
 ],
+"459ecf74-7f1f-434c-a304-73b78e9cdc97": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q548990",
+"sex": [],
+"wiki": {
+"en": "Poco (band)",
+"es": "Poco (banda)",
+"fr": "Poco"
+},
+"year": 1968
+}
+],
 "45a663b5-b1cb-4a91-bff6-2bef7bbfdd76": [
 {
 "cc": [
@@ -38030,23 +38091,6 @@
 "year": 1981
 }
 ],
-"5a35701f-9209-4742-ad44-7432d3230127": [
-{
-"cc": [
-"US",
-"KR"
-],
-"human": false,
-"q": "Q66710876",
-"sex": [],
-"wiki": {
-"en": "SuperM",
-"es": "SuperM",
-"fr": "SuperM"
-},
-"year": null
-}
-],
 "5a446e2b-4993-4131-a801-41e0b2ec1019": [
 {
 "cc": [
@@ -42727,6 +42771,22 @@
 "fr": "Joe Arroyo"
 },
 "year": 1955
+}
+],
+"64c8fe79-1f93-483f-aace-b6a6e379e7d2": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1420833",
+"sex": [],
+"wiki": {
+"en": "New Riders of the Purple Sage",
+"es": "New Riders of the Purple Sage",
+"fr": "New Riders of the Purple Sage"
+},
+"year": 1969
 }
 ],
 "64c9974f-20a9-491d-bd94-2168cd738e2a": [
@@ -61698,6 +61758,22 @@
 "year": 1991
 }
 ],
+"8f7146ef-c344-40f7-b688-fa02a08d9a1d": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q458132",
+"sex": [],
+"wiki": {
+"en": "Pure Prairie League",
+"es": "Pure Prairie League",
+"fr": "Pure Prairie League"
+},
+"year": 1970
+}
+],
 "8f852f3d-7ebd-4177-9a06-dbde10533563": [
 {
 "cc": [
@@ -63881,25 +63957,6 @@
 "fr": "Ruth Brown"
 },
 "year": 1928
-}
-],
-"948a3efe-8928-485d-ad08-45e3df65247f": [
-{
-"cc": [
-"US",
-"KR"
-],
-"human": true,
-"q": "Q233911",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Jessica Jung",
-"es": "Jessica Jung",
-"fr": "Jessica Jung"
-},
-"year": 1989
 }
 ],
 "94a24504-3548-4bde-a89b-273d277d194e": [
@@ -67036,6 +67093,24 @@
 "fr": "DJ Funk"
 },
 "year": 1971
+}
+],
+"9c4df1e9-6092-4862-b493-0b72262d91c8": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q954997",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Michael Nesmith",
+"es": "Michael Nesmith",
+"fr": "Michael Nesmith"
+},
+"year": 1942
 }
 ],
 "9c5c0632-dbef-4674-a90c-af04412a1508": [

@@ -37,7 +37,6 @@ Clint Black | US | | * solo
 Patty Loveless | US | f | * solo
 Alan Jackson | US | | * solo
 The Louvin Brothers | US | | * groupe
-Maddox Brothers and Rose | US | | * groupe
 Hank Snow | CA, US | | * solo
 Ernest Tubb | US | | * solo
 
@@ -65,6 +64,7 @@ Béla Fleck | US | | Drive (1988); Throw Down Your Heart (2009); My Bluegrass He
 Muleskinner | US | m | Muleskinner (1973) [groupe] > The Byrds, Bill Monroe
 Nitty Gritty Dirt Band | US | | * groupe
 Dierks Bentley | US | | * solo
+Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 
 ## Cajun & zydeco | cajun-zydeco | 1965-2017 | La Louisiane francophone : accordéon, violon, frottoir, valses et two-steps.
 The Balfa Brothers | US | m | The Balfa Brothers Play Traditional Cajun Music (1965)
@@ -81,6 +81,7 @@ Johnny Burnette and the Rock 'n Roll Trio | US | m | Johnny Burnette and the Roc
 Gene Vincent & His Blue Caps | US | m | Bluejean Bop! (1956)
 Stray Cats | US | m | Stray Cats (1981)
 Imelda May | IE | f | Love Tattoo (2008)
+Maddox Brothers and Rose | US | | * groupe
 
 ## Nashville sound & countrypolitan | nashville-sound-countrypolitan | 1959-1973 | La country des studios de Nashville : cordes, chœurs feutrés et voix de velours pour conquérir la pop.
 Patsy Cline
@@ -118,6 +119,7 @@ The Highwaymen | US | m | Highwayman (1985) [groupe]
 Mickey Newbury | US | | * solo
 Johnny Paycheck | US | | * solo
 Sammi Smith | US | f | * solo
+Tanya Tucker | US | f | * solo
 
 ## Texas country & red dirt | texas-country-red-dirt | 1973-2012 | Les songwriters texans et le country-rock de l'Oklahoma : routes, bars et récits.
 @Guy Clark
@@ -127,6 +129,22 @@ Robert Earl Keen | US | | West Textures (1989)
 The Flatlanders | US | m | More a Legend Than a Band (1990, compil)
 Turnpike Troubadours | US | m | Goodbye Normal Street (2012)
 Terry Allen | US | | * solo
+
+## Country rock | country-rock | 1968-1979 | Steel guitar et cheveux longs : Los Angeles électrifie Nashville, des Byrds aux Eagles.
+@The Byrds : Sweetheart of the Rodeo
+The Flying Burrito Brothers | US | m | The Gilded Palace of Sin (1969)
+Gram Parsons | US | | Grievous Angel (1974); GP (1973)
+Poco | US | m | Pickin' Up the Pieces (1969); A Good Feelin' to Know (1972)
+Dillard & Clark | US | | The Fantastic Expedition of Dillard & Clark (1968); Through the Morning, Through the Night (1969)
+Michael Nesmith | US | m | And the Hits Just Keep On Comin' (1972); Pretty Much Your Standard Ranch Stash (1973)
+New Riders of the Purple Sage | US | m | New Riders of the Purple Sage (1971); The Adventures of Panama Red (1973)
+Commander Cody and His Lost Planet Airmen | US | m | Lost in the Ozone (1971); Country Casanova (1973)
+Rick Nelson | US | m | Garden Party (1972)
+Pure Prairie League | US | m | Bustin' Out (1972); Two Lane Highway (1975)
+@Eagles : Desperado
+@Linda Ronstadt : Heart Like a Wheel
+Emmylou Harris | US | f | Pieces of the Sky (1975); Wrecking Ball (1995); Elite Hotel (1975)
+The Ozark Mountain Daredevils | US | m | The Ozark Mountain Daredevils (1973); It'll Shine When It Shines (1974)
 
 ## Country pop & country moderne | country-pop-modern-country | 1990-2025 | Le versant mainstream : stades, crossovers pop, grands chiffres de vente.
 Shania Twain | CA | f | Come On Over (1997); The Woman in Me (1995); Up! (2002)
@@ -147,10 +165,7 @@ Pistol Annies | US | f | * groupe
 Glen Campbell | US | | Gentle on My Mind (1967); By the Time I Get to Phoenix (1967); Wichita Lineman (1968)
 Lady Antebellum | US | fx | Lady Antebellum (2008); Need You Now (2010); Own the Night (2011)
 The Judds | US | | * groupe
-Rosanne Cash | US | f | * solo
 Lee Ann Womack | US | f | * solo
-Tanya Tucker | US | f | * solo
-Mary Chapin Carpenter | US | f | * solo
 Vince Gill | US | | * solo
 Brad Paisley | US | | * solo
 Kenny Rogers | US | | * solo
@@ -172,10 +187,7 @@ Kane Brown | US | m | Kane Brown (2016); Experiment (2018)
 Luke Combs | US | m | This One's for You (2017); What You See Is What You Get (2019)
 Morgan Wallen | US | m | Dangerous: The Double Album (2021); One Thing at a Time (2023)
 
-## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
-Gram Parsons | US | | Grievous Angel (1974); GP (1973)
-The Flying Burrito Brothers | US | m | The Gilded Palace of Sin (1969)
-Emmylou Harris | US | f | Pieces of the Sky (1975); Wrecking Ball (1995); Elite Hotel (1975)
+## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Uncle Tupelo, Lucinda Williams, No Depression…
 Uncle Tupelo | US | m | No Depression (1990); Anodyne (1993)
 Lucinda Williams | US | f | Car Wheels on a Gravel Road (1998); Lucinda Williams (1988); Essence (2001)
 Gillian Welch | US | f | Time (The Revelator) (2001); Revival (1996); Hell Among the Yearlings (1998)
@@ -200,6 +212,7 @@ Steve Earle | US | | Guitar Town (1986); Copperhead Road (1988); Townes (2009)
 Ry Cooder | US | | Paradise and Lunch (1974); Chicken Skin Music (1976); Paris, Texas (1985, BO)
 Iris DeMent | US | f | * solo
 The Highwomen | US | | * groupe
+Rosanne Cash | US | f | * solo
 
 ## Folk revival américain | american-folk-revival | 1940-1966 | Chants de protestation, guitares acoustiques et Greenwich Village.
 Bob Dylan | US | | Highway 61 Revisited (1965); Blonde on Blonde (1966); Blood on the Tracks (1975)
@@ -215,6 +228,7 @@ Dave Van Ronk | US | | Inside Dave Van Ronk (1964)
 Karen Dalton | US | f | In My Own Time (1971); It's So Hard to Tell Who's Going to Love You the Best (1969)
 Elizabeth Cotten | US | f | Folksongs and Instrumentals with Guitar (1958)
 Fred Neil | US | | * solo
+Kate Wolf | US | f | Lines on the Paper (1977)
 
 ## Chants de marins | sea-shanties | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
 A. L. Lloyd & Ewan MacColl | GB | m | Blow Boys Blow (1957)
@@ -299,10 +313,11 @@ Rod Stewart | GB | | * solo
 David Crosby | US | m | If I Could Only Remember My Name (1971); Croz (2014)
 Stephen Stills | US | m | Stephen Stills (1970); Stephen Stills 2 (1971)
 Richard Thompson | GB | m | Rumor and Sigh (1991); Hand of Kindness (1983); Henry the Human Fly (1972)
+Graham Nash | GB, US | m | Songs for Beginners (1971); Wild Tales (1974)
 
 ## Folk psychédélique & acid folk | psychedelic-folk-acid-folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
 @The Incredible String Band
-@Linda Perhacs
+Linda Perhacs | US | f | Parallelograms (1970)
 Pearls Before Swine | US | fx | One Nation Underground (1967)
 Forest | GB | m | Forest (1969)
 Trees | GB | fx | The Garden of Jane Delawney (1970)
@@ -324,13 +339,9 @@ Ringo Starr | GB | m | Ringo (1973); Beaucoups of Blues (1970); Goodnight Vienna
 Judee Sill | US | f | Judee Sill (1971); Heart Food (1973)
 Van Morrison | GB | | Astral Weeks (1968); Moondance (1970); Veedon Fleece (1974)
 Cat Stevens | GB | | Tea for the Tillerman (1970); Teaser and the Firecat (1971)
-Linda Perhacs | US | f | Parallelograms (1970)
 Rodriguez | US | | Cold Fact (1970); Coming from Reality (1971)
-Graham Nash | GB, US | m | Songs for Beginners (1971); Wild Tales (1974)
-Kate Wolf | US | f | Lines on the Paper (1977)
 Labi Siffre | GB | | Remember My Song (1975)
 John Lennon | GB | | * solo
-@Plastic Ono Band : Plastic Ono Band
 Paul McCartney | GB | | * solo
 Dennis Wilson | US | m | Pacific Ocean Blue (1977)
 Rickie Lee Jones | US | f | Rickie Lee Jones (1979); Pirates (1981)
@@ -387,20 +398,17 @@ Nadia Reid | NZ | f | Preservation (2017)
 Bright Eyes | US | m | I'm Wide Awake, It's Morning (2005); Lifted or The Story Is in the Soil, Keep Your Ear to the Ground (2002)
 Marika Hackman | GB | f | I'm Not Your Man (2017)
 Amen Dunes | US | m | * solo
-Andrew Bird | US | | * solo
 Jessica Pratt | US | f | * solo
 Mount Eerie | US | m | * solo
 Okkervil River | US | fx | * groupe
 The Decemberists | US | fx | * groupe
 The Mountain Goats | US | m | * groupe
 Anjimile | US | nb | Giver Taker (2020); The King (2023)
-Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
-Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
 
 ## Stomp & holler | stomp-holler | 2007-2020 | Banjos, grosse caisse au pied et « hey ! » repris en chœur : le folk des années 2010 passé aux stades.
-@Mumford & Sons
+Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
 The Avett Brothers | US | m | I and Love and You (2009); Emotionalism (2007)
 Noah and the Whale | GB | fx | Peaceful, the World Lays Me Down (2008); The First Days of Spring (2009)
 Edward Sharpe & the Magnetic Zeros | US | fx | Up From Below (2009); Here (2012)

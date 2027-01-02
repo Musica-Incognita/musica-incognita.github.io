@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 656,
-"artists": 7204,
-"albums": 11317,
+"subgenres": 658,
+"artists": 7209,
+"albums": 11327,
 "countries": 191
 },
 "families": {
@@ -58,7 +58,7 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 585
+"artists": 586
 },
 "hard-rock-heavy-metal-grunge": {
 "subs": [
@@ -337,7 +337,7 @@
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 589
+"artists": 585
 },
 "soul-funk": {
 "subs": [
@@ -364,7 +364,7 @@
 "neo-soul",
 "soul-revival"
 ],
-"artists": 211
+"artists": 214
 },
 "jazz": {
 "subs": [
@@ -398,7 +398,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 305
+"artists": 303
 },
 "blues": {
 "subs": [
@@ -430,6 +430,7 @@
 "bakersfield-sound",
 "outlaw-country",
 "texas-country-red-dirt",
+"country-rock",
 "country-pop-modern-country",
 "bro-country",
 "alt-country-americana",
@@ -450,7 +451,7 @@
 "stomp-holler",
 "chamber-folk"
 ],
-"artists": 346
+"artists": 352
 },
 "pop": {
 "subs": [
@@ -473,6 +474,7 @@
 "synth-pop",
 "sophisti-pop",
 "art-pop",
+"2000s-2020s-art-pop",
 "new-age-celtic-music",
 "classical-crossover",
 "90s-pop",
@@ -494,7 +496,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 490
+"artists": 491
 },
 "asian-pop": {
 "subs": [
@@ -536,7 +538,7 @@
 "v-pop",
 "vietnamese-rock-indie"
 ],
-"artists": 429
+"artists": 426
 },
 "french-chanson-pop": {
 "subs": [
@@ -673,7 +675,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 340
+"artists": 339
 },
 "western-northern-europe": {
 "subs": [
@@ -770,7 +772,7 @@
 "film-music",
 "video-game-music"
 ],
-"artists": 167
+"artists": 165
 }
 }
 }

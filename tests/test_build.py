@@ -357,9 +357,9 @@ class Rankings(unittest.TestCase):
         self.assertEqual([x["t"] for x in artists["porter"]["albums"]], ["Night"])
 
     def test_subgenre_too_big(self):
-        # rule since 3.4.0: fewer than 30 artists per subgenre (check.py fails otherwise)
-        subs = [{"name": "Juste", "artists": ["x"] * 29}, {"name": "Trop", "artists": ["x"] * 30}]
-        self.assertEqual(build.crowded(subs), ["Trop (30)"])
+        # rule since 4.3.6: 25 artists at most per subgenre (check.py fails otherwise)
+        subs = [{"name": "Juste", "artists": ["x"] * 25}, {"name": "Trop", "artists": ["x"] * 26}]
+        self.assertEqual(build.crowded(subs), ["Trop (26)"])
 
     def test_subgenre_too_small(self):
         # rule since 4.0.0: at least 5 artists per subgenre (check.py fails otherwise)

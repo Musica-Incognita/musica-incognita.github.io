@@ -89,10 +89,8 @@ Arch Enemy | SE | fx | Wages of Sin (2001); Doomsday Machine (2005)
 Gorguts | CA | m | Obscura (1998); Colored Sands (2013)
 Bolt Thrower | GB | fx | The IVth Crusade (1992); Realm of Chaos (1989)
 Incantation | US | m | Onward to Golgotha (1992); Diabolical Conquest (1998)
-Hypocrisy | SE | m | Abducted (1996); The Fourth Dimension (1994)
 Asphyx | NL | m | The Rack (1991); Last One on Earth (1992)
 Akercocke | GB | m | * groupe
-Rivers Of Nihil | US | m | Where Owls Know My Name (2018) [groupe]
 Blood Incantation | US | m | Hidden History of the Human Race (2019); Absolute Elsewhere (2024)
 Venom Prison | GB | fx | Animus (2016); Samsara (2019)
 Landmine Marathon | US | fx | Rusted Eyes Awake (2008)
@@ -114,6 +112,7 @@ Persefone | AD | m | Spiritual Migration (2013); Aathma (2017)
 Dark Tranquillity | SE | m | The Gallery (1995); Damage Done (2002)
 Soilwork | SE | m | Natural Born Chaos (2002)
 Insomnium | FI | m | Above the Weeping World (2006)
+Hypocrisy | SE | m | Abducted (1996); The Fourth Dimension (1994)
 
 ## Death metal technique | technical-death-metal | 1990-2015 | Virtuosité, structures labyrinthiques et influences jazz : le death metal comme défi instrumental.
 Atheist | US | m | Unquestionable Presence (1991)
@@ -126,6 +125,7 @@ Nile | US | m | Annihilation of the Wicked (2005); In Their Darkened Shrines (20
 Necrophagist | DE | m | Epitaph (2004)
 Decapitated | PL | m | Nihility (2002); Organic Hallucinosis (2006)
 Origin | US | m | Antithesis (2008)
+Rivers Of Nihil | US | m | Where Owls Know My Name (2018) [groupe]
 
 ## Brutal death metal & slam | brutal-death-metal-slam | 1991-2025 | Voix caverneuse, blasts incessants et « slams », ces riffs lents et massifs faits pour le pit : le death metal à son plus brutal.
 Suffocation | US | m | Effigy of the Forgotten (1991); Pierced from Within (1995)
@@ -449,6 +449,7 @@ A Perfect Circle | US | fx | Mer de Noms (2000) > Tool, Nine Inch Nails, Marilyn
 Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
 Scars on Broadway | US | m | Scars on Broadway (2008) [groupe] > System of a Down
 Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, The Jesus Lizard, Helmet, Melvins, Fantômas
+Flyleaf | US | fx | Flyleaf (2005)
 
 ## Funk metal | funk-metal | 1987-1999 | Basse slappée, riffs metal et esprit de fête : la fusion californienne d'avant le nu metal.
 @Faith No More
@@ -488,9 +489,7 @@ Coal Chamber | US | fx | Coal Chamber (1997); Chamber Music (1999)
 Brian Welch | US | m | Save Me from Myself (2008)
 Kittie | CA | f | Spit (2000); Oracle (2001)
 Otep | US | fx | Sevas Tra (2002); The Ascension (2007)
-Mass Hysteria | FR | m | Contraddiction (1999)
 Eths | FR | fx | Soma (2004); Tératologie (2008)
-Flyleaf | US | fx | Flyleaf (2005)
 Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
 Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
 One Day as a Lion | US | m | One Day as a Lion (2008, EP) [groupe] > Rage Against the Machine
@@ -506,7 +505,7 @@ Rob Zombie | US | m | Hellbilly Deluxe (1998); The Sinister Urge (2001); Educate
 Fear Factory | US | m | Demanufacture (1995)
 KMFDM | DE | fx | Nihil (1995); Angst (1993)
 Static-X | US | m | Wisconsin Death Trip (1999); Machine (2001)
-@Mass Hysteria
+Mass Hysteria | FR | m | Contraddiction (1999)
 Author & Punisher | US | | Krüller (2022); Beastland (2018)
 3Teeth | US | m | Metawar (2019) [groupe]
 Life of Agony | US | fx | * groupe

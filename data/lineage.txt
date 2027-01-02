@@ -427,9 +427,10 @@ nashville-sound-countrypolitan < classic-country-honky-tonk, traditional-pop-cro
 bakersfield-sound < classic-country-honky-tonk, rockabilly
 outlaw-country < classic-country-honky-tonk, bakersfield-sound
 texas-country-red-dirt < outlaw-country
+country-rock < folk-rock, bakersfield-sound
 country-pop-modern-country < nashville-sound-countrypolitan, heartland-rock
 bro-country < country-pop-modern-country, southern-rock
-alt-country-americana < outlaw-country, folk-rock
+alt-country-americana < country-rock, outlaw-country
 american-folk-revival < old-time-appalachian-music, delta-blues
 *sea-shanties <
 *north-american-indigenous-music <
@@ -467,6 +468,7 @@ eurobeat-the-hit-factory < hi-nrg, italo-disco
 synth-pop < krautrock, new-wave
 sophisti-pop < new-wave, quiet-storm-boogie
 art-pop < art-rock, baroque-pop-sunshine-pop
+2000s-2020s-art-pop < art-pop, electropop-indietronica
 new-age-celtic-music < ambient, irish-celtic-folk
 classical-crossover < adult-contemporary, musicals-cabaret
 90s-pop < 80s-pop

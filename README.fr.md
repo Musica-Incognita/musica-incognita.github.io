@@ -10,9 +10,9 @@ Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genr
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
+Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 25), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer ou Qobuz, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 7 200 artistes, 656 sous-genres répartis en 22 familles, 191 pays ; interface
+modifiable dans les paramètres). Environ 7 200 artistes, 658 sous-genres répartis en 22 familles, 191 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
 **La musique classique** a son propre site, sur le même modèle, à l'adresse **https://musica-incognita.github.io/classical/** : 92 répertoires par formation et

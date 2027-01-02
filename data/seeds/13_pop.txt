@@ -12,13 +12,14 @@ Laufey | IS | f | Everything I Know About Love (2022); Bewitched (2023); A Matte
 
 ## Easy listening, lounge & library music | easy-listening-lounge | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
 @Burt Bacharach
-@Piero Umiliani
+Piero Umiliani | IT | | Svezia, inferno e paradiso (1968, BO)
 Ray Conniff | US | | 's Wonderful! (1956)
 Bert Kaempfert | DE | | Wonderland by Night (1960)
 Herb Alpert & the Tijuana Brass | US | m | Whipped Cream & Other Delights (1965)
 James Last | DE | | Non Stop Dancing (1965)
 Basil Kirchin | GB | | Worlds Within Worlds (1971)
 Combustible Edison | US | fx | I, Swinger (1994)
+Alessandro Alessandroni | IT | | Industria (1972)
 
 ## Comédie musicale & cabaret | musicals-cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
 Kurt Weill | DE, US | m | Die Dreigroschenoper (1928)
@@ -134,7 +135,6 @@ Eric Carmen | US | m | Eric Carmen (1975); Boats Against the Current (1977)
 Jeff Lynne | GB | m | Armchair Theatre (1990); Long Wave (2012)
 Lindsey Buckingham | US | m | Law and Order (1981); Go Insane (1984); Out of the Cradle (1992); Under the Skin (2006)
 Christopher Cross | US | | Christopher Cross (1979); Another Page (1983)
-Steve Lukather | US | m | Lukather (1989); Candyman (1994); Ever Changing Times (2008)
 Mike Love | US | m | Looking Back with Love (1981); Unleash the Love (2017)
 Donald Fagen | US | m | The Nightfly (1982); Kamakiriad (1993); Morph the Cat (2006)
 
@@ -262,7 +262,7 @@ The Style Council | GB | fx | Our Favourite Shop (1985)
 Swing Out Sister | GB | fx | It's Better to Travel (1987)
 Danny Wilson | GB | m | Meet Danny Wilson (1987)
 
-## Art pop | art-pop | 1972-2025 | Pop ambitieuse et expérimentale, de Bowie à Björk : la pop comme œuvre d'art.
+## Art pop | art-pop | 1967-2000 | Pop ambitieuse et expérimentale, de Bowie à Björk : la pop comme œuvre d'art.
 @Scott Walker
 @David Bowie : Low
 @Roxy Music : Avalon
@@ -277,20 +277,22 @@ Bryan Ferry | GB | | Boys and Girls (1985)
 David Byrne | US, GB | m | Rei Momo (1989); American Utopia (2018); Grown Backwards (2004)
 Damon Albarn | GB | m | Everyday Robots (2014); The Nearer the Fountain, More Pure the Stream Flows (2021)
 David Sylvian | GB | m | Secrets of the Beehive (1987); Brilliant Trees (1984); Gone to Earth (1986)
-Julia Holter | US | f | Have You in My Wilderness (2015); Loud City Song (2013); Aviary (2018)
-Jenny Hval | NO | f | Blood Bitch (2016); Apocalypse, Girl (2015)
-Caroline Polachek | US | f | Pang (2019); Desire, I Want to Turn Into You (2023)
-Kate NV | RU | f | Room for the Moon (2020)
+
+## Art pop 2000-2025 | 2000s-2020s-art-pop | 2000-2025 | La pop d'auteur à l'heure de l'ordinateur : voix transformées, orchestrations étranges et mélodies malgré tout.
 Grimes | CA | f | Visions (2012); Art Angels (2015)
-Tune-Yards | US | fx | W H O K I L L (2011); Nikki Nack (2014)
-Anna Calvi | GB | f | Anna Calvi (2011); Hunter (2018)
-Kae Tempest | GB | nb | Let Them Eat Chaos (2016); Everybody Down (2014)
-Perfume Genius | US | | No Shape (2017); Set My Heart on Fire Immediately (2020)
+Julia Holter | US | f | Have You in My Wilderness (2015); Loud City Song (2013); Aviary (2018)
+Caroline Polachek | US | f | Pang (2019); Desire, I Want to Turn Into You (2023)
 ANOHNI | US, GB | f | * solo
-U.S. Girls | CA, US | f | * solo
+Perfume Genius | US | | No Shape (2017); Set My Heart on Fire Immediately (2020)
+Tune-Yards | US | fx | W H O K I L L (2011); Nikki Nack (2014)
+Jenny Hval | NO | f | Blood Bitch (2016); Apocalypse, Girl (2015)
+Anna Calvi | GB | f | Anna Calvi (2011); Hunter (2018)
 Planningtorock | GB | nb | W (2011); All Love's Legal (2014); Powerhouse (2018)
-Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2020)
 Zola Jesus | US | f | Stridulum II (2010); Conatus (2011)
+U.S. Girls | CA, US | f | * solo
+Kae Tempest | GB | nb | Let Them Eat Chaos (2016); Everybody Down (2014)
+Kate NV | RU | f | Room for the Moon (2020)
+Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2020)
 
 ## New age & musiques celtiques | new-age-celtic-music | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
 @Dead Can Dance : Into the Labyrinth
@@ -384,6 +386,7 @@ Alanis Morissette | CA | f | Jagged Little Pill (1995); Supposed Former Infatuat
 Sinéad O'Connor | IE | f | I Do Not Want What I Haven't Got (1990); The Lion and the Cobra (1987)
 Ani DiFranco | US | f | Dilate (1996); Little Plastic Castle (1998)
 Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupid (1995)
+Mary Chapin Carpenter | US | f | * solo
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
@@ -398,10 +401,11 @@ Talulah Gosh | GB | fx | Backwash (1996, compil)
 @Magnetic Fields : 69 Love Songs
 @Rufus Wainwright
 Sean Lennon | US | m | Into the Sun (1998); Friendly Fire (2006)
-@Andrew Bird
+Andrew Bird | US | | * solo
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
+Kelsey Lu | US | f | Blood (2019)
 
 ## Singer-songwriters 2000-2025 | 2000s-2020s-singer-songwriters | 2000-2025 | De Rufus Wainwright à Lana Del Rey : les grandes plumes solo du XXIe siècle.
 Lana Del Rey | US | f | Norman Fucking Rockwell! (2019); Born to Die (2012); Ultraviolence (2014)
@@ -516,6 +520,7 @@ Ashlee Simpson | US | f | * solo
 Anna Vissi | CY, GR | f | Kravgi (2000)
 Prāta Vētra | LV | m | Among the Suns (2000); Online (2001)
 Bathiya & Santhush | LK | m | Ethnic Lady (2000)
+Ira Losco | MT | f | No Sinner No Saint (2018)
 
 ## Pop 2010s | 2010s-pop | 2010-2019 | Rihanna, Adele, Taylor Swift, Lorde : la pop à l'ère du streaming et ses grandes autrices.
 Rihanna | BB | f | Anti (2016); Good Girl Gone Bad (2007); Loud (2010)
@@ -543,7 +548,6 @@ Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
 King Princess | US | nb | Cheap Queen (2019); Hold On Baby (2022); Girl Violence (2025)
 Hayley Kiyoko | US | f | Expectations (2018)
 LSD | US, GB, AU | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Major Lazer
-Ira Losco | MT | f | No Sinner No Saint (2018)
 
 ## Alt-pop | alt-pop | 2011-2025 | Le format de la pop, l'humeur de l'indé : voix feutrées, productions sombres et refrains en demi-teinte.
 @Lana Del Rey
@@ -609,7 +613,6 @@ Juanes | CO | | Un Día Normal (2002); Mi Sangre (2004)
 Thalía | MX | f | Amor a la Mexicana (1997)
 Paulina Rubio | MX | f | Paulina (2000)
 Alejandro Sanz | ES | | Más (1997); El Alma al Aire (2000)
-Rocío Jurado | ES | f | Paloma brava (1985)
 C. Tangana | ES | | * solo
 Jenni Rivera | US, MX | f | * solo
 José Feliciano | PR, US | m | Feliciano! (1968); Me Enamoré (1982)

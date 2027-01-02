@@ -482,7 +482,7 @@ def major_entries(entries, artists, resolve, find):
     return [e for e in entries if keep(e)]
 
 
-SUB_LIMIT = 30  # 29 artists at most per subgenre (rule since 3.4.0, checked by check.py): a ceiling, the right size is 10 to 15
+SUB_LIMIT = 26  # 25 artists at most per subgenre (rule since 4.3.6, 29 since 3.4.0; checked by check.py): a ceiling, the right size is 10 to 15
 
 
 LINEAGE = ROOT / "data" / "lineage.txt"

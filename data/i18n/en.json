@@ -1493,6 +1493,10 @@
    "Texas country & red dirt",
    "Texas songwriters and Oklahoma country rock: roads, bars and stories."
   ],
+  "country-rock": [
+   "Country rock",
+   "Steel guitar and long hair: Los Angeles plugs Nashville in, from the Byrds to the Eagles."
+  ],
   "country-pop-modern-country": [
    "Country pop & modern country",
    "The mainstream side: stadiums, pop crossovers, huge sales."
@@ -1503,7 +1507,7 @@
   ],
   "alt-country-americana": [
    "Alt-country & americana",
-   "Country revisited by indie rock and songwriting: Gram Parsons, No Depression…"
+   "Country revisited by indie rock and songwriting: Uncle Tupelo, Lucinda Williams, No Depression…"
   ],
   "american-folk-revival": [
    "American folk revival",
@@ -1644,6 +1648,10 @@
   "art-pop": [
    "Art pop",
    "Ambitious, experimental pop from Bowie to Björk: pop as a work of art."
+  ],
+  "2000s-2020s-art-pop": [
+   "Art pop 2000-2025",
+   "Auteur pop in the laptop age: altered voices, strange arrangements and melodies all the same."
   ],
   "new-age-celtic-music": [
    "New age & Celtic music",

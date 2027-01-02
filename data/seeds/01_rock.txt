@@ -183,7 +183,7 @@ Infectious Grooves | US | m | The Plague That Makes Your Booty Move... It's the 
 ## Jazz-rock | jazz-rock | 1968-1976 | Cuivres, improvisation et rythmique rock : la rencontre des deux mondes à la fin des années 60.
 @Frank Zappa
 @Chicago
-@Blood, Sweat & Tears : Blood, Sweat & Tears
+Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
 Jack Bruce | GB | m | Songs for a Tailor (1969); Harmony Row (1971); Things We Like (1970)
 Colosseum | GB | fx | Valentyne Suite (1969)
 Nucleus | GB | m | Elastic Rock (1970)
@@ -397,6 +397,7 @@ Europe | SE | m | The Final Countdown (1986); Out of This World (1988)
 FM | GB | m | Indiscreet (1986); Tough It Out (1989)
 Giant | US | m | Last of the Runaways (1989); Time to Burn (1992)
 Work of Art | SE | m | Artwork (2008); In Progress (2011)
+Steve Lukather | US | m | Lukather (1989); Candyman (1994); Ever Changing Times (2008)
 
 ## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
@@ -634,6 +635,7 @@ The Kills | US, GB | fx | Keep On Your Mean Side (2003)
 Black Lips | US | m | Good Bad Not Evil (2007)
 The Dead Weather | US | fx | Sea of Cowards (2010) > The Kills, The White Stripes
 The Raconteurs | US | m | Broken Boy Soldiers (2006); Consolers of the Lonely (2008) [groupe] > The White Stripes, The Dead Weather
+Black Rebel Motorcycle Club | US | fx | * groupe
 
 ## Indie rock nord-américain 2000s | 2000s-north-american-indie-rock | 2000-2012 | L'âge d'or de Pitchfork : fanfares, chœurs et lyrisme.
 Arcade Fire | CA | fx | Funeral (2004); Neon Bible (2007); The Suburbs (2010)
@@ -648,7 +650,6 @@ Vampire Weekend | US | m | Vampire Weekend (2008); Modern Vampires of the City (
 The New Pornographers | CA | fx | Mass Romantic (2000); Twin Cinema (2005)
 Feist | CA | f | The Reminder (2007); Let It Die (2004); Metals (2011)
 Band of Horses | US | m | * groupe
-Black Rebel Motorcycle Club | US | fx | * groupe
 Constantines | CA | m | * groupe
 Destroyer | CA | m | * solo
 Girls | US | m | * groupe
