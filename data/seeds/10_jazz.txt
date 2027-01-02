@@ -233,6 +233,15 @@ Charbel Rouhana | LB | m | Salamat (1997)
 Cuong Vu | US, VN | m | It's Mostly Residual (2005)
 Dhafer Youssef | TN | m | Diwan of Beauty and Odd (2016)
 
+## Jazz-rock | jazz-rock | 1968-1976 | Cuivres, improvisation et rythmique rock : la rencontre des deux mondes à la fin des années 60.
+@Frank Zappa
+@Chicago
+Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
+Jack Bruce | GB | m | Songs for a Tailor (1969); Harmony Row (1971); Things We Like (1970)
+Colosseum | GB | fx | Valentyne Suite (1969)
+Nucleus | GB | m | Elastic Rock (1970)
+Brand X | GB | m | Unorthodox Behaviour (1976)
+
 ## Jazz fusion | jazz-fusion | 1969-1980 | Jazz électrique : rock, funk et synthés.
 @Miles Davis : Bitches Brew
 @Herbie Hancock : Head Hunters

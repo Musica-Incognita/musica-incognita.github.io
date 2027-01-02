@@ -161,24 +161,6 @@ Graham Parker & the Rumour | GB | m | Howlin' Wind (1976)
 Nick Lowe | GB | | Jesus of Cool (1978)
 Dave Edmunds | GB | | Repeat When Necessary (1979)
 
-## Funk rock | funk-rock | 1969-1991 | Guitares rock sur grooves funk : basse slappée, cuivres et énergie.
-@Sly & the Family Stone : Stand!
-@Red Hot Chili Peppers
-@Faith No More
-@Living Colour
-Mother's Finest | US | fx | Another Mother Further (1977)
-Fishbone | US | m | Truth and Soul (1988)
-Infectious Grooves | US | m | The Plague That Makes Your Booty Move... It's the Infectious Grooves (1991) [groupe] > Jane's Addiction, Metallica
-
-## Jazz-rock | jazz-rock | 1968-1976 | Cuivres, improvisation et rythmique rock : la rencontre des deux mondes à la fin des années 60.
-@Frank Zappa
-@Chicago
-Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
-Jack Bruce | GB | m | Songs for a Tailor (1969); Harmony Row (1971); Things We Like (1970)
-Colosseum | GB | fx | Valentyne Suite (1969)
-Nucleus | GB | m | Elastic Rock (1970)
-Brand X | GB | m | Unorthodox Behaviour (1976)
-
 ## Rock progressif classique | classic-progressive-rock | 1967-1981 | Morceaux-fleuves, influences classiques et jazz, virtuosité et concept-albums.
 King Crimson | GB | m | In the Court of the Crimson King (1969); Red (1974); Larks' Tongues in Aspic (1973)
 Yes | GB | m | Close to the Edge (1972); Fragile (1971); The Yes Album (1971)

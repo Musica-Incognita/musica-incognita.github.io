@@ -367,9 +367,9 @@ class Rankings(unittest.TestCase):
         self.assertEqual(build.sparse(subs), ["Trop peu (4)"])
 
     def test_family_too_big(self):
-        # rule since 4.3.8: 48 subgenres at most per family (check.py fails otherwise)
-        fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 48), ("Trop", 49))]
-        self.assertEqual(build.crowded_families(fams), ["Trop (49)"])
+        # rule since 4.3.9: 45 subgenres at most per family (check.py fails otherwise)
+        fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 45), ("Trop", 46))]
+        self.assertEqual(build.crowded_families(fams), ["Trop (46)"])
 
     def test_family_too_small(self):
         # rule since 4.3.8: at least 10 subgenres and 100 artists per family, an artist of two subgenres counting once

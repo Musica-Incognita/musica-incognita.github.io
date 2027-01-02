@@ -49,6 +49,15 @@ The Charlie Daniels Band | US | m | Fire on the Mountain (1974)
 Outlaws | US | m | Outlaws (1975)
 Molly Hatchet | US | m | Flirtin' with Disaster (1979)
 
+## Funk rock | funk-rock | 1969-1991 | Guitares rock sur grooves funk : basse slappée, cuivres et énergie.
+@Sly & the Family Stone : Stand!
+@Red Hot Chili Peppers
+@Faith No More
+@Living Colour
+Mother's Finest | US | fx | Another Mother Further (1977)
+Fishbone | US | m | Truth and Soul (1988)
+Infectious Grooves | US | m | The Plague That Makes Your Booty Move... It's the Infectious Grooves (1991) [groupe] > Jane's Addiction, Metallica
+
 ## Heavy metal & NWOBHM | heavy-metal-nwobhm | 1970-1985 | Les fondateurs et la New Wave of British Heavy Metal : riffs, cuir et twin guitars.
 Black Sabbath | GB | m | Paranoid (1970); Master of Reality (1971); Black Sabbath (1970)
 Judas Priest | GB | m | British Steel (1980); Screaming for Vengeance (1982); Painkiller (1990)
@@ -343,6 +352,14 @@ Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
 Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
 One Day as a Lion | US | m | One Day as a Lion (2008, EP) [groupe] > Rage Against the Machine
 Prophets of Rage | US | m | Prophets of Rage (2017) [groupe] > Rage Against the Machine, Public Enemy, Cypress Hill, Audioslave
+
+## Rock industriel | industrial-rock | 1992-1996 | Guitares, samples et machines : le rock passé au filtre de la musique industrielle.
+@Nine Inch Nails : Pretty Hate Machine
+@Ministry
+@Marilyn Manson : Mechanical Animals
+@KMFDM
+Filter | US | m | Short Bus (1995)
+Stabbing Westward | US | m | Wither Blister Burn & Peel (1996)
 
 ## Hard rock 2000-2025 | 2000s-2020s-hard-rock | 2000-2025 | Le retour du gros riff : nouveaux groupes fidèles aux années 70 et supergroupes de vétérans.
 The Darkness | GB | m | * groupe

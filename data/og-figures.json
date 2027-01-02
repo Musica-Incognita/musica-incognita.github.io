@@ -1,6 +1,6 @@
 {
 "site": {
-"subgenres": 664,
+"subgenres": 662,
 "artists": 7327,
 "albums": 11543,
 "countries": 191
@@ -21,8 +21,6 @@
 "american-classic-rock",
 "heartland-rock",
 "pub-rock",
-"funk-rock",
-"jazz-rock",
 "classic-progressive-rock",
 "european-progressive-rock",
 "canterbury-scene",
@@ -56,13 +54,14 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 562
+"artists": 551
 },
 "hard-rock-heavy-metal-grunge": {
 "subs": [
 "70s-hard-rock",
 "heavy-psych-occult-rock",
 "southern-rock",
+"funk-rock",
 "heavy-metal-nwobhm",
 "80s-90s-hard-rock",
 "aor",
@@ -79,9 +78,10 @@
 "funk-metal",
 "alternative-metal",
 "nu-metal-rap-metal",
+"industrial-rock",
 "2000s-2020s-hard-rock"
 ],
-"artists": 300
+"artists": 309
 },
 "metal": {
 "subs": [
@@ -118,7 +118,6 @@
 "melodic-metalcore",
 "mathcore",
 "industrial-metal",
-"industrial-rock",
 "neue-deutsche-harte",
 "symphonic-metal",
 "gothic-metal",
@@ -132,7 +131,7 @@
 "avant-garde-metal",
 "christian-metal"
 ],
-"artists": 499
+"artists": 497
 },
 "punk": {
 "subs": [
@@ -144,9 +143,7 @@
 "oi-street-punk",
 "anarcho-punk",
 "deutschpunk",
-"2-tone-ska-revival",
 "ska-punk",
-"skacore",
 "hardcore-punk",
 "new-york-hardcore-youth-crew",
 "beatdown-hardcore",
@@ -176,7 +173,6 @@
 "synth-punk",
 "egg-punk",
 "gothic-rock",
-"coldwave-darkwave",
 "dance-punk-disco-punk",
 "post-hardcore",
 "sass",
@@ -185,7 +181,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 556
+"artists": 540
 },
 "house-techno-dance": {
 "subs": [
@@ -235,6 +231,7 @@
 "ambient",
 "kankyo-ongaku",
 "minimal-synth",
+"coldwave-darkwave",
 "ebm-electro-industrial",
 "aggrotech-electro-industrial",
 "futurepop",
@@ -257,7 +254,7 @@
 "witch-house",
 "2010s-melodic-electronic"
 ],
-"artists": 302
+"artists": 309
 },
 "drum-bass": {
 "subs": [
@@ -304,7 +301,6 @@
 "southern-hip-hop",
 "memphis-rap",
 "bounce-dirty-south",
-"crunk-snap",
 "alternative-underground-hip-hop",
 "instrumental-hip-hop",
 "lo-fi-hip-hop-chillhop",
@@ -387,6 +383,7 @@
 "free-improvisation",
 "chamber-jazz",
 "indo-jazz-world-jazz",
+"jazz-rock",
 "jazz-fusion",
 "european-jazz-ecm",
 "polish-jazz",
@@ -398,7 +395,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 303
+"artists": 310
 },
 "blues": {
 "subs": [
@@ -566,6 +563,7 @@
 "mento",
 "calypso-soca",
 "ska-rocksteady",
+"2-tone-ska-revival",
 "roots-reggae",
 "dub-jamaica",
 "lovers-rock",
@@ -577,7 +575,7 @@
 "kompa-zouk",
 "mizik-rasin-haitian-music"
 ],
-"artists": 165
+"artists": 172
 },
 "latin-america": {
 "subs": [

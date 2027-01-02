@@ -68,7 +68,7 @@ Details in `docs/data.md` (one file per family, order of blocks and lines = disp
   |---|---|---|
   | Artists in a subgenre, at most (`SUB_LIMIT`, since 4.3.6; 29 before) | 25: a ceiling, not a target | take less from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split the subgenre |
   | Artists in a subgenre, at least (`SUB_MIN`, since 4.0.0) | 5 | find artists who really belong to the scene, or merge it with a neighbour |
-  | Subgenres in a family, at most (`FAM_LIMIT`, since 4.3.8; 49 before) | 48 | move subgenres to a neighbouring family, or split it |
+  | Subgenres in a family, at most (`FAM_LIMIT`, since 4.3.9; 49 before) | 45 | move subgenres to a neighbouring family, or split it |
   | Subgenres and artists in a family, at least (`FAM_MIN`, `FAM_MIN_ARTISTS`, since 4.3.8) | 10 and 100 | fill the family out, or merge it with a neighbour |
 
 - Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance, renown, links, worth for discovery) on

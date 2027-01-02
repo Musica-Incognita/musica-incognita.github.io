@@ -168,7 +168,6 @@ anarcho-punk < punk-rock
 deutschpunk < punk-rock, hardcore-punk
 2-tone-ska-revival < ska-rocksteady, punk-rock
 ska-punk < 2-tone-ska-revival, hardcore-punk
-skacore < ska-punk, hardcore-punk
 hardcore-punk < punk-rock
 new-york-hardcore-youth-crew < hardcore-punk
 beatdown-hardcore < new-york-hardcore-youth-crew, crossover-thrash
@@ -313,13 +312,12 @@ bay-area-mob-music-hyphy < gangsta-rap-g-funk
 pop-rap < golden-age-hip-hop, new-jack-swing
 southern-hip-hop < golden-age-hip-hop, gangsta-rap-g-funk
 memphis-rap < southern-hip-hop
-bounce-dirty-south < southern-hip-hop, electro-detroit-miami
-crunk-snap < memphis-rap, bounce-dirty-south
+bounce-dirty-south < southern-hip-hop, electro-detroit-miami, memphis-rap
 alternative-underground-hip-hop < jazz-rap-native-tongues, 90s-east-coast-boom-bap
 instrumental-hip-hop < 90s-east-coast-boom-bap, trip-hop
 lo-fi-hip-hop-chillhop < instrumental-hip-hop, jazz-rap-native-tongues
 mainstream-hip-hop < 90s-east-coast-boom-bap, southern-hip-hop, pop-rap
-trap < crunk-snap, memphis-rap
+trap < bounce-dirty-south, memphis-rap
 drill < trap
 detroit-trap-street-rap < trap
 cloud-rap-emo-rap < trap, emo-pop
