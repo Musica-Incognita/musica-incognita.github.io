@@ -1730,78 +1730,6 @@
 },
 "queried": true
 },
-"mother-s-finest": {
-"mbid": "7b38a145-7137-4c61-8d04-89ade521a6fc",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1972,
-"albums": {},
-"queried": false
-},
-"fishbone": {
-"mbid": "9f3764c0-c9f4-4e20-b7a8-9993124fb1b2",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {},
-"queried": false
-},
-"infectious-grooves": {
-"mbid": "7e14cf06-532b-4789-8c03-5aa13da4f6f3",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1990,
-"albums": {},
-"queried": false
-},
-"blood-sweat-tears": {
-"mbid": "f81d592c-993f-4693-b53a-57db5a6257b9",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1967,
-"albums": {},
-"queried": false
-},
-"jack-bruce": {
-"mbid": "94a24504-3548-4bde-a89b-273d277d194e",
-"country": "GB",
-"gender": "male",
-"type": "Person",
-"begin": 1943,
-"albums": {},
-"queried": false
-},
-"colosseum": {
-"mbid": "76613929-cd74-4e16-9fc1-b8fd1dda8368",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1968,
-"albums": {},
-"queried": false
-},
-"nucleus": {
-"mbid": "02614aa0-a9f2-4f0f-85c2-2aea518deb03",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1969,
-"albums": {},
-"queried": false
-},
-"brand-x": {
-"mbid": "097c86bc-b2b6-4791-833b-39b5385fe3e6",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1976,
-"albums": {},
-"queried": false
-},
 "king-crimson": {
 "mbid": "b38225b8-8e5f-42aa-bcdc-7bae5b5bdab3",
 "country": "GB",
@@ -7641,6 +7569,33 @@
 "albums": {},
 "queried": false
 },
+"mother-s-finest": {
+"mbid": "7b38a145-7137-4c61-8d04-89ade521a6fc",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"fishbone": {
+"mbid": "9f3764c0-c9f4-4e20-b7a8-9993124fb1b2",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {},
+"queried": false
+},
+"infectious-grooves": {
+"mbid": "7e14cf06-532b-4789-8c03-5aa13da4f6f3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
 "black-sabbath": {
 "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
 "country": "GB",
@@ -10411,6 +10366,24 @@
 "gender": null,
 "type": "Group",
 "begin": 2016,
+"albums": {},
+"queried": false
+},
+"filter": {
+"mbid": "6ae51665-8261-4ae5-883f-1899651ad31b",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"stabbing-westward": {
+"mbid": "6f29020d-49c1-4e26-869a-0603d14b7ca7",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
 "albums": {},
 "queried": false
 },
@@ -15595,24 +15568,6 @@
 "albums": {},
 "queried": false
 },
-"filter": {
-"mbid": "6ae51665-8261-4ae5-883f-1899651ad31b",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1993,
-"albums": {},
-"queried": false
-},
-"stabbing-westward": {
-"mbid": "6f29020d-49c1-4e26-869a-0603d14b7ca7",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1985,
-"albums": {},
-"queried": false
-},
 "megaherz": {
 "mbid": "9aa69733-db92-44b2-b1dc-76cc68b462cc",
 "country": "DE",
@@ -18965,114 +18920,6 @@
 }
 },
 "queried": true
-},
-"the-specials": {
-"mbid": "07eb40a2-2914-439c-a01d-15a685b84ddf",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1977,
-"albums": {
-"More Specials": {
-"y": 1980,
-"id": "da095ec5-ca70-30ab-bd36-45ef961dced7",
-"title": "More Specials"
-}
-},
-"queried": true
-},
-"madness": {
-"mbid": "5f58803e-8c4c-478e-8b51-477f38483ede",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1976,
-"albums": {
-"One Step Beyond...": {
-"y": 1979,
-"id": "f1e1b952-ec8d-363a-bd63-4c72d248cb51",
-"title": "One Step Beyond…"
-},
-"Absolutely": {
-"y": 1980,
-"id": "fb98f691-d804-32fe-8e5c-c2f1850d76ba",
-"title": "Absolutely"
-},
-"The Rise & Fall": {
-"y": 1982,
-"id": "7b3c2ec0-7390-39eb-a23c-f33d760f274a",
-"title": "The Rise & Fall"
-}
-},
-"queried": true
-},
-"the-selecter": {
-"mbid": "1329faaf-799f-44e2-91f9-87fe52f17afd",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {
-"Too Much Pressure": {
-"y": 1980,
-"id": "add7a6c2-99f9-3b31-acb5-2fb6a5a3f2cb",
-"title": "Too Much Pressure"
-}
-},
-"queried": true
-},
-"the-beat": {
-"mbid": "9727e632-c228-47f8-a7ae-398df94f00c7",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {
-"I Just Can't Stop It": {
-"y": 1980,
-"id": "114cb3a9-9732-3f59-8a46-73cc65a47d16",
-"title": "I Just Can’t Stop It"
-}
-},
-"queried": true
-},
-"the-bodysnatchers": {
-"mbid": "25b33c9f-f091-43e7-82b4-3217a62811b0",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1979,
-"albums": {},
-"queried": false
-},
-"bad-manners": {
-"mbid": "30af8e71-6a16-4319-a130-fd09707b5be5",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 1976,
-"albums": {
-"Ska 'n' B": {
-"y": 1980,
-"id": "13a381ec-cc1c-3417-8c82-8bc97885f9af",
-"title": "Ska ’n’ B"
-},
-"Gosh It's... Bad Manners": {
-"y": 1981,
-"id": "6058891b-1b3d-35e3-a2ff-810767035bec",
-"title": "Gosh! It’s… Bad Manners"
-}
-},
-"queried": true
-},
-"tokyo-ska-paradise-orchestra": {
-"mbid": "d77f4539-0661-4741-9307-60ebbd72f5ee",
-"country": "JP",
-"gender": null,
-"type": "Group",
-"begin": 1985,
-"albums": {},
-"queried": false
 },
 "operation-ivy": {
 "mbid": "931e1d1f-6b2f-4ff8-9f70-aa537210cd46",
@@ -24382,190 +24229,6 @@
 "gender": null,
 "type": "Group",
 "begin": 1981,
-"albums": {},
-"queried": false
-},
-"kas-product": {
-"mbid": "0450cc6d-6130-41df-bf08-b3a23e333aaf",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1980,
-"albums": {
-"Try Out": {
-"y": 1981,
-"id": "6ede25d9-e03a-3ddd-b1ac-c7b92dfa0773",
-"title": "Try Out"
-},
-"By Pass": {
-"y": 1983,
-"id": "11f0d47f-16d2-3d19-b247-c8c7e5b2eca6",
-"title": "By Pass"
-}
-},
-"queried": true
-},
-"asylum-party": {
-"mbid": "e1b01184-814e-44bd-8ff9-48389a71f052",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1985,
-"albums": {
-"Borderline": {
-"y": 1989,
-"id": "49ee6d2c-2f1b-31e3-9bb7-0fa95b525b26",
-"title": "Borderline"
-}
-},
-"queried": true
-},
-"trisomie-21": {
-"mbid": "205dd71b-69bb-4844-8c30-74938eff4cc4",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1980,
-"albums": {
-"Chapter IV": {
-"y": 1986,
-"id": "d2f436c5-0bcb-3efd-85a9-621c91ea715c",
-"title": "Chapter IV: Le Je-Ne-Sais-Quoi Et Le Presque Rien"
-},
-"Passions divisées": {
-"y": 1984,
-"id": "fe60854c-5dc2-46e5-a888-8376bfcaf55d",
-"title": "Passions divisées"
-}
-},
-"queried": true
-},
-"martin-dupont": {
-"mbid": "bbb1f7fa-aa8c-416f-8a5a-5ca26ee24827",
-"country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1982,
-"albums": {
-"Just Because": {
-"y": 1984,
-"id": "0bb615be-e513-4e76-97f1-98709b194ee5",
-"title": "Just Because"
-}
-},
-"queried": true
-},
-"clan-of-xymox": {
-"mbid": "1fc54353-dcd0-47b1-bb59-7bd2974df829",
-"country": "NL",
-"gender": null,
-"type": "Group",
-"begin": 1984,
-"albums": {
-"Clan of Xymox": {
-"y": 1985,
-"id": "db4393ee-e33e-340c-b367-c1abf8e40c87",
-"title": "Clan of Xymox"
-},
-"Medusa": {
-"y": 1986,
-"id": "9a1e189b-3537-3f4a-83c8-e078c441ed3d",
-"title": "Medusa"
-}
-},
-"queried": true
-},
-"lebanon-hanover": {
-"mbid": "7de3b7b4-8288-4baf-929b-98af9224c0cb",
-"country": "DE",
-"gender": null,
-"type": "Group",
-"begin": 2010,
-"albums": {
-"Tomb for Two": {
-"y": 2013,
-"id": "b0d01bee-4ee8-43ba-a48b-e84e05781ce2",
-"title": "Tomb for Two"
-},
-"Besides the Abyss": {
-"y": 2015,
-"id": "00e4a7ce-fbc1-4e88-8d07-8dcf308e4183",
-"title": "Besides the Abyss"
-}
-},
-"queried": true
-},
-"boy-harsher": {
-"mbid": "6dc9bc09-a0c7-40f9-b491-f90845927533",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2013,
-"albums": {
-"Yr Body Is Nothing": {
-"y": 2016,
-"id": "9325a9ab-1f2f-477b-8c8c-5a585c797f0f",
-"title": "Yr Body Is Nothing"
-},
-"Careful": {
-"y": 2019,
-"id": "473c1534-3bf9-4ca3-b22f-1845e8ec4263",
-"title": "Careful"
-}
-},
-"queried": true
-},
-"drab-majesty": {
-"mbid": "284befc2-ac10-47bd-8ac0-c6d2c961ca3f",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2011,
-"albums": {
-"The Demonstration": {
-"y": 2017,
-"id": "7685c5f2-9592-4aca-8308-907dc93c6b43",
-"title": "The Demonstration"
-},
-"Careless": {
-"y": 2015,
-"id": "ecc0fba3-d152-40e3-8b2e-deee90b3455b",
-"title": "Careless"
-}
-},
-"queried": true
-},
-"marie-davidson": {
-"mbid": "5e864744-89b6-4da8-b463-3ed601c22d8c",
-"country": "CA",
-"gender": "female",
-"type": "Person",
-"begin": 1987,
-"albums": {
-"Working Class Woman": {
-"y": 2018,
-"id": "368fc149-3931-4d12-b858-73ee031b2ad7",
-"title": "Working Class Woman"
-},
-"City of Clowns": {
-"y": 2025,
-"id": "8b470b51-eeaf-4ff6-b96a-e1f5a1f97385",
-"title": "City of Clowns"
-},
-"Adieux au dancefloor": {
-"y": 2016,
-"id": "82fe4749-ad5c-42bc-bff4-d57dee5145b2",
-"title": "Adieux au Dancefloor"
-}
-},
-"queried": true
-},
-"beastmilk": {
-"mbid": "0c71f174-5240-426b-8d43-66a3459c2f71",
-"country": "FI",
-"gender": null,
-"type": "Group",
-"begin": 2010,
 "albums": {},
 "queried": false
 },
@@ -30728,6 +30391,190 @@
 "gender": null,
 "type": "Group",
 "begin": 1982,
+"albums": {},
+"queried": false
+},
+"kas-product": {
+"mbid": "0450cc6d-6130-41df-bf08-b3a23e333aaf",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {
+"Try Out": {
+"y": 1981,
+"id": "6ede25d9-e03a-3ddd-b1ac-c7b92dfa0773",
+"title": "Try Out"
+},
+"By Pass": {
+"y": 1983,
+"id": "11f0d47f-16d2-3d19-b247-c8c7e5b2eca6",
+"title": "By Pass"
+}
+},
+"queried": true
+},
+"asylum-party": {
+"mbid": "e1b01184-814e-44bd-8ff9-48389a71f052",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Borderline": {
+"y": 1989,
+"id": "49ee6d2c-2f1b-31e3-9bb7-0fa95b525b26",
+"title": "Borderline"
+}
+},
+"queried": true
+},
+"trisomie-21": {
+"mbid": "205dd71b-69bb-4844-8c30-74938eff4cc4",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {
+"Chapter IV": {
+"y": 1986,
+"id": "d2f436c5-0bcb-3efd-85a9-621c91ea715c",
+"title": "Chapter IV: Le Je-Ne-Sais-Quoi Et Le Presque Rien"
+},
+"Passions divisées": {
+"y": 1984,
+"id": "fe60854c-5dc2-46e5-a888-8376bfcaf55d",
+"title": "Passions divisées"
+}
+},
+"queried": true
+},
+"martin-dupont": {
+"mbid": "bbb1f7fa-aa8c-416f-8a5a-5ca26ee24827",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Just Because": {
+"y": 1984,
+"id": "0bb615be-e513-4e76-97f1-98709b194ee5",
+"title": "Just Because"
+}
+},
+"queried": true
+},
+"clan-of-xymox": {
+"mbid": "1fc54353-dcd0-47b1-bb59-7bd2974df829",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Clan of Xymox": {
+"y": 1985,
+"id": "db4393ee-e33e-340c-b367-c1abf8e40c87",
+"title": "Clan of Xymox"
+},
+"Medusa": {
+"y": 1986,
+"id": "9a1e189b-3537-3f4a-83c8-e078c441ed3d",
+"title": "Medusa"
+}
+},
+"queried": true
+},
+"lebanon-hanover": {
+"mbid": "7de3b7b4-8288-4baf-929b-98af9224c0cb",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Tomb for Two": {
+"y": 2013,
+"id": "b0d01bee-4ee8-43ba-a48b-e84e05781ce2",
+"title": "Tomb for Two"
+},
+"Besides the Abyss": {
+"y": 2015,
+"id": "00e4a7ce-fbc1-4e88-8d07-8dcf308e4183",
+"title": "Besides the Abyss"
+}
+},
+"queried": true
+},
+"boy-harsher": {
+"mbid": "6dc9bc09-a0c7-40f9-b491-f90845927533",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2013,
+"albums": {
+"Yr Body Is Nothing": {
+"y": 2016,
+"id": "9325a9ab-1f2f-477b-8c8c-5a585c797f0f",
+"title": "Yr Body Is Nothing"
+},
+"Careful": {
+"y": 2019,
+"id": "473c1534-3bf9-4ca3-b22f-1845e8ec4263",
+"title": "Careful"
+}
+},
+"queried": true
+},
+"drab-majesty": {
+"mbid": "284befc2-ac10-47bd-8ac0-c6d2c961ca3f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2011,
+"albums": {
+"The Demonstration": {
+"y": 2017,
+"id": "7685c5f2-9592-4aca-8308-907dc93c6b43",
+"title": "The Demonstration"
+},
+"Careless": {
+"y": 2015,
+"id": "ecc0fba3-d152-40e3-8b2e-deee90b3455b",
+"title": "Careless"
+}
+},
+"queried": true
+},
+"marie-davidson": {
+"mbid": "5e864744-89b6-4da8-b463-3ed601c22d8c",
+"country": "CA",
+"gender": "female",
+"type": "Person",
+"begin": 1987,
+"albums": {
+"Working Class Woman": {
+"y": 2018,
+"id": "368fc149-3931-4d12-b858-73ee031b2ad7",
+"title": "Working Class Woman"
+},
+"City of Clowns": {
+"y": 2025,
+"id": "8b470b51-eeaf-4ff6-b96a-e1f5a1f97385",
+"title": "City of Clowns"
+},
+"Adieux au dancefloor": {
+"y": 2016,
+"id": "82fe4749-ad5c-42bc-bff4-d57dee5145b2",
+"title": "Adieux au Dancefloor"
+}
+},
+"queried": true
+},
+"beastmilk": {
+"mbid": "0c71f174-5240-426b-8d43-66a3459c2f71",
+"country": "FI",
+"gender": null,
+"type": "Group",
+"begin": 2010,
 "albums": {},
 "queried": false
 },
@@ -47095,6 +46942,51 @@
 },
 "queried": true
 },
+"blood-sweat-tears": {
+"mbid": "f81d592c-993f-4693-b53a-57db5a6257b9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {},
+"queried": false
+},
+"jack-bruce": {
+"mbid": "94a24504-3548-4bde-a89b-273d277d194e",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1943,
+"albums": {},
+"queried": false
+},
+"colosseum": {
+"mbid": "76613929-cd74-4e16-9fc1-b8fd1dda8368",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1968,
+"albums": {},
+"queried": false
+},
+"nucleus": {
+"mbid": "02614aa0-a9f2-4f0f-85c2-2aea518deb03",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1969,
+"albums": {},
+"queried": false
+},
+"brand-x": {
+"mbid": "097c86bc-b2b6-4791-833b-39b5385fe3e6",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {},
+"queried": false
+},
 "weather-report": {
 "mbid": "0f9997bd-e079-429e-8ccd-9378c9b0c746",
 "country": "US",
@@ -48641,6 +48533,41 @@
 "albums": {},
 "queried": true
 },
+"mamie-smith": {
+"mbid": "918aef2a-cce5-4747-a0f0-c33a8ec299cb",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1891,
+"albums": {
+"Crazy Blues: The Best of Mamie Smith": {
+"y": 2004,
+"id": "9fc6e435-dea8-4d6f-acb1-1431d70b2608",
+"title": "Crazy Blues: The Best Of"
+}
+},
+"queried": true
+},
+"sippie-wallace": {
+"mbid": "ac4c191a-92cf-4def-9a48-8635429edb96",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1898,
+"albums": {
+"Women Be Wise": {
+"y": 1966,
+"id": "ccdd8d08-2354-3348-bcfb-a61b54964f0a",
+"title": "Women Be Wise"
+},
+"Sippie": {
+"y": 1982,
+"id": "0e333502-caa2-3b7a-aa38-f3e758e2ec4c",
+"title": "Sippie"
+}
+},
+"queried": true
+},
 "robert-johnson": {
 "mbid": "8a8bbba6-72f7-4900-a306-c40b94f2631b",
 "country": "US",
@@ -48704,15 +48631,6 @@
 "albums": {},
 "queried": true
 },
-"blind-willie-johnson": {
-"mbid": "8a14c00b-4779-44e4-9b2e-4cc9dcd92e9b",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1897,
-"albums": {},
-"queried": false
-},
 "fred-mcdowell": {
 "mbid": "8d2651e1-f539-4492-957a-8b4dc4c5d9b9",
 "country": "US",
@@ -48729,6 +48647,150 @@
 "y": 1969,
 "id": "8e209030-e2fb-36c9-8fbf-fc6a6b082e3a",
 "title": "I Do Not Play No Rock ’n’ Roll"
+}
+},
+"queried": true
+},
+"big-joe-williams": {
+"mbid": "bf295ac0-21e8-4e11-89e9-22b10fd8973a",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1903,
+"albums": {
+"Piney Woods Blues": {
+"y": 1958,
+"id": "177b6f4e-6436-3c34-84fa-962d7a1d2e61",
+"title": "Piney Woods Blues"
+},
+"Blues on Highway 49": {
+"y": 1962,
+"id": "7d169ae6-e4fa-34f8-b727-07827b07d24d",
+"title": "Blues on Highway 49"
+}
+},
+"queried": true
+},
+"jimmy-duck-holmes": {
+"mbid": "92a9ff4e-e5be-4296-abdb-5fb1311cf637",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1947,
+"albums": {
+"Cypress Grove": {
+"y": 2019,
+"id": "7207b05c-6a98-4dae-97d8-5aa2461b44c9",
+"title": "Cypress Grove"
+},
+"Done Got Tired of Tryin'": {
+"y": 2007,
+"id": "5476e332-7118-4d73-ad23-30d62fb95d8f",
+"title": "Done Got Tired of Tryin'"
+}
+},
+"queried": true
+},
+"blind-lemon-jefferson": {
+"mbid": "9481010a-db23-469d-87df-b04118850efb",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1893,
+"albums": {
+"King of the Country Blues": {
+"y": 1990,
+"id": "b84cc337-db05-3ac7-b706-09c40fdbaa20",
+"title": "King of the Country Blues"
+}
+},
+"queried": true
+},
+"lead-belly": {
+"mbid": "ddcfbdcf-cf8d-4776-8a69-10f39376b5a2",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1888,
+"albums": {
+"The Midnight Special": {
+"y": 1940,
+"id": "ed46af6a-255d-4b56-8cbf-d4da3337b7c4",
+"title": "The Midnight Special"
+},
+"Leadbelly's Last Sessions Volume One": {
+"y": 1953,
+"id": "fe708ef9-ac0e-45ce-bb0b-475b84d2165f",
+"title": "Leadbelly's Last Sessions Volume One"
+}
+},
+"queried": true
+},
+"blind-willie-johnson": {
+"mbid": "8a14c00b-4779-44e4-9b2e-4cc9dcd92e9b",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1897,
+"albums": {},
+"queried": false
+},
+"mance-lipscomb": {
+"mbid": "28868947-1ff6-4021-8e84-a44ef80fb211",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1895,
+"albums": {
+"Texas Sharecropper and Songster": {
+"y": 1960,
+"id": "ce222ad7-b006-4dae-b65d-dd77a013ee18",
+"title": "Texas Sharecropper and Songster"
+}
+},
+"queried": true
+},
+"henry-thomas": {
+"mbid": "46b6c6e1-81ca-4fa8-b264-8f0fe49dff1a",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1874,
+"albums": {
+"Texas Worried Blues (Complete Recorded Works 1927-1929)": {
+"y": 1990,
+"id": "412b757f-f276-3d4b-83f1-6ac7f9e6b210",
+"title": "Texas Worried Blues (Complete Recorded Works 1927-1929)"
+}
+},
+"queried": true
+},
+"texas-alexander": {
+"mbid": "38fc7fcc-c5a6-4a7b-afeb-3e024969dc36",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1900,
+"albums": {
+"98 Degrees Blues": {
+"y": 1999,
+"id": "0db4946a-52f0-3c9a-aa42-ab313749b4ea",
+"title": "98 Degrees Blues"
+}
+},
+"queried": true
+},
+"black-ace": {
+"mbid": "66cab4d1-95c1-4ea4-a55f-4b3dd0f05afa",
+"country": "US",
+"gender": null,
+"type": "Person",
+"begin": 1907,
+"albums": {
+"I'm the Boss Card in Your Hand": {
+"y": 1992,
+"id": "558ab426-3614-3a8e-8819-5df4a4fee566",
+"title": "I'm the Boss Card in Your Hand"
 }
 },
 "queried": true
@@ -48777,6 +48839,146 @@
 "y": 1991,
 "id": "5374b90e-ddaf-30cc-8d44-5d5b4927a64c",
 "title": "One Dime Blues"
+}
+},
+"queried": true
+},
+"blind-boy-fuller": {
+"mbid": "d9109c45-ddf6-4481-89ee-d6bee8306db3",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1907,
+"albums": {
+"Truckin' My Blues Away": {
+"y": 1991,
+"id": "c5721500-2b39-3700-87d5-43d835dc17e1",
+"title": "Truckin' My Blues Away"
+}
+},
+"queried": true
+},
+"josh-white": {
+"mbid": "f0b3af36-a38b-4e5e-bf9a-d25ae11ca741",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1914,
+"albums": {
+"Josh at Midnight": {
+"y": 1956,
+"id": "35a80807-ba6f-4eeb-adcb-0cdc8ae996e0",
+"title": "Josh at Midnight"
+},
+"Southern Exposure": {
+"y": 1941,
+"id": "9d5063c1-6bf4-408e-9bf7-b5365756ae90",
+"title": "Southern Exposure"
+}
+},
+"queried": true
+},
+"memphis-jug-band": {
+"mbid": "a147eefb-0e07-432d-bd1f-8edf7679a7da",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1927,
+"albums": {
+"The Best of the Memphis Jug Band": {
+"y": 2001,
+"id": "a775bffb-8e06-4b21-8a48-421dfb2235a0",
+"title": "The Best of the Memphis Jug Band"
+}
+},
+"queried": true
+},
+"cannon-s-jug-stompers": {
+"mbid": "a4e14b84-be3f-4cf3-a0d5-54c3c8c4089b",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1928,
+"albums": {
+"The Best of Cannon's Jug Stompers": {
+"y": 2001,
+"id": "f99be0b5-3322-3422-b001-baba15db2a40",
+"title": "The Best of Cannon's Jug Stompers"
+}
+},
+"queried": true
+},
+"furry-lewis": {
+"mbid": "56cc74c7-6a8c-42a4-87a1-59d6963b2c1f",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1893,
+"albums": {
+"Furry Lewis": {
+"y": 1960,
+"id": "42059b52-cf6a-44a3-9e83-f17a3f62ab40",
+"title": "Furry Lewis"
+},
+"Back on My Feet Again": {
+"y": 1961,
+"id": "4bc505bf-1ac8-487a-ad7f-6c95e98170c0",
+"title": "Back On My Feet Again"
+}
+},
+"queried": true
+},
+"sleepy-john-estes": {
+"mbid": "3bef5827-7f0e-4011-8f3c-50cf29bb187e",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1899,
+"albums": {
+"The Legend of Sleepy John Estes": {
+"y": 1962,
+"id": "873bce8c-1942-37eb-9d43-36d7bf05ba28",
+"title": "The Legend of Sleepy John Estes"
+},
+"Broke and Hungry": {
+"y": 1964,
+"id": "c49e7512-ad05-40c9-94a5-7b21cb295ec4",
+"title": "Broke and Hungry"
+}
+},
+"queried": true
+},
+"frank-stokes": {
+"mbid": "35992a97-e1c5-4987-96dd-9a03f358a69d",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1888,
+"albums": {
+"Creator of the Memphis Blues": {
+"y": 1990,
+"id": "99a57d24-4164-331c-815b-a2955e25b9a3",
+"title": "Creator of the Memphis Blues"
+}
+},
+"queried": true
+},
+"jim-kweskin-the-jug-band": {
+"mbid": "acc1d5bc-e94d-4582-a5d7-fe6e7e6919ad",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Jug Band Music": {
+"y": 1965,
+"id": "59112a32-21c4-4b3a-8b8a-5410fcc5daca",
+"title": "Jug Band Music"
+},
+"Garden of Joy": {
+"y": 1967,
+"id": "6c1c077f-8e2b-49cb-a7c7-cae295b480ce",
+"title": "Garden of Joy"
 }
 },
 "queried": true
@@ -48844,6 +49046,216 @@
 },
 "queried": true
 },
+"jimmy-yancey": {
+"mbid": "78a7f57a-a276-45f6-b63c-96d941e244d2",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1898,
+"albums": {
+"Pure Blues": {
+"y": 1958,
+"id": "093d287e-467b-4ed1-af4c-68a87fee97ae",
+"title": "Pure Blues"
+}
+},
+"queried": true
+},
+"pete-johnson": {
+"mbid": "017869f9-5103-409d-b6e5-917c0433c68c",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1904,
+"albums": {
+"Pete's Blues": {
+"y": 1994,
+"id": "f5855966-2499-48e0-98a7-36f07a4f3c9e",
+"title": "Pete’s Blues"
+}
+},
+"queried": true
+},
+"leroy-carr": {
+"mbid": "a988fdd4-0499-477c-8ddc-355514e47d32",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1905,
+"albums": {
+"Naptown Blues 1929-1934": {
+"y": 1983,
+"id": "dc321601-6e8e-4fff-93be-f68615033bc5",
+"title": "Naptown Blues 1929-1934"
+}
+},
+"queried": true
+},
+"roosevelt-sykes": {
+"mbid": "99ab25d6-7c8e-4f0a-b168-44e0db6860c1",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1906,
+"albums": {
+"The Return of Roosevelt Sykes": {
+"y": 1960,
+"id": "d8a3a63b-b120-3217-b730-32d79b450dfd",
+"title": "The Return of Roosevelt Sykes"
+},
+"The Honeydripper": {
+"y": 1961,
+"id": "c4cda88f-e7cf-40bc-a95d-32058e8463a2",
+"title": "The Honeydripper"
+}
+},
+"queried": true
+},
+"katie-webster": {
+"mbid": "8aa153b5-70fb-43bf-86cd-bad024e8b977",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1936,
+"albums": {
+"The Swamp Boogie Queen": {
+"y": 1988,
+"id": "5f9826e1-cb38-353d-8f6e-01ee56f05847",
+"title": "The Swamp Boogie Queen"
+},
+"Two Fisted Mama": {
+"y": 1990,
+"id": "a533bbf4-8aeb-388e-b57b-5cd8d494a630",
+"title": "Two Fisted Mama"
+}
+},
+"queried": true
+},
+"big-bill-broonzy": {
+"mbid": "05bc49f8-3108-44c8-82b9-ac3254896a69",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1893,
+"albums": {
+"Big Bill's Blues": {
+"y": 1958,
+"id": "68f6c97c-9e23-4a84-bfa8-87e6c80f9f83",
+"title": "Big Bill's Blues"
+},
+"Big Bill Broonzy Sings Folk Songs": {
+"y": 1962,
+"id": "65e0a083-480f-3dae-822b-8b894f23a8de",
+"title": "Big Bill Broonzy Sings Folk Songs"
+}
+},
+"queried": true
+},
+"tampa-red": {
+"mbid": "1b62df85-00d2-464f-81bc-a5c0cdcad278",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1904,
+"albums": {
+"Don't Tampa With the Blues": {
+"y": 1961,
+"id": "f60e6e42-fba6-440f-b0aa-2f46c3c7f11f",
+"title": "Don’t Tampa With the Blues"
+},
+"Bottleneck Guitar 1928-1937": {
+"y": 1992,
+"id": "1bf24f07-5c07-33f7-8971-afd2b4c3cfa3",
+"title": "Bottleneck Guitar 1928-1937"
+}
+},
+"queried": true
+},
+"lonnie-johnson": {
+"mbid": "dbfd61ef-fce1-4803-9f18-7bfdd3996508",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1899,
+"albums": {
+"Blues & Ballads": {
+"y": 1960,
+"id": "ba700add-8cdd-3cec-bdb5-b4937f02f541",
+"title": "Blues & Ballads"
+},
+"Steppin' on the Blues": {
+"y": 1990,
+"id": "fb51f244-1e6f-3895-9c22-daf36626d3e3",
+"title": "Steppin' on the Blues"
+}
+},
+"queried": true
+},
+"arthur-big-boy-crudup": {
+"mbid": "8d835405-44cb-49ea-b223-d5f91e109b22",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1905,
+"albums": {
+"Mean Ol' Frisco": {
+"y": 1962,
+"id": "9ef31154-e227-31fc-aaae-7b382805bd0b",
+"title": "Mean Ol' Frisco"
+},
+"Look on Yonder's Wall": {
+"y": 1969,
+"id": "cf99f442-a575-32c1-af47-ffd32d145614",
+"title": "Look on Yonder’s Wall"
+}
+},
+"queried": true
+},
+"washboard-sam": {
+"mbid": "7c913d1c-cef0-4c02-89d2-ecbf6ab5fc21",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1910,
+"albums": {
+"Rockin' My Blues Away": {
+"y": 1992,
+"id": "74adf364-fda4-34f0-92a9-562437c46525",
+"title": "Rockin' My Blues Away"
+}
+},
+"queried": true
+},
+"big-maceo": {
+"mbid": "8f6719e0-9a9c-4bf5-b8e2-b61c7d413cb5",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1905,
+"albums": {
+"The King of Chicago Blues Piano": {
+"y": 1992,
+"id": "7b0fab1e-8939-3959-b159-a85ce89d0fd5",
+"title": "The King of Chicago Blues Piano"
+}
+},
+"queried": true
+},
+"kokomo-arnold": {
+"mbid": "74a64e96-43d4-474d-8cac-e4670871bfa0",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1901,
+"albums": {
+"Old Original Kokomo Blues": {
+"y": 1997,
+"id": "14520ba8-673d-4f7f-b440-26952f22f9c3",
+"title": "Old Original Kokomo Blues"
+}
+},
+"queried": true
+},
 "louis-jordan": {
 "mbid": "b8b30699-7814-4fd1-ab75-6f22f5da0fac",
 "country": "US",
@@ -48890,6 +49302,51 @@
 "type": "Person",
 "begin": 1915,
 "albums": {},
+"queried": true
+},
+"johnny-otis": {
+"mbid": "8ca2e10a-7a93-4065-aa77-8f277bfb1c84",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1921,
+"albums": {
+"The Capitol Years": {
+"y": 1989,
+"id": "13852084-4054-4577-9fbe-c752cd7caf83",
+"title": "The Capitol Years"
+}
+},
+"queried": true
+},
+"roy-milton": {
+"mbid": "2714bc8c-2755-47e3-803a-27826568f7d8",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1907,
+"albums": {
+"Groovy Blues": {
+"y": 1992,
+"id": "d562ecd9-027a-4be2-a263-089075b3c1c8",
+"title": "Groovy Blues"
+}
+},
+"queried": true
+},
+"nellie-lutcher": {
+"mbid": "159e0946-cb0d-402f-b897-402de5bf856b",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1912,
+"albums": {
+"Our New Nellie": {
+"y": 1956,
+"id": "ea7089bc-227f-4e70-8781-0b3b1e6f8bfd",
+"title": "Our New Nellie"
+}
+},
 "queried": true
 },
 "muddy-waters": {
@@ -48982,6 +49439,66 @@
 "albums": {},
 "queried": false
 },
+"sonny-boy-williamson-ii": {
+"mbid": "3b8403b6-72c8-4953-b966-5fc555923baf",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1912,
+"albums": {
+"Down and Out Blues": {
+"y": 1959,
+"id": "cc77186c-4fad-379e-8bf5-f43589564d00",
+"title": "Down and Out Blues"
+},
+"More Real Folk Blues": {
+"y": 1966,
+"id": "94945c15-cb62-3906-bd77-8e9f588e6ed4",
+"title": "More Real Folk Blues"
+}
+},
+"queried": true
+},
+"paul-butterfield-blues-band": {
+"mbid": "20dcf3aa-c313-4f24-acd4-461327a76a73",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1963,
+"albums": {
+"The Paul Butterfield Blues Band": {
+"y": 1965,
+"id": "7384b930-c267-393b-a98f-dc63766db3f8",
+"title": "The Paul Butterfield Blues Band"
+},
+"East-West": {
+"y": 1966,
+"id": "059d1a70-2ced-313d-b244-9793720f64b4",
+"title": "East-West"
+}
+},
+"queried": true
+},
+"hound-dog-taylor": {
+"mbid": "29e24d21-a213-4cfc-8115-54be1c43174e",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Hound Dog Taylor and the HouseRockers": {
+"y": 1971,
+"id": "d5cc7ec8-920c-345f-9535-a90fbb014e38",
+"title": "Hound Dog Taylor and the HouseRockers"
+},
+"Natural Boogie": {
+"y": 1974,
+"id": "05f100db-260d-3fdf-9812-b8480a446cb7",
+"title": "Natural Boogie"
+}
+},
+"queried": true
+},
 "b-b-king": {
 "mbid": "dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
 "country": "US",
@@ -49000,24 +49517,6 @@
 "albums": {},
 "queried": false
 },
-"freddie-king": {
-"mbid": "d6ae4b23-965f-485a-b2c2-66c43ffaef20",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1934,
-"albums": {},
-"queried": false
-},
-"t-bone-walker": {
-"mbid": "f1a3fb4a-fff6-4556-a290-3704b109da90",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1910,
-"albums": {},
-"queried": false
-},
 "john-lee-hooker": {
 "mbid": "b0122194-c49a-46a1-ade7-84d1d76bd8e9",
 "country": "US",
@@ -49033,15 +49532,6 @@
 "gender": "male",
 "type": "Person",
 "begin": 1912,
-"albums": {},
-"queried": false
-},
-"albert-collins": {
-"mbid": "73b8dddb-ec29-4d11-b449-d97fde73f07b",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1932,
 "albums": {},
 "queried": false
 },
@@ -49069,15 +49559,6 @@
 },
 "queried": true
 },
-"keb-mo": {
-"mbid": "280ddd36-ac7d-4446-8689-a548d6f3458e",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1951,
-"albums": {},
-"queried": false
-},
 "taj-mahal": {
 "mbid": "4f48167c-29b8-4bde-a749-6803ce0a3922",
 "country": "US",
@@ -49096,30 +49577,194 @@
 "albums": {},
 "queried": false
 },
+"lowell-fulson": {
+"mbid": "df9483e8-e037-450e-bcc4-6e9c280a4f73",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1921,
+"albums": {
+"Tramp": {
+"y": 1967,
+"id": "0403e9e1-32ca-441f-b217-22545c3ff67a",
+"title": "Tramp"
+},
+"Soul": {
+"y": 1965,
+"id": "43b449e3-3cd0-45d0-8e05-ce8f018a5955",
+"title": "Soul"
+}
+},
+"queried": true
+},
+"charles-brown": {
+"mbid": "dbc9229a-6fb7-43b1-9763-df1e87112a93",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {
+"All My Life": {
+"y": 1990,
+"id": "b2291e0b-7783-3bb7-a486-9bad040caed9",
+"title": "All My Life"
+},
+"One More for the Road": {
+"y": 1986,
+"id": "2ee9ff28-d3a9-3b8b-a107-6992641347d8",
+"title": "One More for the Road"
+}
+},
+"queried": true
+},
+"johnny-guitar-watson": {
+"mbid": "defba3df-b0f3-4ef1-8e1f-4ef88cc8fc42",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1935,
+"albums": {
+"Ain't That a Bitch": {
+"y": 1976,
+"id": "41c14c5e-8d2f-3afe-9caf-9601001d64b1",
+"title": "Ain’t That a Bitch"
+},
+"A Real Mother for Ya": {
+"y": 1977,
+"id": "844c3398-4c9a-35b2-b550-fbf6068d56d8",
+"title": "A Real Mother for Ya"
+}
+},
+"queried": true
+},
+"t-bone-walker": {
+"mbid": "f1a3fb4a-fff6-4556-a290-3704b109da90",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1910,
+"albums": {},
+"queried": false
+},
+"freddie-king": {
+"mbid": "d6ae4b23-965f-485a-b2c2-66c43ffaef20",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1934,
+"albums": {},
+"queried": false
+},
+"albert-collins": {
+"mbid": "73b8dddb-ec29-4d11-b449-d97fde73f07b",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1932,
+"albums": {},
+"queried": false
+},
+"johnny-winter": {
+"mbid": "8300d0fa-d120-47f6-a84e-91f140c74767",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1944,
+"albums": {
+"Johnny Winter": {
+"y": 1969,
+"id": "c8e27ace-aa69-39a7-b311-bf8a74d8474f",
+"title": "Johnny Winter"
+},
+"Second Winter": {
+"y": 1969,
+"id": "6039148f-6571-31da-a227-80655a7d81e8",
+"title": "Second Winter"
+},
+"Nothin' but the Blues": {
+"y": 1977,
+"id": "2cbddde4-7e59-3907-8c08-d0e0e20adcfa",
+"title": "Nothin’ but the Blues"
+}
+},
+"queried": true
+},
+"clarence-gatemouth-brown": {
+"mbid": "039e3952-2f73-49f4-86fe-7aaee4a89a17",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1924,
+"albums": {
+"Alright Again!": {
+"y": 1982,
+"id": "7041c182-3091-30b7-8fdc-89d9e7ed35fa",
+"title": "Alright Again!"
+},
+"Blackjack": {
+"y": 1976,
+"id": "c7de84f0-e7de-39bb-a73c-c0dc1b67cf57",
+"title": "Blackjack"
+}
+},
+"queried": true
+},
+"johnny-copeland": {
+"mbid": "dda28e24-42e8-4ef9-9f06-c12541cacbad",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1937,
+"albums": {
+"Copeland Special": {
+"y": 1981,
+"id": "fbd83256-1bc1-4999-a13f-94727a425a73",
+"title": "Copeland Special"
+}
+},
+"queried": true
+},
+"the-fabulous-thunderbirds": {
+"mbid": "835cbbdd-4a59-45a9-bf37-6d2050aec2a9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1974,
+"albums": {
+"Girls Go Wild": {
+"y": 1979,
+"id": "4e37cd84-1877-4457-9579-793e40bba31e",
+"title": "Girls Go Wild"
+},
+"Tuff Enuff": {
+"y": 1986,
+"id": "92421344-12a9-39c1-8bcc-1c00c6f3eb80",
+"title": "Tuff Enuff"
+}
+},
+"queried": true
+},
+"lou-ann-barton": {
+"mbid": "5fdf0ada-4b27-4a60-897c-c0db26c001aa",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1954,
+"albums": {
+"Old Enough": {
+"y": 1982,
+"id": "34582a43-ae3a-3f70-b6ad-2a1ba1e455e0",
+"title": "Old Enough"
+}
+},
+"queried": true
+},
 "delbert-mcclinton": {
 "mbid": "d0a2f884-96a6-4f21-9f20-0893fd34a55a",
 "country": "US",
 "gender": "male",
 "type": "Person",
 "begin": 1940,
-"albums": {},
-"queried": false
-},
-"bobby-rush": {
-"mbid": "bf5d0aa4-f3f9-4946-91f7-579008ffc0ab",
-"country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1933,
-"albums": {},
-"queried": false
-},
-"fantastic-negrito": {
-"mbid": "b7be8029-5ebe-4e4b-bc0c-a4d4756463c7",
-"country": null,
-"gender": "male",
-"type": "Person",
-"begin": 1968,
 "albums": {},
 "queried": false
 },
@@ -49203,6 +49848,41 @@
 "y": 1995,
 "id": "b4efe0a6-6d54-4f54-b817-f5c8dd28282e",
 "title": "Trouble: The Best of the Excello Masters"
+}
+},
+"queried": true
+},
+"kenny-neal": {
+"mbid": "adf3d1c6-6a7d-446c-b191-28bac7a2ee4a",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1957,
+"albums": {
+"Big News From Baton Rouge!!": {
+"y": 1988,
+"id": "55056158-fb79-30dd-bf69-59de7b287a6e",
+"title": "Big News From Baton Rouge!!"
+},
+"Bayou Blood": {
+"y": 1992,
+"id": "47fe5c9a-a248-393d-b01d-afc4507a75d2",
+"title": "Bayou Blood"
+}
+},
+"queried": true
+},
+"tabby-thomas": {
+"mbid": "f7df2cf1-9afe-4422-a560-ec7a1dac6f3d",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1929,
+"albums": {
+"King of the Swamp Blues": {
+"y": 1988,
+"id": "b49ed67a-33de-4261-8a78-32e25518deef",
+"title": "King of the Swamp Blues"
 }
 },
 "queried": true
@@ -49304,6 +49984,35 @@
 "title": "I Be Trying"
 }
 },
+"queried": true
+},
+"robert-belfour": {
+"mbid": "860d558e-85a8-485a-a4a8-4791f8074e35",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1940,
+"albums": {
+"What's Wrong With You": {
+"y": 2000,
+"id": "eafe729f-997c-3d3a-83f2-b36696dd666d",
+"title": "What's Wrong With You"
+},
+"Pushin' My Luck": {
+"y": 2003,
+"id": "77137c9f-aead-3b24-8a44-929823705a13",
+"title": "Pushin My Luck"
+}
+},
+"queried": true
+},
+"otha-turner": {
+"mbid": "8a15d029-a5db-408e-825d-82e75555601d",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1907,
+"albums": {},
 "queried": true
 },
 "alexis-korner-s-blues-incorporated": {
@@ -49898,12 +50607,114 @@
 "albums": {},
 "queried": false
 },
+"bobby-rush": {
+"mbid": "bf5d0aa4-f3f9-4946-91f7-579008ffc0ab",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1933,
+"albums": {},
+"queried": false
+},
 "z-z-hill": {
 "mbid": "c29fd6f3-56d9-4f3e-bfcd-ad1fea6329a4",
 "country": "US",
 "gender": "male",
 "type": "Person",
 "begin": 1935,
+"albums": {},
+"queried": false
+},
+"bobby-blue-bland": {
+"mbid": "66ebc271-6a26-4fe7-848b-f217da119d92",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1930,
+"albums": {
+"Two Steps From the Blues": {
+"y": 1961,
+"id": "959bffeb-cdb8-3559-a0e7-2c88d278e7bf",
+"title": "Two Steps From the Blues"
+},
+"Dreamer": {
+"y": 1974,
+"id": "1c31d68c-7ddb-3aff-8961-dc2d27d452ba",
+"title": "Dreamer"
+}
+},
+"queried": true
+},
+"johnnie-taylor": {
+"mbid": "4c1c21bc-56d9-4bed-8b58-360b08e76ffa",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1934,
+"albums": {
+"Who's Making Love...": {
+"y": 1968,
+"id": "91f65e19-95b8-302f-b4cc-24ce1f0b2e0c",
+"title": "Who's Making Love"
+},
+"Taylored in Silk": {
+"y": 1973,
+"id": "63642159-2af4-384b-a20b-f4d98ea55e70",
+"title": "Taylored in Silk"
+}
+},
+"queried": true
+},
+"o-v-wright": {
+"mbid": "ac486e0f-9d86-4dec-8f4f-0f06e4d51946",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1939,
+"albums": {
+"Into Something (Can't Shake Loose)": {
+"y": 1977,
+"id": "93b0f9aa-062e-4739-958b-7d354c2f0e8d",
+"title": "Into Something (Can’t Shake Loose)"
+},
+"8 Men and 4 Women": {
+"y": 1967,
+"id": "8daabf27-5efa-3d83-92b4-c61f03e6e70b",
+"title": "8 Men and 4 Women"
+}
+},
+"queried": true
+},
+"latimore": {
+"mbid": "59e33321-b398-4bbc-8923-7a993700fa84",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1939,
+"albums": {
+"More, More, More": {
+"y": 1974,
+"id": "a410ca3f-489e-325f-bcfa-ba7e484b20df",
+"title": "More, More, More"
+}
+},
+"queried": true
+},
+"keb-mo": {
+"mbid": "280ddd36-ac7d-4446-8689-a548d6f3458e",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {},
+"queried": false
+},
+"fantastic-negrito": {
+"mbid": "b7be8029-5ebe-4e4b-bc0c-a4d4756463c7",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1968,
 "albums": {},
 "queried": false
 },
@@ -49924,6 +50735,166 @@
 "begin": 1999,
 "albums": {},
 "queried": false
+},
+"gary-clark-jr": {
+"mbid": "c733c4e6-22a2-499d-ace7-17b832356aff",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1984,
+"albums": {
+"Blak and Blu": {
+"y": 2012,
+"id": "6e652b2f-6f94-47ef-834a-a85d25921fce",
+"title": "Blak and Blu"
+},
+"This Land": {
+"y": 2019,
+"id": "cd4fe180-6845-4f34-be87-6e16030a8367",
+"title": "This Land"
+}
+},
+"queried": true
+},
+"susan-tedeschi": {
+"mbid": "deabe097-2a03-49ce-9ae3-c9645bc778c7",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1970,
+"albums": {
+"Just Won't Burn": {
+"y": 1998,
+"id": "f8cc6854-cda4-3de9-a75c-2d5443e9fa59",
+"title": "Just Won’t Burn"
+},
+"Wait for Me": {
+"y": 2002,
+"id": "00b0a239-78c0-3a5b-a39c-4da37395c5f2",
+"title": "Wait for Me"
+}
+},
+"queried": true
+},
+"tedeschi-trucks-band": {
+"mbid": "e33e1ccf-a3b9-4449-a66a-0091e8f55a60",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Revelator": {
+"y": 2011,
+"id": "4416e00f-bb4d-4018-986d-d5e7e7db220d",
+"title": "Revelator"
+},
+"Let Me Get By": {
+"y": 2016,
+"id": "130e337f-1940-43b8-abfb-e6150a9dfe87",
+"title": "Let Me Get By"
+}
+},
+"queried": true
+},
+"ruthie-foster": {
+"mbid": "e2fe01d9-5295-4701-9987-f2c303908e25",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1964,
+"albums": {
+"The Phenomenal Ruthie Foster": {
+"y": 2007,
+"id": "d63a753a-3e16-3196-8896-8512d9698366",
+"title": "The Phenomenal Ruthie Foster"
+},
+"Runaway Soul": {
+"y": 2002,
+"id": "55d2610a-e752-352f-aac8-9b69955e118e",
+"title": "Runaway Soul"
+}
+},
+"queried": true
+},
+"beth-hart": {
+"mbid": "3fe817fc-966e-4ece-b00a-76be43e7e73c",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1972,
+"albums": {
+"Bang Bang Boom Boom": {
+"y": 2012,
+"id": "04216ce4-4f2b-4aea-bd46-bba545abefe5",
+"title": "Bang Bang Boom Boom"
+},
+"Better Than Home": {
+"y": 2015,
+"id": "2a9854b6-7e92-48f6-815a-2b68071be51b",
+"title": "Better Than Home"
+}
+},
+"queried": true
+},
+"eric-bibb": {
+"mbid": "2eb6240d-f5e7-4ba4-8003-2c5b2d651dfb",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {
+"Good Stuff": {
+"y": 1997,
+"id": "57898b6d-3ff9-3957-b0ef-0d80fa5c8e3b",
+"title": "Good Stuff"
+},
+"Spirit & the Blues": {
+"y": 1994,
+"id": "2c79fb4f-1bab-35be-ae3b-fccf3bca37bc",
+"title": "Spirit & The Blues"
+}
+},
+"queried": true
+},
+"otis-taylor": {
+"mbid": "f90c3011-d714-4beb-a181-1dc2b7d33239",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1948,
+"albums": {
+"White African": {
+"y": 2001,
+"id": "1c324fc1-7eef-3d61-b5ed-655a690cfd92",
+"title": "White African"
+},
+"Respect the Dead": {
+"y": 2002,
+"id": "dae4f248-23da-3286-95b6-43d98ec38671",
+"title": "Respect the Dead"
+}
+},
+"queried": true
+},
+"samantha-fish": {
+"mbid": "bcf3ad0b-4eae-4c8b-a292-9f4c573aa27a",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1989,
+"albums": {
+"Belle of the West": {
+"y": 2017,
+"id": "415b8f13-1859-47ff-8688-8ef94fd2f4fd",
+"title": "Belle of the West"
+},
+"Chills & Fever": {
+"y": 2017,
+"id": "baecddab-8e33-4190-94ae-eb83d1556986",
+"title": "Chills & Fever"
+}
+},
+"queried": true
 },
 "the-carter-family": {
 "mbid": "29c5b1fb-5dcc-4499-b225-4ceeeb8a73d1",
@@ -67841,6 +68812,114 @@
 "gender": "male",
 "type": "Person",
 "begin": 1948,
+"albums": {},
+"queried": false
+},
+"the-specials": {
+"mbid": "07eb40a2-2914-439c-a01d-15a685b84ddf",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {
+"More Specials": {
+"y": 1980,
+"id": "da095ec5-ca70-30ab-bd36-45ef961dced7",
+"title": "More Specials"
+}
+},
+"queried": true
+},
+"madness": {
+"mbid": "5f58803e-8c4c-478e-8b51-477f38483ede",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {
+"One Step Beyond...": {
+"y": 1979,
+"id": "f1e1b952-ec8d-363a-bd63-4c72d248cb51",
+"title": "One Step Beyond…"
+},
+"Absolutely": {
+"y": 1980,
+"id": "fb98f691-d804-32fe-8e5c-c2f1850d76ba",
+"title": "Absolutely"
+},
+"The Rise & Fall": {
+"y": 1982,
+"id": "7b3c2ec0-7390-39eb-a23c-f33d760f274a",
+"title": "The Rise & Fall"
+}
+},
+"queried": true
+},
+"the-selecter": {
+"mbid": "1329faaf-799f-44e2-91f9-87fe52f17afd",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Too Much Pressure": {
+"y": 1980,
+"id": "add7a6c2-99f9-3b31-acb5-2fb6a5a3f2cb",
+"title": "Too Much Pressure"
+}
+},
+"queried": true
+},
+"the-beat": {
+"mbid": "9727e632-c228-47f8-a7ae-398df94f00c7",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"I Just Can't Stop It": {
+"y": 1980,
+"id": "114cb3a9-9732-3f59-8a46-73cc65a47d16",
+"title": "I Just Can’t Stop It"
+}
+},
+"queried": true
+},
+"the-bodysnatchers": {
+"mbid": "25b33c9f-f091-43e7-82b4-3217a62811b0",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {},
+"queried": false
+},
+"bad-manners": {
+"mbid": "30af8e71-6a16-4319-a130-fd09707b5be5",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1976,
+"albums": {
+"Ska 'n' B": {
+"y": 1980,
+"id": "13a381ec-cc1c-3417-8c82-8bc97885f9af",
+"title": "Ska ’n’ B"
+},
+"Gosh It's... Bad Manners": {
+"y": 1981,
+"id": "6058891b-1b3d-35e3-a2ff-810767035bec",
+"title": "Gosh! It’s… Bad Manners"
+}
+},
+"queried": true
+},
+"tokyo-ska-paradise-orchestra": {
+"mbid": "d77f4539-0661-4741-9307-60ebbd72f5ee",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 1985,
 "albums": {},
 "queried": false
 },

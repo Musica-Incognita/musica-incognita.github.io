@@ -1401,13 +1401,25 @@
    "Blues del Delta",
    "Guitarra slide y una voz sola: el blues rural de Misisipi."
   ],
+  "texas-country-blues": [
+   "Blues acústico de Texas",
+   "Guitarra libre y voz aguda: los cantantes itinerantes de Texas, de las calles de Dallas a las prisiones."
+  ],
   "piedmont-blues": [
    "Piedmont blues",
    "El blues de la Costa Este: guitarra en fingerpicking, ragtime y canción, más ligero que el del Delta."
   ],
+  "memphis-blues-jug-bands": [
+   "Jug bands y blues de Memphis",
+   "Garrafa, kazoo y armónica: la fiesta de Beale Street, redescubierta por el folk de los años 60."
+  ],
   "boogie-woogie-piano-blues": [
    "Boogie-woogie y piano blues",
    "El piano que rueda con la mano izquierda: de las rent parties de Chicago a los pianistas de Chess."
+  ],
+  "acoustic-chicago-blues": [
+   "Blues acústico de Chicago",
+   "Antes de la electricidad: músicos llegados del Sur inventan en Chicago un blues urbano, ágil e ingenioso."
   ],
   "jump-blues": [
    "Jump blues",
@@ -1418,8 +1430,12 @@
    "El blues electrificado del South Side: Chess Records y sus gigantes."
   ],
   "electric-blues": [
-   "Blues eléctrico (Texas, Memphis, Costa Oeste)",
-   "B.B. King, T-Bone Walker y los reyes de la guitarra blues."
+   "Blues eléctrico (Memphis, Costa Oeste)",
+   "B.B. King, John Lee Hooker y los reyes de la guitarra blues, de Beale Street a Los Ángeles."
+  ],
+  "electric-texas-blues": [
+   "Blues eléctrico de Texas",
+   "Solos afilados y swing: de T-Bone Walker a Stevie Ray Vaughan, la escuela de guitarristas texanos."
   ],
   "swamp-blues": [
    "Swamp blues",
@@ -1442,8 +1458,12 @@
    "El blues de Chicago a todo volumen en manos de guitar heroes británicos y estadounidenses."
   ],
   "soul-blues": [
-   "Soul blues y blues contemporáneo",
-   "Un blues teñido de southern soul, luego la nueva generación: guitarristas y cantantes de hoy."
+   "Soul blues",
+   "Blues teñido de soul sureño: vientos, coros e historias de adultos."
+  ],
+  "contemporary-blues": [
+   "Blues contemporáneo",
+   "El relevo: guitarristas, cantantes y narradores que mantienen vivo el blues de hoy."
   ],
   "old-time-appalachian-music": [
    "Old-time y música de los Apalaches",

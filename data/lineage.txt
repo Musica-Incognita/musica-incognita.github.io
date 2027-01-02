@@ -403,17 +403,22 @@ new-uk-jazz-scene < spiritual-jazz, afrobeat
 # Blues
 classic-womens-blues <
 delta-blues <
+texas-country-blues <
 piedmont-blues < ragtime-stride
+memphis-blues-jug-bands < delta-blues, ragtime-stride
 boogie-woogie-piano-blues < delta-blues, ragtime-stride
+acoustic-chicago-blues < delta-blues, piedmont-blues
 jump-blues < boogie-woogie-piano-blues, big-band
-chicago-blues < delta-blues
+chicago-blues < acoustic-chicago-blues, delta-blues
 electric-blues < delta-blues, jump-blues
+electric-texas-blues < texas-country-blues, jump-blues
 swamp-blues < delta-blues, cajun-zydeco
 hill-country-blues < delta-blues
 british-blues-boom < chicago-blues
 british-rhythm-and-blues < chicago-blues, early-soul
 blues-rock < british-blues-boom, electric-blues
 soul-blues < electric-blues, southern-soul
+contemporary-blues < electric-blues, soul-blues
 
 # Country et folk
 *old-time-appalachian-music <

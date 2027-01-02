@@ -19,8 +19,8 @@ page):
 | French chanson & Pop | 237 | 431 | 11 | 3% | 7 |
 | Africa | 217 | 295 | 17 | 6% | 5 |
 | Drum & bass, Bass music | 233 | 335 | 25 | 7% | 9 |
+| Blues | 171 | 267 | 21 | 8% | 7 |
 | Asian pop | 419 | 583 | 56 | 10% | 3 |
-| Blues | 111 | 173 | 21 | 12% | 7 |
 | House, Techno & Dance | 423 | 618 | 79 | 13% | 20 |
 | Metal | 488 | 794 | 127 | 16% | 14 |
 | Western & Northern Europe | 313 | 368 | 65 | 18% | 0 |

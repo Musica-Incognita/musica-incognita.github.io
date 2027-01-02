@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 662,
-"artists": 7327,
-"albums": 11543,
+"subgenres": 667,
+"artists": 7387,
+"albums": 11637,
 "countries": 191
 },
 "families": {
@@ -401,19 +401,24 @@
 "subs": [
 "classic-womens-blues",
 "delta-blues",
+"texas-country-blues",
 "piedmont-blues",
+"memphis-blues-jug-bands",
 "boogie-woogie-piano-blues",
+"acoustic-chicago-blues",
 "jump-blues",
 "chicago-blues",
 "electric-blues",
+"electric-texas-blues",
 "swamp-blues",
 "hill-country-blues",
 "british-blues-boom",
 "british-rhythm-and-blues",
 "blues-rock",
-"soul-blues"
+"soul-blues",
+"contemporary-blues"
 ],
-"artists": 115
+"artists": 175
 },
 "country-folk": {
 "subs": [

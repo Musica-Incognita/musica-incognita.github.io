@@ -1401,13 +1401,25 @@
    "Delta blues",
    "Slide guitar and a lone voice: the rural blues of Mississippi."
   ],
+  "texas-country-blues": [
+   "Acoustic Texas blues",
+   "Free-flowing guitar and high voices: the travelling singers of Texas, from the streets of Dallas to the prison farms."
+  ],
   "piedmont-blues": [
    "Piedmont blues",
    "East Coast blues: fingerpicked guitar, ragtime and song, lighter than the Delta."
   ],
+  "memphis-blues-jug-bands": [
+   "Jug bands & Memphis blues",
+   "Jug, kazoo and harmonica: the Beale Street party, rediscovered by the folk revival of the 1960s."
+  ],
   "boogie-woogie-piano-blues": [
    "Boogie-woogie & piano blues",
    "Piano rolling in the left hand: from Chicago rent parties to the Chess pianists."
+  ],
+  "acoustic-chicago-blues": [
+   "Acoustic Chicago blues",
+   "Before electricity: musicians from the South invent a supple, witty city blues in Chicago."
   ],
   "jump-blues": [
    "Jump blues",
@@ -1418,8 +1430,12 @@
    "The electrified blues of the South Side: Chess Records and its giants."
   ],
   "electric-blues": [
-   "Electric blues (Texas, Memphis, West Coast)",
-   "B.B. King, T-Bone Walker and the kings of blues guitar."
+   "Electric blues (Memphis, West Coast)",
+   "B.B. King, John Lee Hooker and the kings of blues guitar, from Beale Street to Los Angeles."
+  ],
+  "electric-texas-blues": [
+   "Electric Texas blues",
+   "Sharp solos and swing: from T-Bone Walker to Stevie Ray Vaughan, the school of Texan guitarists."
   ],
   "swamp-blues": [
    "Swamp blues",
@@ -1442,8 +1458,12 @@
    "Chicago blues played loud by British and American guitar heroes."
   ],
   "soul-blues": [
-   "Soul blues & contemporary blues",
-   "Blues tinged with Southern soul, then the new generation: today's guitarists and singers."
+   "Soul blues",
+   "Blues tinged with Southern soul: horns, backing vocals and grown-up stories."
+  ],
+  "contemporary-blues": [
+   "Contemporary blues",
+   "The new generation: guitarists, singers and storytellers keeping the blues alive today."
   ],
   "old-time-appalachian-music": [
    "Old-time & Appalachian music",

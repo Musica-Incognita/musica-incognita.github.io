@@ -678,6 +678,24 @@
 "year": 1989
 }
 ],
+"017869f9-5103-409d-b6e5-917c0433c68c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1399599",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Pete Johnson (musician)",
+"es": "Pete Johnson",
+"fr": "Pete Johnson (musicien)"
+},
+"year": 1904
+}
+],
 "01809552-4f87-45b0-afff-2c6f0730a3be": [
 {
 "cc": [
@@ -1654,6 +1672,24 @@
 "year": 1976
 }
 ],
+"039e3952-2f73-49f4-86fe-7aaee4a89a17": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1095432",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Clarence \"Gatemouth\" Brown",
+"es": "Clarence Gatemouth Brown",
+"fr": "Clarence Gatemouth Brown"
+},
+"year": 1924
+}
+],
 "03a82b66-d021-4754-aca2-399d51ee6199": [
 {
 "cc": [
@@ -2609,6 +2645,24 @@
 "en": "Fred Åkerström"
 },
 "year": 1937
+}
+],
+"05bc49f8-3108-44c8-82b9-ac3254896a69": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q449239",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Big Bill Broonzy",
+"es": "Big Bill Broonzy",
+"fr": "Big Bill Broonzy"
+},
+"year": 1893
 }
 ],
 "05ca8423-760a-4687-a57e-10cb590dfc86": [
@@ -8896,6 +8950,24 @@
 "year": 1933
 }
 ],
+"159e0946-cb0d-402f-b897-402de5bf856b": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q455600",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nellie Lutcher",
+"es": "Nellie Lutcher",
+"fr": "Nellie Lutcher"
+},
+"year": 1912
+}
+],
 "15b1cbac-060a-4136-9e07-4622c52c0f60": [
 {
 "cc": [
@@ -11036,6 +11108,24 @@
 "fr": "The Get Up Kids"
 },
 "year": 1995
+}
+],
+"1b62df85-00d2-464f-81bc-a5c0cdcad278": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1345751",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tampa Red",
+"es": "Tampa Red",
+"fr": "Tampa Red"
+},
+"year": 1904
 }
 ],
 "1b6bf4fa-f2af-42c7-8399-53cc2bd468ec": [
@@ -13614,6 +13704,21 @@
 "year": 1991
 }
 ],
+"20dcf3aa-c313-4f24-acd4-461327a76a73": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1018071",
+"sex": [],
+"wiki": {
+"en": "The Paul Butterfield Blues Band",
+"fr": "The Paul Butterfield Blues Band"
+},
+"year": 1963
+}
+],
 "20e17bb3-4b34-48d3-bc35-d8e6638e3b4d": [
 {
 "cc": [],
@@ -16017,6 +16122,24 @@
 "year": 1966
 }
 ],
+"2714bc8c-2755-47e3-803a-27826568f7d8": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q327047",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roy Milton",
+"es": "Roy Milton",
+"fr": "Roy Milton"
+},
+"year": 1907
+}
+],
 "2728b2be-073d-4202-8da9-b94e07836754": [
 {
 "cc": [
@@ -16737,6 +16860,24 @@
 "fr": "Chickenfoot"
 },
 "year": 2008
+}
+],
+"28868947-1ff6-4021-8e84-a44ef80fb211": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q715345",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mance Lipscomb",
+"es": "Mance Lipscomb",
+"fr": "Mance Lipscomb"
+},
+"year": 1895
 }
 ],
 "28939452-1af8-46d6-94be-88187af6a7ee": [
@@ -19631,6 +19772,24 @@
 "year": 1995
 }
 ],
+"2eb6240d-f5e7-4ba4-8003-2c5b2d651dfb": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1351128",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Eric Bibb",
+"es": "Eric Bibb",
+"fr": "Eric Bibb"
+},
+"year": 1951
+}
+],
 "2ec89bcc-5bf9-4d2a-ac5e-44b7496d115a": [
 {
 "cc": [
@@ -22440,6 +22599,23 @@
 "year": null
 }
 ],
+"35992a97-e1c5-4987-96dd-9a03f358a69d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q708423",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Frank Stokes (musician)",
+"es": "Frank Stokes"
+},
+"year": 1888
+}
+],
 "359b7ce1-2a0a-4411-a4ef-19fe125e6c0a": [
 {
 "cc": [
@@ -24187,6 +24363,24 @@
 "year": 1953
 }
 ],
+"38fc7fcc-c5a6-4a7b-afeb-3e024969dc36": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1349298",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Texas Alexander",
+"es": "Alger \"Texas\" Alexander",
+"fr": "Texas Alexander"
+},
+"year": 1900
+}
+],
 "38fe7fb3-2bde-4672-8016-2ba6f7d1808f": [
 {
 "cc": [
@@ -25497,6 +25691,24 @@
 "year": 1940
 }
 ],
+"3b8403b6-72c8-4953-b966-5fc555923baf": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q454692",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sonny Boy Williamson II",
+"es": "Sonny Boy Williamson II",
+"fr": "Sonny Boy Williamson II"
+},
+"year": null
+}
+],
 "3b910f7b-018f-408f-950b-47e02d2ce305": [
 {
 "cc": [
@@ -25685,6 +25897,24 @@
 "de": "Zemial"
 },
 "year": 1989
+}
+],
+"3bef5827-7f0e-4011-8f3c-50cf29bb187e": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1754823",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sleepy John Estes",
+"es": "Sleepy John Estes",
+"fr": "Sleepy John Estes"
+},
+"year": 1899
 }
 ],
 "3bf74908-e8b3-4158-8fae-4fd795bb4474": [
@@ -27340,6 +27570,24 @@
 "fr": "Jaromír Nohavica"
 },
 "year": 1953
+}
+],
+"3fe817fc-966e-4ece-b00a-76be43e7e73c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q204804",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Beth Hart",
+"es": "Beth Hart",
+"fr": "Beth Hart"
+},
+"year": 1972
 }
 ],
 "3fe94cec-f589-41c0-a634-8034c4d192f5": [
@@ -30300,6 +30548,23 @@
 "year": 1968
 }
 ],
+"46b6c6e1-81ca-4fa8-b264-8f0fe49dff1a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1607308",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Henry Thomas (blues musician)",
+"fr": "Henry Thomas (musicien)"
+},
+"year": 1874
+}
+],
 "46c6a335-6064-4118-8021-83fb37b1bc6a": [
 {
 "cc": [
@@ -32712,6 +32977,24 @@
 "fr": "Requin Chagrin (groupe)"
 },
 "year": 2012
+}
+],
+"4c1c21bc-56d9-4bed-8b58-360b08e76ffa": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q968938",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnnie Taylor",
+"es": "Johnnie Taylor",
+"fr": "Johnnie Taylor"
+},
+"year": 1938
 }
 ],
 "4c2cae25-5b05-4fb0-886d-a88f57ee778a": [
@@ -37301,6 +37584,24 @@
 "year": 1989
 }
 ],
+"56cc74c7-6a8c-42a4-87a1-59d6963b2c1f": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1475124",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Furry Lewis",
+"es": "Furry Lewis",
+"fr": "Furry Lewis"
+},
+"year": 1893
+}
+],
 "56cd15a1-0d74-438b-8244-c96ffe1cae03": [
 {
 "cc": [
@@ -38641,6 +38942,23 @@
 "en": "Ty (rapper)"
 },
 "year": 1972
+}
+],
+"59e33321-b398-4bbc-8923-7a993700fa84": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q6496167",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Latimore (musician)",
+"fr": "Latimore (musicien)"
+},
+"year": 1939
 }
 ],
 "59eda569-b380-4958-b98c-051d1667b3e1": [
@@ -41480,6 +41798,23 @@
 "fr": "Angine de Poitrine (groupe)"
 },
 "year": 2019
+}
+],
+"5fdf0ada-4b27-4a60-897c-c0db26c001aa": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q546349",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lou Ann Barton",
+"es": "Lou Ann Barton"
+},
+"year": 1954
 }
 ],
 "5fe4270c-aa67-4002-93e7-3278c13d4ed8": [
@@ -44393,6 +44728,23 @@
 "year": 1973
 }
 ],
+"66cab4d1-95c1-4ea4-a55f-4b3dd0f05afa": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1405272",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Black Ace",
+"es": "Black Ace"
+},
+"year": 1905
+}
+],
 "66cb12f6-6502-486d-bf67-efd5bdaee6ac": [
 {
 "cc": [
@@ -44457,6 +44809,24 @@
 "fr": "Carla Thomas"
 },
 "year": 1942
+}
+],
+"66ebc271-6a26-4fe7-848b-f217da119d92": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q541634",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bobby Bland",
+"es": "Bobby Bland",
+"fr": "Bobby Blue Bland"
+},
+"year": 1930
 }
 ],
 "66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58": [
@@ -50582,6 +50952,24 @@
 "year": 1982
 }
 ],
+"74a64e96-43d4-474d-8cac-e4670871bfa0": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1349827",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kokomo Arnold",
+"es": "Kokomo Arnold",
+"fr": "Kokomo Arnold"
+},
+"year": 1901
+}
+],
 "74a9fd54-13de-4aed-aada-31b992745865": [
 {
 "cc": [
@@ -52356,6 +52744,24 @@
 "fr": "Burna Boy"
 },
 "year": 1991
+}
+],
+"78a7f57a-a276-45f6-b63c-96d941e244d2": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1346384",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jimmy Yancey",
+"es": "Jimmy Yancey",
+"fr": "Jimmy Yancey"
+},
+"year": 1894
 }
 ],
 "78ac5900-dd56-4e93-9a43-08efa9412f18": [
@@ -54250,6 +54656,24 @@
 "fr": "The Levellers"
 },
 "year": 1988
+}
+],
+"7c913d1c-cef0-4c02-89d2-ecbf6ab5fc21": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q328968",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Washboard Sam",
+"es": "Washboard Sam",
+"fr": "Washboard Sam"
+},
+"year": 1910
 }
 ],
 "7cc2afb9-9be7-463c-a9eb-3bd08140e9c8": [
@@ -57254,6 +57678,24 @@
 "year": 1961
 }
 ],
+"8300d0fa-d120-47f6-a84e-91f140c74767": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q332635",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny Winter",
+"es": "Johnny Winter",
+"fr": "Johnny Winter"
+},
+"year": 1944
+}
+],
 "83096042-3785-481e-8843-dee69f1aad12": [
 {
 "cc": [
@@ -57354,6 +57796,22 @@
 "fr": "Styx (groupe)"
 },
 "year": 1972
+}
+],
+"835cbbdd-4a59-45a9-bf37-6d2050aec2a9": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q511277",
+"sex": [],
+"wiki": {
+"en": "The Fabulous Thunderbirds",
+"es": "The Fabulous Thunderbirds",
+"fr": "The Fabulous Thunderbirds"
+},
+"year": 1974
 }
 ],
 "83639534-95e6-4094-9e6c-81b01f17bc79": [
@@ -58542,6 +59000,23 @@
 "fr": "Justice (groupe)"
 },
 "year": 2003
+}
+],
+"860d558e-85a8-485a-a4a8-4791f8074e35": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q7341996",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robert Belfour",
+"es": "Robert Belfour"
+},
+"year": 1940
 }
 ],
 "860d7dc2-618d-437e-a3bb-7b91c2d40095": [
@@ -60323,6 +60798,23 @@
 "year": 1897
 }
 ],
+"8a15d029-a5db-408e-825d-82e75555601d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q323966",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Othar Turner",
+"fr": "Othar Turner"
+},
+"year": 1907
+}
+],
 "8a1f012c-acc1-4dda-878f-43ac02f2366f": [
 {
 "cc": [
@@ -60552,6 +61044,22 @@
 "fr": "Akcent (groupe roumain)"
 },
 "year": 1999
+}
+],
+"8aa153b5-70fb-43bf-86cd-bad024e8b977": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1736587",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Katie Webster"
+},
+"year": 1936
 }
 ],
 "8aa38215-217d-432e-aca6-f2d85b05e843": [
@@ -61511,6 +62019,24 @@
 "year": 1960
 }
 ],
+"8ca2e10a-7a93-4065-aa77-8f277bfb1c84": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q726315",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny Otis",
+"es": "Johnny Otis",
+"fr": "Johnny Otis"
+},
+"year": 1921
+}
+],
 "8ca3f991-47c7-4506-8fa2-327e376c71b4": [
 {
 "cc": [],
@@ -61914,6 +62440,24 @@
 "fr": "LSD (groupe)"
 },
 "year": 2018
+}
+],
+"8d835405-44cb-49ea-b223-d5f91e109b22": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q709044",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Arthur Crudup",
+"es": "Arthur Crudup",
+"fr": "Arthur Crudup"
+},
+"year": 1905
 }
 ],
 "8d88f4a3-0cc7-4f5c-a46c-e669786c8e62": [
@@ -62737,6 +63281,23 @@
 "fr": "Lisa Stansfield"
 },
 "year": 1966
+}
+],
+"8f6719e0-9a9c-4bf5-b8e2-b61c7d413cb5": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q166010",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Big Maceo Merriweather",
+"fr": "Big Maceo Merriweather"
+},
+"year": 1905
 }
 ],
 "8f695099-c714-4ad0-8888-36eca37fee84": [
@@ -63905,6 +64466,24 @@
 "year": 1964
 }
 ],
+"918aef2a-cce5-4747-a0f0-c33a8ec299cb": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q274181",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Mamie Smith",
+"es": "Mamie Smith",
+"fr": "Mamie Smith"
+},
+"year": 1891
+}
+],
 "9190d123-55a4-483e-93aa-6ca5f6b24ade": [
 {
 "cc": [
@@ -64395,6 +64974,22 @@
 "fr": "Cinema Strange"
 },
 "year": 1994
+}
+],
+"92a9ff4e-e5be-4296-abdb-5fb1311cf637": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q6199451",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jimmy \"Duck\" Holmes"
+},
+"year": 1947
 }
 ],
 "92aa0d60-c3d9-4c6a-85f0-11ca38c5cc28": [
@@ -65076,6 +65671,24 @@
 "fr": "Tomahawk (groupe)"
 },
 "year": 1999
+}
+],
+"9481010a-db23-469d-87df-b04118850efb": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q45001",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Blind Lemon Jefferson",
+"es": "Blind Lemon Jefferson",
+"fr": "Blind Lemon Jefferson"
+},
+"year": 1893
 }
 ],
 "948137e5-783e-4386-bd7c-a56c2666d1e2": [
@@ -67242,6 +67855,23 @@
 "fr": "TLC (groupe)"
 },
 "year": 1991
+}
+],
+"99ab25d6-7c8e-4f0a-b168-44e0db6860c1": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q322236",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roosevelt Sykes",
+"fr": "Roosevelt Sykes"
+},
+"year": 1906
 }
 ],
 "99acd557-c4e2-4086-9be9-85f57184dadc": [
@@ -70758,6 +71388,22 @@
 "year": null
 }
 ],
+"a147eefb-0e07-432d-bd1f-8edf7679a7da": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1421242",
+"sex": [],
+"wiki": {
+"en": "Memphis Jug Band",
+"es": "Memphis Jug Band",
+"fr": "Memphis Jug Band"
+},
+"year": null
+}
+],
 "a15988bf-2d7d-4576-9405-2352873bc5a4": [
 {
 "cc": [
@@ -72244,6 +72890,20 @@
 "fr": "LL Cool J"
 },
 "year": 1968
+}
+],
+"a4e14b84-be3f-4cf3-a0d5-54c3c8c4089b": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1033480",
+"sex": [],
+"wiki": {
+"de": "Cannon’s Jug Stompers"
+},
+"year": null
 }
 ],
 "a4e2650b-938b-4b72-95bc-6e229cd34601": [
@@ -74179,6 +74839,24 @@
 "year": 1995
 }
 ],
+"a988fdd4-0499-477c-8ddc-355514e47d32": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q729444",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Leroy Carr",
+"es": "Leroy Carr",
+"fr": "Leroy Carr"
+},
+"year": 1905
+}
+],
 "a98c5fe9-9a5c-41ba-b83d-f1c28b49b604": [
 {
 "cc": [
@@ -75337,6 +76015,41 @@
 "year": 1961
 }
 ],
+"ac486e0f-9d86-4dec-8f4f-0f06e4d51946": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q3347472",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "O. V. Wright",
+"fr": "O. V. Wright"
+},
+"year": 1939
+}
+],
+"ac4c191a-92cf-4def-9a48-8635429edb96": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q371508",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sippie Wallace",
+"es": "Sippie Wallace",
+"fr": "Sippie Wallace"
+},
+"year": 1898
+}
+],
 "ac5af671-1df0-4312-8b7b-e61992ecc883": [
 {
 "cc": [
@@ -75515,6 +76228,18 @@
 "en": "Subsonica",
 "es": "Subsonica",
 "fr": "Subsonica"
+},
+"year": null
+}
+],
+"acc1d5bc-e94d-4582-a5d7-fe6e7e6919ad": [
+{
+"cc": [],
+"human": false,
+"q": "Q1689135",
+"sex": [],
+"wiki": {
+"de": "Jim Kweskin Jug Band"
 },
 "year": null
 }
@@ -76087,6 +76812,23 @@
 "fr": "Don Cherry (musicien)"
 },
 "year": 1936
+}
+],
+"adf3d1c6-6a7d-446c-b191-28bac7a2ee4a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1738982",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kenny Neal",
+"fr": "Kenny Neal"
+},
+"year": 1957
 }
 ],
 "adfff063-402d-4e97-a34d-c1cb6adaa7a1": [
@@ -83019,6 +83761,24 @@
 "year": 1970
 }
 ],
+"bcf3ad0b-4eae-4c8b-a292-9f4c573aa27a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q18630449",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Samantha Fish",
+"es": "Samantha Fish",
+"fr": "Samantha Fish"
+},
+"year": 1989
+}
+],
 "bd052b81-353a-4bce-8cd8-72ba9d4ce414": [
 {
 "cc": [
@@ -83845,6 +84605,24 @@
 "fr": "A Split-Second"
 },
 "year": 1986
+}
+],
+"bf295ac0-21e8-4e11-89e9-22b10fd8973a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q519289",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Big Joe Williams",
+"es": "Big Joe Williams",
+"fr": "Big Joe Williams"
+},
+"year": 1903
 }
 ],
 "bf2e15d0-4b77-469e-bfb4-f8414415baca": [
@@ -87215,6 +87993,24 @@
 "fr": "Charley Patton"
 },
 "year": 1891
+}
+],
+"c733c4e6-22a2-499d-ace7-17b832356aff": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1153310",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Gary Clark Jr.",
+"es": "Gary Clark Jr.",
+"fr": "Gary Clark, Jr."
+},
+"year": 1984
 }
 ],
 "c7356af9-9ea6-4a78-a55b-c73775716312": [
@@ -95344,6 +96140,24 @@
 "year": 1985
 }
 ],
+"d9109c45-ddf6-4481-89ee-d6bee8306db3": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q174478",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Blind Boy Fuller",
+"es": "Blind Boy Fuller",
+"fr": "Blind Boy Fuller"
+},
+"year": 1907
+}
+],
 "d917571a-237e-42f4-961c-b9dde53fc76b": [
 {
 "cc": [
@@ -96321,6 +97135,24 @@
 "year": 1924
 }
 ],
+"dbc9229a-6fb7-43b1-9763-df1e87112a93": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q706371",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Charles Brown (musician)",
+"es": "Charles Brown (músico)",
+"fr": "Charles Brown (musicien)"
+},
+"year": 1922
+}
+],
 "dbd602d8-75ad-4d3f-8f70-ec1a4d4083e8": [
 {
 "cc": [
@@ -96430,6 +97262,24 @@
 "fr": "Litto Nebbia"
 },
 "year": 1948
+}
+],
+"dbfd61ef-fce1-4803-9f18-7bfdd3996508": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1351751",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lonnie Johnson (musician)",
+"es": "Lonnie Johnson",
+"fr": "Lonnie Johnson (musicien)"
+},
+"year": 1899
 }
 ],
 "dc0d05ce-2f47-4962-b4fa-8631a0a51987": [
@@ -97049,6 +97899,23 @@
 "year": 1951
 }
 ],
+"dda28e24-42e8-4ef9-9f06-c12541cacbad": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q325273",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny Copeland",
+"fr": "Johnny Copeland"
+},
+"year": 1937
+}
+],
 "dda3f50d-2205-40c6-8f70-223f2eacd92a": [
 {
 "cc": [
@@ -97079,6 +97946,24 @@
 "fr": "The Three Degrees"
 },
 "year": 1963
+}
+],
+"ddcfbdcf-cf8d-4776-8a69-10f39376b5a2": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q314310",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lead Belly",
+"es": "Leadbelly",
+"fr": "Leadbelly"
+},
+"year": 1885
 }
 ],
 "ddd553d4-977e-416c-8f57-e4b72c0fc746": [
@@ -97285,6 +98170,24 @@
 "year": 1942
 }
 ],
+"deabe097-2a03-49ce-9ae3-c9645bc778c7": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q275625",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Susan Tedeschi",
+"es": "Susan Tedeschi",
+"fr": "Susan Tedeschi"
+},
+"year": 1970
+}
+],
 "deb2448c-6fdf-4d31-921e-757630515dbd": [
 {
 "cc": [
@@ -97367,6 +98270,24 @@
 "fr": "Queensrÿche"
 },
 "year": 1982
+}
+],
+"defba3df-b0f3-4ef1-8e1f-4ef88cc8fc42": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q708884",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny \"Guitar\" Watson",
+"es": "Johnny \"Guitar\" Watson",
+"fr": "Johnny « Guitar » Watson"
+},
+"year": 1935
 }
 ],
 "df059eef-fa7d-47ae-803e-713c9ba09ea4": [
@@ -97618,6 +98539,24 @@
 "fr": "Cornelius (artiste)"
 },
 "year": 1969
+}
+],
+"df9483e8-e037-450e-bcc4-6e9c280a4f73": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q322465",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lowell Fulson",
+"es": "Lowell Fulson",
+"fr": "Lowell Fulson"
+},
+"year": 1921
 }
 ],
 "dfa41f72-2f98-4f16-95ea-440cad19db77": [
@@ -98905,6 +99844,24 @@
 "year": 1954
 }
 ],
+"e2fe01d9-5295-4701-9987-f2c303908e25": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q436735",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Ruthie Foster",
+"es": "Ruthie Foster",
+"fr": "Ruthie Foster"
+},
+"year": 1964
+}
+],
 "e3003c05-9b18-415b-b4dc-2f2369eafb56": [
 {
 "cc": [
@@ -98985,6 +99942,22 @@
 "es": "Tudor Gheorghe"
 },
 "year": 1945
+}
+],
+"e33e1ccf-a3b9-4449-a66a-0091e8f55a60": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q2115419",
+"sex": [],
+"wiki": {
+"en": "Tedeschi Trucks Band",
+"es": "Tedeschi Trucks Band",
+"fr": "Tedeschi Trucks Band"
+},
+"year": 2010
 }
 ],
 "e3434cc7-d348-491a-9dc8-325af3d9086d": [
@@ -104803,6 +105776,24 @@
 "year": 1993
 }
 ],
+"f0b3af36-a38b-4e5e-bf9a-d25ae11ca741": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q956275",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Josh White",
+"es": "Josh White",
+"fr": "Josh White"
+},
+"year": 1914
+}
+],
 "f0bf4fa0-028e-452f-82d3-7d4375e105dd": [
 {
 "cc": [
@@ -107787,6 +108778,23 @@
 "year": 1988
 }
 ],
+"f7df2cf1-9afe-4422-a560-ec7a1dac6f3d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q7672990",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tabby Thomas",
+"es": "Tabby Thomas"
+},
+"year": 1929
+}
+],
 "f7df5df4-4dfa-459d-972b-1ba051c15ddc": [
 {
 "cc": [
@@ -108186,6 +109194,24 @@
 "en": "Ken Boothe",
 "es": "Ken Boothe",
 "fr": "Ken Boothe"
+},
+"year": 1948
+}
+],
+"f90c3011-d714-4beb-a181-1dc2b7d33239": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q180019",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Otis Taylor (musician)",
+"es": "Otis Taylor",
+"fr": "Otis Taylor"
 },
 "year": 1948
 }
